@@ -1,57 +1,37 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-
 import fs from 'fs'
 import path from 'path'
 
-function syncLocalDataPlugin() {
+// data/*.json lives at the repo root (updated daily by scripts/sync.mjs).
+// Serve it in dev and copy it into dist/data on build, so the app can always
+// fetch it with the RELATIVE path ./data/<file>.json on any host.
+function dataDirPlugin() {
+  const dataDir = path.resolve(__dirname, 'data')
   return {
-    name: 'sync-local-data',
+    name: 'sakura-data-dir',
     configureServer(server) {
-      server.middlewares.use('/api/sync-localhost-data', (req, res) => {
-        if (req.method === 'POST') {
-          let body = '';
-          req.on('data', chunk => { body += chunk; });
-          req.on('end', () => {
-            try {
-              const data = JSON.parse(body);
-              if (data.products && Array.isArray(data.products) && data.products.length > 0) {
-                const prodPath = path.resolve(__dirname, 'src/data/products.js');
-                fs.writeFileSync(prodPath, `export const PRODUCTS = ${JSON.stringify(data.products, null, 2)};\n`, 'utf-8');
-                console.log('[Sync] Updated src/data/products.js with', data.products.length, 'products');
-              }
-              if (data.businessInfo && typeof data.businessInfo === 'object') {
-                const busPath = path.resolve(__dirname, 'src/data/business.js');
-                fs.writeFileSync(busPath, `export const BUSINESS_INFO = ${JSON.stringify(data.businessInfo, null, 2)};\n`, 'utf-8');
-                console.log('[Sync] Updated src/data/business.js with ABN:', data.businessInfo.abn);
-              }
-              if (data.users && Array.isArray(data.users) && data.users.length > 0) {
-                const usrPath = path.resolve(__dirname, 'src/data/users.js');
-                fs.writeFileSync(usrPath, `export const DEFAULT_USERS = ${JSON.stringify(data.users, null, 2)};\n`, 'utf-8');
-                console.log('[Sync] Updated src/data/users.js with', data.users.length, 'users');
-              }
-              const syncRecord = path.resolve(__dirname, 'src/data/last_sync.json');
-              fs.writeFileSync(syncRecord, JSON.stringify({ syncedAt: new Date().toISOString(), productsCount: data.products?.length, abn: data.businessInfo?.abn }, null, 2));
-
-              res.writeHead(200, { 'Content-Type': 'application/json' });
-              res.end(JSON.stringify({ success: true, message: 'Local storage synchronized to src/data/' }));
-            } catch (err) {
-              console.error('[Sync Error]', err);
-              res.writeHead(500, { 'Content-Type': 'application/json' });
-              res.end(JSON.stringify({ error: err.message }));
-            }
-          });
-        } else {
-          res.writeHead(405);
-          res.end();
-        }
-      });
-    }
-  };
+      server.middlewares.use('/data', (req, res, next) => {
+        const file = path.join(dataDir, decodeURIComponent((req.url || '').split('?')[0]))
+        if (file.startsWith(dataDir) && fs.existsSync(file) && fs.statSync(file).isFile()) {
+          res.setHeader('Content-Type', 'application/json')
+          res.setHeader('Cache-Control', 'no-cache')
+          fs.createReadStream(file).pipe(res)
+        } else next()
+      })
+    },
+    closeBundle() {
+      const out = path.resolve(__dirname, 'dist', 'data')
+      fs.mkdirSync(out, { recursive: true })
+      for (const f of fs.readdirSync(dataDir)) {
+        if (f.endsWith('.json')) fs.copyFileSync(path.join(dataDir, f), path.join(out, f))
+      }
+    },
+  }
 }
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(), syncLocalDataPlugin()],
-  base: './', // Ensures assets load properly on GitHub Pages or custom domains
+  plugins: [react(), dataDirPlugin()],
+  base: './', // relative asset URLs: works on GitHub Pages sub-paths, Cloudflare Pages, Netlify, Vercel or a custom domain
 })

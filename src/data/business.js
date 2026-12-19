@@ -1,11 +1,12 @@
 export const BUSINESS_INFO = {
   "name": "Sakura Supply AU",
-  "tagline": "Authentic Collectibles, Sealed Goods & Verified Pre-Orders",
+  "tagline": "Japanese & Chinese Pokémon TCG Wholesale • Melbourne In-Hand Stock",
   "location": "Melbourne, VIC, Australia",
   "abn": "Coming Soon",
-  "paypalEmail": "sakurasupplyau@gmail.com",
   "email": "sakurasupplyau@gmail.com",
-  "shortIntro": "Sakura Supply is a Melbourne-based Australian business specialising in authentic, factory-sealed collector cards, premium editions, and guaranteed authentic pre-orders. Every item is carefully inspected and packaged with archival-grade protection.",
-  "shippingNotice": "Dispatched with care from Melbourne, VIC via Australia Post Tracked Parcel. Every order is packed with collector-grade corner protection.",
-  "paypalGuaranteed": "All purchases are protected under PayPal Buyer Protection with encrypted direct checkout."
+  "whatsapp": "+61 493 380 711",
+  "whatsappDigits": "61493380711",
+  "paymentMethods": "Wise, PayID or PayPal (buyer covers any fees)",
+  "shortIntro": "Sakura Supply is a Melbourne-based importer of factory-sealed Japanese and Simplified Chinese Pokémon TCG product. Order wholesale direct from Japan and China at tiered pricing, or pick up ready-to-ship stock we already hold in Melbourne.",
+  "shippingNotice": "International freight via FedEx (Japan) and DHL (China) to Melbourne, then Australia Post nationwide or local pick-up."
 };

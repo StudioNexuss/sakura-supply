@@ -4,13 +4,13 @@
     <meta charset="utf-8">
     <title>Sakura Supply</title>
     <script>
-      // Single Page Application redirect for GitHub Pages
-      var currentPath = window.location.pathname;
-      var repoSegment = currentPath.split('/').filter(Boolean)[0];
-      var redirectTarget = repoSegment ? ('/' + repoSegment + '/') : '/';
-      window.location.replace(redirectTarget);
+      // Unknown path: send visitors back to the site root.
+      // GitHub Pages project sites live under /<repo>/; every other host (custom domain,
+      // Cloudflare Pages, Netlify, Vercel) serves the site from /.
+      var segs = window.location.pathname.split('/').filter(Boolean);
+      var onProjectPages = /\.github\.io$/i.test(window.location.hostname) && segs.length > 0;
+      window.location.replace(onProjectPages ? '/' + segs[0] + '/' : '/');
     </script>
   </head>
-  <body>
-  </body>
+  <body></body>
 </html>

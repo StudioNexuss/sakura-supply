@@ -1,0 +1,2281 @@
+{
+  "schema": 1,
+  "currency": "AUD",
+  "source": "Master Wholesale Price List (Google Sheet)",
+  "synced_at": "2026-12-19T00:30:35.760Z",
+  "regions": {
+    "japanese": {
+      "label": "Japanese",
+      "moq": [
+        "5x / ITEM",
+        "5x TOTAL"
+      ],
+      "last_price_update": "19/12/26",
+      "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
+      "category_order": [
+        "Mega Evolution Standard",
+        "Mega Evolution Special",
+        "Scarlet & Violet Standard",
+        "Scarlet & Violet Special",
+        "Misc"
+      ],
+      "category_notes": [
+        {
+          "category": "Scarlet & Violet Standard",
+          "text": "Each box has different value so please reach out for the T1, T2, and T3 box price for each set you want!"
+        }
+      ],
+      "shipping": {
+        "international": {
+          "title": "Customer pays the cost of FedEx shipping from Japan to my residence and if not picking up their order, then they will pay for the Australia Post shipping from my residence to their shipping address *coupons apply*.",
+          "columns": [
+            "TOTAL ITEM QUANTITY",
+            "STANDARD COST",
+            "EXPRESS COST",
+            "NOTES"
+          ],
+          "rows": [
+            {
+              "quantity": "15 boxes",
+              "standard": "$75",
+              "express": "$130",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "20 boxes",
+              "standard": "$85",
+              "express": "$145",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "25 boxes",
+              "standard": "$100",
+              "express": "$165",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "30 boxes",
+              "standard": "$110",
+              "express": "$205",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "35 boxes",
+              "standard": "$135",
+              "express": "$225",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "40 boxes",
+              "standard": "$150",
+              "express": "$235",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "50 boxes",
+              "standard": "$180",
+              "express": "$270",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "60 boxes",
+              "standard": "$200",
+              "express": "$290",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "70 boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "$365",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "80 boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "$405",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "90 boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "$450",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "100 boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "$510",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "200 boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "$1,000",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "300 boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "$1,420",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "400 boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "$1,910",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "500 boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "$2,400",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "500+ boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "CUSTOMISED QUOTE",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
+            },
+            {
+              "quantity": "Any order including the purchase of an item valued AUD $5,000 or over includes free domestic shipping from my residence to your shipping address.",
+              "standard": null,
+              "express": null,
+              "note": null
+            }
+          ]
+        },
+        "domestic": {
+          "title": "AUSPOST SHIPPING TO YOU NATION WIDE",
+          "columns": [
+            "TOTAL ITEM QUANTITY",
+            "STANDARD COST",
+            "EXPRESS COST",
+            "PACKAGING"
+          ],
+          "rows": [
+            {
+              "quantity": "15 boxes",
+              "standard": "$26",
+              "express": "$33",
+              "note": "Australia Post XL Box"
+            },
+            {
+              "quantity": "20 boxes",
+              "standard": "$32",
+              "express": "$45",
+              "note": "Australia Post XL Box"
+            },
+            {
+              "quantity": "25 boxes",
+              "standard": "$38",
+              "express": "$55",
+              "note": "2x Australia Post XL Box"
+            },
+            {
+              "quantity": "30 boxes",
+              "standard": "$44",
+              "express": "$65",
+              "note": "2x Australia Post XL Box"
+            },
+            {
+              "quantity": "35 boxes",
+              "standard": "$50",
+              "express": "$75",
+              "note": "2x Australia Post XL Box"
+            },
+            {
+              "quantity": "40 boxes",
+              "standard": "$56",
+              "express": "$85",
+              "note": "2x Australia Post XL Box"
+            },
+            {
+              "quantity": "50 boxes",
+              "standard": "$70",
+              "express": "$105",
+              "note": "3x Australia Post XL Box"
+            },
+            {
+              "quantity": "60 boxes",
+              "standard": "$85",
+              "express": "$125",
+              "note": "3x Australia Post XL Box"
+            },
+            {
+              "quantity": "70 boxes",
+              "standard": "$100",
+              "express": "$150",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "80 boxes",
+              "standard": "$115",
+              "express": "$175",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "90 boxes",
+              "standard": "$130",
+              "express": "$200",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "100 boxes",
+              "standard": "$145",
+              "express": "$225",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "200 boxes",
+              "standard": "$290",
+              "express": "$450",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "300 boxes",
+              "standard": "$420",
+              "express": "$650",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "400 boxes",
+              "standard": "$550",
+              "express": "$850",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "500 boxes",
+              "standard": "$680",
+              "express": "$1,050",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "500+ boxes",
+              "standard": "EXPRESS ONLY",
+              "express": "CUSTOMISED QUOTE",
+              "note": "OWN PACKAGING"
+            }
+          ]
+        }
+      },
+      "policies": [
+        "Tier 1 is 5–9 boxes, Tier 2 is 10–19 boxes, Tier 3 is 20+ boxes *per item*. IMPORT TAXES & CUSTOMS DEPOSIT POLICY: For all orders over AUD $1,000 shipped from Japan, a refundable 20% import deposit (calculated on total order + international shipping) is collected upfront to cover Australian import charges—including 10% GST, customs duties, ABF import processing ($50 for $1,000–$10,000; $152 for $10,000+), DAFF biosecurity fees ($48 air), and FedEx brokerage/disbursement fees. Once customs clearance is paid, proof of total carrier charges will be provided and any unused portion of the deposit will be refunded in full to the Buyer immediately. In the rare event actual import charges exceed the 20% deposit, the remaining balance must be paid within 48 hours of notice before local release or dispatch. Refusal or delay in paying any remaining import balance is not grounds for cancellation or refund, and any resulting storage or return fees are the Buyer's responsibility."
+      ],
+      "how_to_order": [
+        "Read the POLICIES section above",
+        "View the pricing and see what you would like to order",
+        "Message me on WhatsApp (+61 493 380 711) to place your order",
+        "Pay via Wise, PayID or PayPal (buyer covers any fees; orders over AUD $1,000 include a 20% refundable import deposit)",
+        "I will give you tracking updates for the entire journey from Japan to Australia and once again if you require shipping instead of pickup",
+        "I ask that I am able to use you as a reference for future buyers, and I hope to do business with you again."
+      ]
+    },
+    "chinese": {
+      "label": "Chinese",
+      "moq": [
+        "5x / ITEM",
+        "5x TOTAL"
+      ],
+      "last_price_update": "19/12/26",
+      "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
+      "category_order": [
+        "Gem Pack",
+        "Collect 151",
+        "Standard Sets Slim",
+        "30th Anniversary",
+        "20-Box Cases"
+      ],
+      "category_notes": [],
+      "shipping": {
+        "international": {
+          "title": "SHIPPING TIME ESTIMATE: Estimated shipping time from China is approximately 20 days. Customer pays the cost of shipping from China to my residence and if not picking up their order, then they will pay for the Australia Post shipping from my residence to their shipping address *coupons apply*.",
+          "columns": [
+            "TOTAL ITEM QUANTITY",
+            "STANDARD COST",
+            "EXPRESS COST",
+            "NOTES"
+          ],
+          "rows": [
+            {
+              "quantity": "15 boxes",
+              "standard": "$96",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "20 boxes",
+              "standard": "$100",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "25 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "30 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "35 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "40 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "50 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "60 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "70 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "80 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "90 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "100 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "200 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "300 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "400 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "500 boxes",
+              "standard": "TBD",
+              "express": "TBD",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "500+ boxes",
+              "standard": "CUSTOMISED QUOTE",
+              "express": "CUSTOMISED QUOTE",
+              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
+            },
+            {
+              "quantity": "Any order including the purchase of an item valued AUD $5,000 or over includes free domestic shipping from my residence to your shipping address.",
+              "standard": null,
+              "express": null,
+              "note": null
+            }
+          ]
+        },
+        "domestic": {
+          "title": "AUSPOST SHIPPING TO YOU NATION WIDE",
+          "columns": [
+            "TOTAL ITEM QUANTITY",
+            "STANDARD COST",
+            "EXPRESS COST",
+            "PACKAGING"
+          ],
+          "rows": [
+            {
+              "quantity": "10 Boxes",
+              "standard": "$26",
+              "express": "$33",
+              "note": "Australia Post XL Box"
+            },
+            {
+              "quantity": "20 boxes",
+              "standard": "$32",
+              "express": "$45",
+              "note": "Australia Post XL Box"
+            },
+            {
+              "quantity": "25 boxes",
+              "standard": "$38",
+              "express": "$55",
+              "note": "2x Australia Post XL Box"
+            },
+            {
+              "quantity": "30 boxes",
+              "standard": "$44",
+              "express": "$65",
+              "note": "2x Australia Post XL Box"
+            },
+            {
+              "quantity": "35 boxes",
+              "standard": "$50",
+              "express": "$75",
+              "note": "2x Australia Post XL Box"
+            },
+            {
+              "quantity": "40 boxes",
+              "standard": "$56",
+              "express": "$85",
+              "note": "2x Australia Post XL Box"
+            },
+            {
+              "quantity": "50 boxes",
+              "standard": "$70",
+              "express": "$105",
+              "note": "3x Australia Post XL Box"
+            },
+            {
+              "quantity": "60 boxes",
+              "standard": "$85",
+              "express": "$125",
+              "note": "3x Australia Post XL Box"
+            },
+            {
+              "quantity": "70 boxes",
+              "standard": "$100",
+              "express": "$150",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "80 boxes",
+              "standard": "$115",
+              "express": "$175",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "90 boxes",
+              "standard": "$130",
+              "express": "$200",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "100 boxes",
+              "standard": "$145",
+              "express": "$225",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "200 boxes",
+              "standard": "$290",
+              "express": "$450",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "300 boxes",
+              "standard": "$420",
+              "express": "$650",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "400 boxes",
+              "standard": "$550",
+              "express": "$850",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "500 boxes",
+              "standard": "$680",
+              "express": "$1,050",
+              "note": "OWN PACKAGING"
+            },
+            {
+              "quantity": "500+ boxes",
+              "standard": "CUSTOMISED QUOTE",
+              "express": "CUSTOMISED QUOTE",
+              "note": "OWN PACKAGING"
+            }
+          ]
+        }
+      },
+      "policies": [
+        "Tier 1 is 5–9 boxes, Tier 2 is 10–19 boxes, Tier 3 is 20+ boxes *per item*. 20-Box Cases are sold at a flat price with no tiered discounts. IMPORT TAXES & CUSTOMS DEPOSIT POLICY: For all orders over AUD $1,000, a refundable 20% import deposit (calculated on total order + international shipping) is collected upfront to cover Australian import charges—including 10% GST, customs duties, ABF import processing ($50 for $1,000–$10,000; $152 for $10,000+), DAFF biosecurity fees ($48 air), and courier brokerage/disbursement fees. Once customs clearance is paid, proof of total carrier charges will be provided and any unused portion of the deposit will be refunded in full to the Buyer immediately. In the rare event actual import charges exceed the 20% deposit, the remaining balance must be paid within 48 hours of notice before local release or dispatch. Refusal or delay in paying any remaining import balance is not grounds for cancellation or refund, and any resulting storage or return fees are the Buyer's responsibility."
+      ],
+      "how_to_order": [
+        "Read the POLICIES section above",
+        "View the pricing and see what you would like to order",
+        "Message me on WhatsApp (+61 493 380 711) to place your order",
+        "Pay via Wise, PayID or PayPal (buyer covers any fees; orders over AUD $1,000 include a 20% refundable import deposit)",
+        "I will give you tracking updates for the entire journey from China to Australia (estimated ~20 days) and once again if you require shipping instead of pickup",
+        "I ask that I am able to use you as a reference for future buyers, and I hope to do business with you again."
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "jp-hadou-seeker-m7",
+      "name": "Hadou Seeker (M7)",
+      "region": "japanese",
+      "category": "Mega Evolution Standard",
+      "set_code": "M7",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 95,
+        "t2": 85,
+        "t3": 70
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000008482/L/130fa0a4d4e21aa659ff8ce54e2985d7297658af4548f9b05176dffe8b16d856.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000008482.html",
+      "contents": "Booster box: 30 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": true,
+        "status": "available",
+        "price": 85,
+        "quantity": 3,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-storm-emeralda-m6",
+      "name": "Storm Emeralda (M6)",
+      "region": "japanese",
+      "category": "Mega Evolution Standard",
+      "set_code": "M6",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 100,
+        "t2": 75,
+        "t3": 70
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000008109/L/79cb23cc289df425883db9008e8c683af49b12216b77597db8091995af8153b2.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000008109.html",
+      "contents": "Booster box: 30 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-abyss-eye-m5",
+      "name": "Abyss Eye (M5)",
+      "region": "japanese",
+      "category": "Mega Evolution Standard",
+      "set_code": "M5",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 85,
+        "t2": 80,
+        "t3": 70
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000007904/L/25804240d1f978d11782e8cfd341d69db8e9adfaac8ccf091c9e65f66e1d436c.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000007904.html",
+      "contents": "Booster box: 30 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-ninja-spinner-m4",
+      "name": "Ninja Spinner (M4)",
+      "region": "japanese",
+      "category": "Mega Evolution Standard",
+      "set_code": "M4",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 100,
+        "t2": 85,
+        "t3": 80
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000007898/L/68a9eb0493fb2904bae8f65db8be43aa7c3005e68604a25ab3cd20bcb2607616.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000007898.html",
+      "contents": "Booster box: 30 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-munikis-zero-m3",
+      "name": "Munikis Zero (M3)",
+      "region": "japanese",
+      "category": "Mega Evolution Standard",
+      "set_code": "M3",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 95,
+        "t2": 85,
+        "t3": 75
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000007003/L/d67240ed3d30c74e8ea9ac0eebad8dcbef3d612363a85bdb9ce913c0591fdd15.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000007003.html",
+      "contents": "Booster box: 30 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-inferno-x-m2",
+      "name": "Inferno X (M2)",
+      "region": "japanese",
+      "category": "Mega Evolution Standard",
+      "set_code": "M2",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 170,
+        "t2": 165,
+        "t3": 155
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006679/L/07cc7d6af3c7f143a77bf7feb4770865c2b8489a6544100388ba241181fade3c.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000006679.html",
+      "contents": "Booster box: 30 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-mega-brave-m1l",
+      "name": "Mega Brave (M1L)",
+      "region": "japanese",
+      "category": "Mega Evolution Standard",
+      "set_code": "M1L",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 95,
+        "t2": 90,
+        "t3": 85
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006211/L/60fc7a14f70b721fc5de98bcefaa716d0c592728dbcd6353bee8c3ce44f8b382.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000006211.html",
+      "contents": "Booster box: 30 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-mega-symphonia-m1s",
+      "name": "Mega Symphonia (M1S)",
+      "region": "japanese",
+      "category": "Mega Evolution Standard",
+      "set_code": "M1S",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 95,
+        "t2": 85,
+        "t3": 80
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006228/L/2fa08cd5c56f7ea18fc087808e6287e2dd6b8f2d0289b72fe9950ee40540e029.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000006228.html",
+      "contents": "Booster box: 30 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-30th-celebration-m6a",
+      "name": "30th Celebration (M6a)",
+      "region": "japanese",
+      "category": "Mega Evolution Special",
+      "set_code": "M6a",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 200,
+        "t2": 195,
+        "t3": 180
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000008284/L/bffcca620192d496072ae0300680295c4071e31a05cb93d72bca89e6b68e4306.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000008284.html",
+      "contents": "Booster box: 20 packs × 6 cards",
+      "pack_contents": "1 booster pack (6 cards, incl. 1 special 30th-anniversary Pikachu card and 1 basic Energy)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-mega-dreams-m2a",
+      "name": "Mega Dreams (M2a)",
+      "region": "japanese",
+      "category": "Mega Evolution Special",
+      "set_code": "M2a",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 128,
+        "t2": 118,
+        "t3": 115
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006808/L/cab2ab7441ecb55537d80644621511575fb6e48d9878ab2adc69d5450a02aaac.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000006808.html",
+      "contents": "Booster box (High Class Pack): 10 packs × 10 cards",
+      "pack_contents": "1 booster pack (10 cards)",
+      "in_hand": {
+        "listed": true,
+        "status": "available",
+        "price": 7,
+        "quantity": 3,
+        "unit": "pack",
+        "quantity_note": "individual booster packs"
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-black-bolt-non-deluxe-sv11b",
+      "name": "Black Bolt (Non Deluxe) (SV11b)",
+      "region": "japanese",
+      "category": "Scarlet & Violet Special",
+      "set_code": "SV11b",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 230,
+        "t2": 220,
+        "t3": 200
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006082/L/67345dd7a3787e4ea3a9f89b7cd1047bf2d6c19136a346439c47d2adf7f61705.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000006082.html",
+      "contents": "Booster box: 20 packs × 7 cards",
+      "pack_contents": "1 booster pack (7 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-white-flare-non-deluxe-sv11w",
+      "name": "White Flare (Non Deluxe) (SV11w)",
+      "region": "japanese",
+      "category": "Scarlet & Violet Special",
+      "set_code": "SV11w",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 220,
+        "t2": 210,
+        "t3": 190
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006075/L/c0bfdb4c1b5fdf12aed9e7a7c56f6be3ec28fe793276b67009358a560346b492.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000006075.html",
+      "contents": "Booster box: 20 packs × 7 cards",
+      "pack_contents": "1 booster pack (7 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-terastal-festival-sv8a",
+      "name": "Terastal Festival (SV8a)",
+      "region": "japanese",
+      "category": "Scarlet & Violet Special",
+      "set_code": "SV8a",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 185,
+        "t2": 165,
+        "t3": 160
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006167/L/54c74ab87f4a67eea2c4413e5992b968bf296552add8b3fac89a52c188fc9c8f.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/9900000006167.html",
+      "contents": "Booster box (High Class Pack): 10 packs × 10 cards",
+      "pack_contents": "1 booster pack (10 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-shiny-treasure-sv4a",
+      "name": "Shiny Treasure (SV4a)",
+      "region": "japanese",
+      "category": "Scarlet & Violet Special",
+      "set_code": "SV4a",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 190,
+        "t2": 175,
+        "t3": 160
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0657/6164/0702/files/pokemon-card-game-scarlet-violet-high-class-pack-shiny-treasure-ex-sv4a-box_624afc6a-a5bd-4618-a78a-8ac22a34e826.jpg?v=1738180574",
+      "image_source": "https://jumpichiban.com/products/pokemon-card-game-scarlet-violet-high-class-pack-shiny-treasure-ex-sv4a-box",
+      "contents": "Booster box (High Class Pack): 10 packs × 10 cards",
+      "pack_contents": "1 booster pack (10 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-151-sv2a",
+      "name": "151 (SV2a)",
+      "region": "japanese",
+      "category": "Scarlet & Violet Special",
+      "set_code": "SV2a",
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 445,
+        "t2": 435,
+        "t3": 420
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0657/6164/0702/files/POKEMONCARDGAMESCARLETANDVIOLETPOKEMONCARD151-SV2a-_BOX.png?v=1738181542",
+      "image_source": "https://jumpichiban.com/products/pokemon-card-game-151-box",
+      "contents": "Booster box: 20 packs × 7 cards",
+      "pack_contents": "1 booster pack (7 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-pokemon-center-hiroshima-special-box",
+      "name": "Pokemon Center Hiroshima Special Box",
+      "region": "japanese",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 150,
+        "t2": 130,
+        "t3": 120
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329427669/L/cee696f31b26a7a5137586876019c02bf68b7a4595b0f7dc13db7e0ba72108be.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329427669.html",
+      "contents": "Special box: 1 promo card「ヒロシマのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center ヒロシマ R design",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-pokemon-center-fukuoka-special-box",
+      "name": "Pokemon Center Fukuoka Special Box",
+      "region": "japanese",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 140,
+        "t2": 120,
+        "t3": 110
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329431536/L/a2d806eca9b2c83fe7811f398181300c660dad774a5187aafae5417d53229ebc.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329431536.html",
+      "contents": "Special box: 1 promo card「フクオカのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center フクオカ R design",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-pokemon-center-tohoku-special-box",
+      "name": "Pokemon Center Tohoku Special Box",
+      "region": "japanese",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 140,
+        "t2": 120,
+        "t3": 110
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329431277/L/6f96fe45ee4dff77528bdf96f940774071a5505994f8a93a4a42f0f784fbf384.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329431277.html",
+      "contents": "Special box: 1 promo card「トウホクのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center トウホク R design",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-30th-celebration-futuristic-box",
+      "name": "30th Celebration Futuristic Box",
+      "region": "japanese",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 490,
+        "t2": 470,
+        "t3": 440
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329463872/L/344bbbf9a5367d2850037ebc87ddbc56e4558f13578b3a1922f7a0b7d68a8d5e.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329463872.html",
+      "contents": "Accessory box: 2 Pikachu ex promo cards (premium holo, 2 types), 2 Pokémon coins, 12 metal damage-counter dice, metal Poison & Burn markers, special deck shields (64), flip deck case, special display frame, rubber playmat, flip damage-counter case, flip playmat case",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-30th-celebration-premium-deck-umbreon-espeon",
+      "name": "30th Celebration Premium Deck Umbreon + Espeon",
+      "region": "japanese",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 160,
+        "t2": 135,
+        "t3": 120
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329462189/L/04d4bff11ac8caa79b221243bb2e3cc23f6402e3ec347a517567325b6050fce9.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329462189.html",
+      "contents": "Premium deck set: Espeon ex deck (60 cards) + Umbreon ex deck (60 cards), 2 damage-counter/marker sheets, 2 Pokémon coins, 1 playmat, 1 sliding double deck case (tin), beginner guide, player's guide",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-7",
+      "name": "Gem Pack Vol 7",
+      "region": "chinese",
+      "category": "Gem Pack",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 47,
+        "t2": 45,
+        "t3": 41
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/PokemonGemPackVol.7BoosterDisplay_SimplifiedChineseEdition.png?v=1793136340",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-7-booster-box-s-chinese",
+      "contents": "Booster box: 18 packs × 4 cards (all foil)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-6",
+      "name": "Gem Pack Vol 6",
+      "region": "chinese",
+      "category": "Gem Pack",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 53,
+        "t2": 50,
+        "t3": 40
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gemstone-volume6-booster-box-cbb6c-simplified-chinese-9845486.jpg?v=1787526839",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-pack-vol-6-booster-box-cbb6c-s-chinese",
+      "contents": "Booster box: 18 packs × 4 cards (all foil)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-5",
+      "name": "Gem Pack Vol 5",
+      "region": "chinese",
+      "category": "Gem Pack",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 56,
+        "t2": 51,
+        "t3": 47
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Pokemon-Gem-Pack-volume-5-Booster-Box-Chinese-TCG.webp?v=1776305284",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-5-booster-box-s-chinese",
+      "contents": "Booster box: 18 packs × 4 cards (all foil)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-4",
+      "name": "Gem Pack Vol 4",
+      "region": "chinese",
+      "category": "Gem Pack",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 46,
+        "t2": 43,
+        "t3": 40
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Screenshot2026-04-16121645.png?v=1776308057",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-4-booster-box-s-chinese",
+      "contents": "Booster box: 18 packs × 4 cards (all foil)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-3",
+      "name": "Gem Pack Vol 3",
+      "region": "chinese",
+      "category": "Gem Pack",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 113,
+        "t2": 108,
+        "t3": 103
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gem-vol3-gengar-booster-box-x20-sealed-case-s-chinese-6608825.webp?v=1764903397",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-3-gengar-booster-box-s-chinese",
+      "contents": "Booster box: 18 packs × 4 cards (all foil)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-2",
+      "name": "Gem Pack Vol 2",
+      "region": "chinese",
+      "category": "Gem Pack",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 107,
+        "t2": 101,
+        "t3": 92
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gem-vol2-eevee-booster-box-s-chinese-4750950.png?v=1764904303",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-2-eevee-booster-box-s-chinese",
+      "contents": "Booster box: 15 packs × 4 cards (all foil)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-1",
+      "name": "Gem Pack Vol 1",
+      "region": "chinese",
+      "category": "Gem Pack",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 273,
+        "t2": 263,
+        "t3": 253
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gem-horizons-booster-box-s-chinese-1128222.jpg?v=1764904565",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-1-horizons-booster-box-s-chinese",
+      "contents": "Booster box: 15 packs × 4 cards (all foil)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-collect-151-gathering-slim",
+      "name": "Collect 151 Gathering Slim",
+      "region": "chinese",
+      "category": "Collect 151",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 121,
+        "t2": 116,
+        "t3": 111
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collection-151c-40-gather-slim-booster-box-s-chinese-9193776.webp?v=1765518076",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-collection-151c-4-0-gather-slim-booster-box-s-chinese",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-collect-151-gathering-jumbo",
+      "name": "Collect 151 Gathering Jumbo",
+      "region": "chinese",
+      "category": "Collect 151",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 191,
+        "t2": 181,
+        "t3": 171
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-e4e201f99eb8.png/collect-151-gather-booster-box-20-cards-per-pack-china.png",
+      "image_source": "https://pokemerchandise.com/products/collect-151-gather-booster-box-20-cards-per-pack-20-cards-per-booster-pack-cn-box-e4e201f99eb8/",
+      "contents": "Jumbo booster box: 6 packs × 20 cards",
+      "pack_contents": "1 booster pack (20 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-collect-151-surprise-slim",
+      "name": "Collect 151 Surprise Slim",
+      "region": "chinese",
+      "category": "Collect 151",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 255,
+        "t2": 240,
+        "t3": 225
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collection-151c-30-surprise-slim-booster-box-s-chinese-6451688.png?v=1765518077",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-collection-151c-3-0-surprise-slim-booster-box-s-chinese",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-collect-151-surprise-jumbo",
+      "name": "Collect 151 Surprise Jumbo",
+      "region": "chinese",
+      "category": "Collect 151",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 367,
+        "t2": 347,
+        "t3": 337
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-20f9cd259348.png/collect-151-wonder-booster-box-20-cards-per-pack-china.png",
+      "image_source": "https://pokemerchandise.com/products/collect-151-wonder-booster-box-20-cards-per-pack-20-cards-per-booster-pack-cn-box-20f9cd259348/",
+      "contents": "Jumbo booster box: 6 packs × 20 cards",
+      "pack_contents": "1 booster pack (20 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-collect-151-hope-jumbo",
+      "name": "Collect 151 Hope Jumbo",
+      "region": "chinese",
+      "category": "Collect 151",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 221,
+        "t2": 206,
+        "t3": 201
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collect-151-20-hope-jumbo-booster-box-s-chinese-9771706.webp?v=1764904314",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-collect-151-2-0-hope-jumbo-booster-box-s-chinese",
+      "contents": "Jumbo booster box: 6 packs × 20 cards",
+      "pack_contents": "1 booster pack (20 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-collect-151-travel-slim",
+      "name": "Collect 151 Travel Slim",
+      "region": "chinese",
+      "category": "Collect 151",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 190,
+        "t2": 180,
+        "t3": 170
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collect-151-journey-slim-booster-box-s-chinese-4806494.webp?v=1764904564",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-collect-151-journey-slim-booster-box-s-chinese",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-collect-151-travel-jumbo",
+      "name": "Collect 151 Travel Jumbo",
+      "region": "chinese",
+      "category": "Collect 151",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 224,
+        "t2": 214,
+        "t3": 199
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collect-151-journey-jumbo-booster-box-s-chinese-7456782.webp?v=1764904564",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-collect-151-journey-jumbo-booster-box-s-chinese",
+      "contents": "Jumbo booster box: 6 packs × 20 cards",
+      "pack_contents": "1 booster pack (20 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-white-flare",
+      "name": "White Flare",
+      "region": "chinese",
+      "category": "Standard Sets Slim",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 57,
+        "t2": 52,
+        "t3": 47
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://fortunatcg.co.uk/cdn/shop/files/wf-5.png?v=1793878244&width=1200",
+      "image_source": "https://fortunatcg.co.uk/products/pkm-cs-csv106c-sbb-pokemon-simplified-chinese-csv106c-white-flare-slim-booster-box",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards, 1 holo)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-black-bolt",
+      "name": "Black Bolt",
+      "region": "chinese",
+      "category": "Standard Sets Slim",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 57,
+        "t2": 52,
+        "t3": 47
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://fortunatcg.co.uk/cdn/shop/files/bb-5.png?v=1793878244&width=1200",
+      "image_source": "https://fortunatcg.co.uk/products/pkm-cs-csv105c-sbb-pokemon-simplified-chinese-csv105c-black-bolt-slim-booster-box",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards, 1 holo)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-team-rocket",
+      "name": "Team Rocket",
+      "region": "chinese",
+      "category": "Standard Sets Slim",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 50,
+        "t2": 40,
+        "t3": 35
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Slim.jpg?v=1784867108",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-the-glory-of-team-rocket-slim-booster-box-csv10c-s-chinese",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-crystal-gathering",
+      "name": "Crystal Gathering",
+      "region": "chinese",
+      "category": "Standard Sets Slim",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 118,
+        "t2": 113,
+        "t3": 88
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_10_f390e72f-a844-4ed7-bff7-f8e91a590fba.webp?v=1782346835",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-blooming-legends-booster-box-csv9-5c-s-chinese",
+      "contents": "Booster box: 10 packs × 10 cards",
+      "pack_contents": "1 booster pack (10 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-stellar-crystal",
+      "name": "Stellar Crystal",
+      "region": "chinese",
+      "category": "Standard Sets Slim",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 46,
+        "t2": 41,
+        "t3": 36
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/imgi_12_New_Project_2.webp?v=1781572907",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-stellar-crystal-slim-booster-box-csv9c-s-chinese",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-brilliant-fantasy",
+      "name": "Brilliant Fantasy",
+      "region": "chinese",
+      "category": "Standard Sets Slim",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 46,
+        "t2": 41,
+        "t3": 36
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l960_9.webp?v=1782193304",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-sparkling-fantasy-slim-booster-box-csv8c-s-chinese",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-reward-turn",
+      "name": "Reward Turn",
+      "region": "chinese",
+      "category": "Standard Sets Slim",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 57,
+        "t2": 52,
+        "t3": 47
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-bcf8ffcd84f9.png/victory-turn-booster-box-5-cards-per-pack-china.png",
+      "image_source": "https://pokemerchandise.com/products/victory-turn-booster-box-5-cards-per-pack-5-cards-per-booster-pack-cn-box-bcf8ffcd84f9/",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-30th-anniversary-celebration-booster-box",
+      "name": "30th Anniversary Celebration Booster Box",
+      "region": "chinese",
+      "category": "30th Anniversary",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 126,
+        "t2": 116,
+        "t3": 111
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": null,
+      "image_source": null,
+      "contents": "Booster box: 20 packs × 6 cards (all foil)",
+      "pack_contents": "1 booster pack (6 cards, all foil; 1 of 30 artist Pikachu cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": true,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-collector-s-display-box-espeon-ex-umbreon-ex",
+      "name": "Collector's Display Box: Espeon ex & Umbreon ex",
+      "region": "chinese",
+      "category": "30th Anniversary",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 280,
+        "t2": 265,
+        "t3": 250
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-30th-anniversary-celebration-espeon-ex-umbreon-ex-collector-display-box.webp?v=1788757688",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-30th-celebration-umbreon-espeon-promo-box-30thc-s-chinese",
+      "contents": "Collector display box: Espeon ex & Umbreon ex promo cards (1 each), day & night celebration fridge magnets (1 each), 1 two-card display frame, 15 × 30th Celebration booster packs",
+      "pack_contents": "1 booster pack (6 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-chinese-pokemon-30th-anniversary-celebration-brilliant-future-commemorative-gift-box",
+      "name": "Chinese Pokemon 30th Anniversary Celebration Brilliant Future Commemorative Gift Box",
+      "region": "chinese",
+      "category": "30th Anniversary",
+      "set_code": null,
+      "pricing_type": "tiered",
+      "tiers": {
+        "t1": 329,
+        "t2": 324,
+        "t3": 309
+      },
+      "flat_price": null,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16017236853080-ec1971fb5121d9fbf671c7f0c30d7d52db2efa47.webp?v=1789743481",
+      "image_source": "https://www.bescards.com/products/pkm-30th-celebration-iridescent-future-commemorative-gift-box-cn",
+      "contents": "Gift box: 2 Pikachu ex FUR-style promo cards (2 types, 1 each), 2 Pokémon coins, 12 damage-counter dice, Poison & Burn markers, special art sleeves (64), deck box, special card display frame, rubber playmat, damage-counter case, playmat case",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-30th-celebration-20-box-case",
+      "name": "30th Celebration (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 1308,
+      "status": "available",
+      "status_reason": null,
+      "image": null,
+      "image_source": null,
+      "contents": "Sealed case of 30th Celebration booster boxes (each 20 packs × 6 cards)",
+      "pack_contents": "1 booster pack (6 cards, all foil; 1 of 30 artist Pikachu cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": true,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-7-20-box-case",
+      "name": "Gem Pack Vol 7 (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 901,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/PokemonGemPackVol.7BoosterDisplay_SimplifiedChineseEdition.png?v=1793136340",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-7-booster-box-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 18 packs × 4 cards)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-6-20-box-case",
+      "name": "Gem Pack Vol 6 (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 673,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gemstone-volume6-booster-box-cbb6c-simplified-chinese-9845486.jpg?v=1787526839",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-pack-vol-6-booster-box-cbb6c-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 18 packs × 4 cards)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-5-20-box-case",
+      "name": "Gem Pack Vol 5 (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 1060,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Pokemon-Gem-Pack-volume-5-Booster-Box-Chinese-TCG.webp?v=1776305284",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-5-booster-box-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 18 packs × 4 cards)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-gem-pack-vol-4-20-box-case",
+      "name": "Gem Pack Vol 4 (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 766,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Screenshot2026-04-16121645.png?v=1776308057",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-gem-vol-4-booster-box-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 18 packs × 4 cards)",
+      "pack_contents": "1 booster pack (4 cards, all foil)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-black-bolt-slim-20-box-case",
+      "name": "Black Bolt Slim (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 919,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://fortunatcg.co.uk/cdn/shop/files/bb-5.png?v=1793878244&width=1200",
+      "image_source": "https://fortunatcg.co.uk/products/pkm-cs-csv105c-sbb-pokemon-simplified-chinese-csv105c-black-bolt-slim-booster-box",
+      "contents": "Sealed case: 20 booster boxes (each 15 packs × 5 cards)",
+      "pack_contents": "1 booster pack (5 cards, 1 holo)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-white-flare-slim-20-box-case",
+      "name": "White Flare Slim (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 919,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://fortunatcg.co.uk/cdn/shop/files/wf-5.png?v=1793878244&width=1200",
+      "image_source": "https://fortunatcg.co.uk/products/pkm-cs-csv106c-sbb-pokemon-simplified-chinese-csv106c-white-flare-slim-booster-box",
+      "contents": "Sealed case: 20 booster boxes (each 15 packs × 5 cards)",
+      "pack_contents": "1 booster pack (5 cards, 1 holo)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-team-rocket-slim-20-box-case",
+      "name": "Team Rocket Slim (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 635,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Slim.jpg?v=1784867108",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-the-glory-of-team-rocket-slim-booster-box-csv10c-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 15 packs × 5 cards)",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-crystal-gathering-20-box-case",
+      "name": "Crystal Gathering (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 1416,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_10_f390e72f-a844-4ed7-bff7-f8e91a590fba.webp?v=1782346835",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-blooming-legends-booster-box-csv9-5c-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 10 packs × 10 cards)",
+      "pack_contents": "1 booster pack (10 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-stellar-crystal-slim-20-box-case",
+      "name": "Stellar Crystal Slim (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 672,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/imgi_12_New_Project_2.webp?v=1781572907",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-stellar-crystal-slim-booster-box-csv9c-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 15 packs × 5 cards)",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-brilliant-fantasy-slim-20-box-case",
+      "name": "Brilliant Fantasy Slim (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 687,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l960_9.webp?v=1782193304",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-sparkling-fantasy-slim-booster-box-csv8c-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 15 packs × 5 cards)",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-blade-awakened-slim-20-box-case",
+      "name": "Blade Awakened Slim (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 665,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_83.webp?v=1781568379",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-blade-awakened-slim-booster-box-csv7c-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 15 packs × 5 cards)",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-mystic-void-slim-20-box-case",
+      "name": "Mystic & Void Slim (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 635,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_84.png?v=1782193304",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-true-mystery-slim-booster-box-csv6c-s-chinese",
+      "contents": "Sealed case: 20 booster boxes (each 15 packs × 5 cards)",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "cn-reward-turn-slim-20-box-case",
+      "name": "Reward Turn Slim (20-Box Case)",
+      "region": "chinese",
+      "category": "20-Box Cases",
+      "set_code": null,
+      "pricing_type": "flat_case",
+      "tiers": null,
+      "flat_price": 902,
+      "status": "available",
+      "status_reason": null,
+      "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-bcf8ffcd84f9.png/victory-turn-booster-box-5-cards-per-pack-china.png",
+      "image_source": "https://pokemerchandise.com/products/victory-turn-booster-box-5-cards-per-pack-5-cards-per-booster-pack-cn-box-bcf8ffcd84f9/",
+      "contents": "Sealed case: 20 booster boxes (each 15 packs × 5 cards)",
+      "pack_contents": "1 booster pack (5 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "case",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    }
+  ]
+}

@@ -4,8 +4,8 @@ import { CherryBlossomTreeIcon } from '../Header';
 import { Star, CheckCircle2 } from 'lucide-react';
 
 export default function CustomerReviews() {
-  const { reviews, orderCount } = useStore();
-  const displayOrders = orderCount || 220;
+  const { reviews } = useStore();
+  const displayOrders = 220;
   const allReviews = reviews && reviews.length > 0 ? reviews : [];
 
   const averageScore = allReviews.length > 0
@@ -13,7 +13,7 @@ export default function CustomerReviews() {
     : '4.98';
 
   return (
-    <section className="py-12 bg-[#09090b] border-b border-sakura-900/40">
+    <section id="reviews" className="py-12 bg-[#09090b] border-b border-sakura-900/40 scroll-mt-32">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         
         {/* Section Header */}
@@ -27,7 +27,7 @@ export default function CustomerReviews() {
               Customer Reviews & Experiences
             </h2>
             <p className="text-sakura-300/70 text-xs sm:text-sm mt-1">
-              Independent reviews from Australian collectors protected with PayPal Buyer Protection.
+              Feedback from Australian collectors and stores.
             </p>
           </div>
 
