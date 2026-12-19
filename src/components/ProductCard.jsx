@@ -40,7 +40,8 @@ function UnavailableOverlay({ label = 'Temporarily Unavailable' }) {
 export function WholesaleCard({ item }) {
   const { formatPrice, openInquiry } = useStore();
   const unavailable = item.status === 'temporarily_unavailable';
-  const isCase = item.pricing_type === 'flat_case';
+  const isBundle = item.pricing_type === 'flat_bundle';
+  const isCase = item.pricing_type === 'flat_case' || isBundle;
 
   return (
     <div
@@ -54,7 +55,7 @@ export function WholesaleCard({ item }) {
           {!unavailable && (
             <span className="px-2.5 py-1 text-[10px] font-black rounded-lg bg-sakura-600 text-white shadow-md uppercase tracking-wider flex items-center gap-1">
               <Check className="w-3 h-3" />
-              {isCase ? '20-Box Case' : 'Wholesale'}
+              {isBundle ? 'Bulk Lot' : isCase ? '20-Box Case' : 'Wholesale'}
             </span>
           )}
         </div>
@@ -78,7 +79,7 @@ export function WholesaleCard({ item }) {
         <div className="mt-4 pt-4 border-t border-sakura-900/30">
           {isCase ? (
             <div className="bg-[#171722] rounded-2xl border border-sakura-950/40 px-3 py-2.5 flex items-center justify-between">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-sakura-400/80">Flat case price</span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-sakura-400/80">{isBundle ? 'Price per lot' : 'Flat case price'}</span>
               <span className="text-lg font-black text-white tabular-nums">{formatPrice(item.flat_price)}</span>
             </div>
           ) : (

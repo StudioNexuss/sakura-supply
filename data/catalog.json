@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-19T01:29:29.007Z",
+  "synced_at": "2026-12-19T02:58:50.126Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -17,7 +17,8 @@
         "Mega Evolution Special",
         "Scarlet & Violet Standard",
         "Scarlet & Violet Special",
-        "Misc"
+        "Misc",
+        "Bulk Art Rares"
       ],
       "category_notes": [
         {
@@ -1414,6 +1415,60 @@
       "needs_enrichment": false,
       "contents_verified": true,
       "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-japanese-art-rare-ar-bulk-50-cards",
+      "name": "Japanese Art Rare (AR) Bulk – 50 Cards",
+      "region": "japanese",
+      "category": "Bulk Art Rares",
+      "set_code": null,
+      "pricing_type": "flat_bundle",
+      "tiers": null,
+      "flat_price": 150,
+      "status": "available",
+      "status_reason": null,
+      "image": "./images/ar-bulk.jpg",
+      "image_source": "stock photo (random Japanese ARs)",
+      "contents": "50 random Japanese Art Rare (AR) cards, assorted Pokémon and sets",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "lot",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T02:58:50.126Z"
+    },
+    {
+      "id": "jp-japanese-art-rare-ar-bulk-100-cards",
+      "name": "Japanese Art Rare (AR) Bulk – 100 Cards",
+      "region": "japanese",
+      "category": "Bulk Art Rares",
+      "set_code": null,
+      "pricing_type": "flat_bundle",
+      "tiers": null,
+      "flat_price": 285,
+      "status": "available",
+      "status_reason": null,
+      "image": "./images/ar-bulk.jpg",
+      "image_source": "stock photo (random Japanese ARs)",
+      "contents": "100 random Japanese Art Rare (AR) cards, assorted Pokémon and sets",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "lot",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T02:58:50.126Z"
     },
     {
       "id": "cn-gem-pack-vol-7",

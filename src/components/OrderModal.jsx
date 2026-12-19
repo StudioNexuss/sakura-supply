@@ -7,7 +7,8 @@ export default function OrderModal() {
   const { inquiry, closeInquiry, formatPrice, formatBoth, businessInfo } = useStore();
   const item = inquiry?.item;
   const mode = inquiry?.mode;
-  const isCase = item?.pricing_type === 'flat_case';
+  const isBundle = item?.pricing_type === 'flat_bundle';
+  const isCase = item?.pricing_type === 'flat_case' || isBundle;
   const isQuote = mode === 'quote';
   const minQty = mode === 'wholesale' && !isCase ? 5 : 1;
   const maxQty = mode === 'in_hand' ? Math.max(1, Number(item?.in_hand?.quantity || 1)) : 999;
@@ -25,7 +26,7 @@ export default function OrderModal() {
   if (!item) return null;
 
   const clamp = (n) => Math.min(maxQty, Math.max(minQty, Number.isFinite(n) ? n : minQty));
-  const unitWord = mode === 'in_hand' ? (item.in_hand.unit === 'pack' ? 'pack' : item.in_hand.unit) : isCase ? 'case' : 'box';
+  const unitWord = mode === 'in_hand' ? (item.in_hand.unit === 'pack' ? 'pack' : item.in_hand.unit) : isBundle ? 'lot' : isCase ? 'case' : 'box';
   const plural = (n) => `${n} ${unitWord}${n === 1 ? '' : unitWord === 'box' ? 'es' : 's'}`;
 
   let unitPrice = null; let tier = null;
@@ -35,7 +36,7 @@ export default function OrderModal() {
   const subtotal = unitPrice != null ? unitPrice * qty : null;
 
   const regionLabel = labelFor(item.region);
-  const kind = mode === 'in_hand' ? 'In-hand stock (Melbourne)' : isQuote ? 'Wholesale quote request' : isCase ? `${regionLabel} wholesale • 20-box case` : `${regionLabel} wholesale`;
+  const kind = mode === 'in_hand' ? 'In-hand stock (Melbourne)' : isQuote ? 'Wholesale quote request' : isBundle ? `${regionLabel} wholesale • bulk lot` : isCase ? `${regionLabel} wholesale • 20-box case` : `${regionLabel} wholesale`;
   const lines = [
     `Hi Sakura Supply! I'd like to ${isQuote ? 'request a quote' : 'order'}:`,
     '',
@@ -76,7 +77,7 @@ export default function OrderModal() {
               <h4 className="text-white font-bold text-sm sm:text-base leading-snug">{item.name}</h4>
               {mode === 'in_hand' && <p className="text-xs text-sakura-300/80 mt-1">{item.in_hand.quantity} available • {formatPrice(item.in_hand.price)} per {unitWord}</p>}
               {mode === 'wholesale' && !isCase && <p className="text-xs text-sakura-300/80 mt-1">MOQ: 5x / item (5x total)</p>}
-              {isCase && <p className="text-xs text-sakura-300/80 mt-1">Flat price per 20-box case, no tiers</p>}
+              {isCase && <p className="text-xs text-sakura-300/80 mt-1">{isBundle ? 'Flat price per lot, no tiers' : 'Flat price per 20-box case, no tiers'}</p>}
             </div>
           </div>
 

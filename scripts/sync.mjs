@@ -47,6 +47,7 @@ const CATEGORY_NAMES = {
   '151': 'Collect 151',
   'STANDARD SETS (SLIM ONLY)': 'Standard Sets Slim',
   '30TH': '30th Anniversary',
+  'BULK ART RARES (JAPANESE)': 'Bulk Art Rares',
   'ONE PIECE BOOSTER BOXES (OP)': 'Booster Boxes (OP)',
   'EXTRA BOOSTERS (EB)': 'Extra Boosters (EB)',
   'PREMIUM BOOSTERS (PRB)': 'Premium Boosters (PRB)',
@@ -74,7 +75,7 @@ function parseTab(rows, tab) {
   const dom = { title: null, columns: [], rows: [] };
   const policies = []; const howToOrder = [];
   const order = [];
-  let mode = 'items'; let category = null; let isCaseSection = false;
+  let mode = 'items'; let category = null; let isCaseSection = false; let isBulkSection = false;
   let shipTarget = null;
 
   for (let i = 0; i < rows.length; i++) {
@@ -105,12 +106,12 @@ function parseTab(rows, tab) {
     if (mode === 'how') { if (a) howToOrder.push(a.replace(/^\d+\.\s*/, '')); continue; }
 
     // items mode
-    if (!b && !c && !d && /IN HAND PRICE/i.test(e)) { category = catName(a); order.push(category); isCaseSection = false; continue; }
+    if (!b && !c && !d && /IN HAND PRICE/i.test(e)) { category = catName(a); order.push(category); isCaseSection = false; isBulkSection = false; continue; }
     const restEmpty = !b && !c && !d && !f;
     if (/^Case Name$/i.test(a)) continue;
     if (restEmpty && !e) {
       if (/reach out|please|contact/i.test(a) && a.length > 40) { notes.push({ category, text: a }); continue; }
-      category = catName(a); order.push(category); isCaseSection = /^CASES/i.test(a); continue;
+      category = catName(a); order.push(category); isCaseSection = /^CASES/i.test(a); isBulkSection = /^BULK/i.test(a); continue;
     }
 
     const name = cleanName(a);
@@ -119,7 +120,7 @@ function parseTab(rows, tab) {
     const qtyMatch = String(f).match(/^\s*(\d+)\s*(?:\((.*)\))?/);
     const qty = qtyMatch ? Number(qtyMatch[1]) : 0;
     const qtyNote = qtyMatch && qtyMatch[2] ? qtyMatch[2].trim() : (f && !qtyMatch ? f : null);
-    const paused = isCaseSection ? t1 == null : (t1 == null && t2 == null && t3 == null);
+    const paused = (isCaseSection || isBulkSection) ? t1 == null : (t1 == null && t2 == null && t3 == null);
     const pausedText = [b, c, d].find(x => x && money(x) == null && PAUSE_WORDS.test(x)) || null;
 
     items.push({
@@ -128,9 +129,9 @@ function parseTab(rows, tab) {
       region: tab.region,
       category,
       set_code: setCode(name),
-      pricing_type: isCaseSection ? 'flat_case' : 'tiered',
-      tiers: isCaseSection ? null : { t1, t2, t3 },
-      flat_price: isCaseSection ? t1 : null,
+      pricing_type: isCaseSection ? 'flat_case' : isBulkSection ? 'flat_bundle' : 'tiered',
+      tiers: (isCaseSection || isBulkSection) ? null : { t1, t2, t3 },
+      flat_price: (isCaseSection || isBulkSection) ? t1 : null,
       supplier_paused: paused,
       supplier_note: pausedText,
       in_hand: { price: inHandPrice, quantity: qty, quantity_note: qtyNote },
@@ -142,6 +143,7 @@ function parseTab(rows, tab) {
 // ---------- contents defaults (used until enrichment fills exact contents) ----------
 function defaultContents(it) {
   if (it.pricing_type === 'flat_case') return 'Sealed case of 20 booster boxes';
+  if (it.pricing_type === 'flat_bundle') { const n = (it.name.match(/(\d+)\s*Cards/i) || [])[1]; return `${n ? n + ' ' : ''}random Japanese Art Rare (AR) cards`; }
   if (/gift box|display box|premium deck|special box|futuristic box/i.test(it.name)) return 'Sealed collection box (contents as per official product listing)';
   return 'Sealed booster box';
 }
@@ -149,6 +151,7 @@ function inHandUnit(it) {
   const n = (it.in_hand.quantity_note || '').toLowerCase();
   if (/pack/.test(n)) return 'pack';
   if (/case/.test(n)) return 'case';
+  if (it.pricing_type === 'flat_bundle') return 'lot';
   return it.pricing_type === 'flat_case' ? 'case' : 'box';
 }
 
