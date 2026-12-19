@@ -1,5 +1,5 @@
 import React from 'react';
-import { useStore, TIER_LABELS } from '../context/StoreContext';
+import { useStore, TIER_LABELS, regionShort } from '../context/StoreContext';
 import { CherryBlossomTreeIcon } from './Header';
 import { Check, Clock, MessageCircle, Package } from 'lucide-react';
 
@@ -65,8 +65,8 @@ export function WholesaleCard({ item }) {
         <div>
           <div className="flex items-center justify-between text-xs text-sakura-400 mb-2 gap-2">
             <span className="font-semibold text-sakura-400 truncate">{item.category}</span>
-            <span className="bg-[#181824] px-2 py-0.5 rounded text-[10px] font-medium text-sakura-300 border border-sakura-900/40 shrink-0 capitalize">
-              {item.region}
+            <span className="bg-[#181824] px-2 py-0.5 rounded text-[10px] font-medium text-sakura-300 border border-sakura-900/40 shrink-0">
+              {regionShort(item.region)}
             </span>
           </div>
           <h3 className="font-bold text-white text-sm sm:text-base group-hover:text-sakura-300 transition-colors line-clamp-2 leading-snug">
@@ -139,7 +139,7 @@ export function InHandCard({ item }) {
         <div>
           <div className="flex items-center justify-between text-xs text-sakura-400 mb-2 gap-2">
             <span className="font-semibold text-sakura-400 truncate">{unitLabel}</span>
-            <span className="bg-[#181824] px-2 py-0.5 rounded text-[10px] font-medium text-sakura-300 border border-sakura-900/40 shrink-0 capitalize">{item.region}</span>
+            <span className="bg-[#181824] px-2 py-0.5 rounded text-[10px] font-medium text-sakura-300 border border-sakura-900/40 shrink-0">{regionShort(item.region)}</span>
           </div>
           <h3 className="font-bold text-white text-sm sm:text-base leading-snug line-clamp-2">{item.name}</h3>
           <div className="mt-3 text-xs text-sakura-200/80 flex items-start gap-1.5">

@@ -1,12 +1,14 @@
 import React, { useMemo, useState } from 'react';
-import { useStore, matchesSearch } from '../../context/StoreContext';
+import { useStore, matchesSearch, REGIONS, regionLabel } from '../../context/StoreContext';
 import { WholesaleCard } from '../ProductCard';
 import { Boxes, Search, X, MessageCircle, Info } from 'lucide-react';
 
 export function RegionTabs({ region, setRegion, counts }) {
+  const { catalog } = useStore();
+  const tabs = REGIONS.filter((r) => !catalog || catalog.regions?.[r.id]);
   return (
-    <div className="flex items-center gap-1.5 bg-[#171722] p-1 rounded-2xl self-start border border-sakura-950/40">
-      {[['japanese', '🇯🇵 Japanese'], ['chinese', '🇨🇳 Chinese']].map(([id, label]) => (
+    <div className="flex items-center gap-1.5 bg-[#171722] p-1 rounded-2xl self-start border border-sakura-950/40 flex-wrap">
+      {tabs.map(({ id, tab: label }) => (
         <button
           key={id}
           onClick={() => setRegion(id)}
@@ -25,10 +27,7 @@ export default function WholesaleSection() {
   const [category, setCategory] = useState('all');
 
   const regionMeta = catalog?.regions?.[region];
-  const counts = useMemo(() => ({
-    japanese: items.filter((i) => i.region === 'japanese').length,
-    chinese: items.filter((i) => i.region === 'chinese').length,
-  }), [items]);
+  const counts = useMemo(() => Object.fromEntries(REGIONS.map((r) => [r.id, items.filter((i) => i.region === r.id).length])), [items]);
 
   const regionItems = items.filter((i) => i.region === region && matchesSearch(i, searchQuery));
   const categories = (regionMeta?.category_order || []).filter(
@@ -109,7 +108,7 @@ export default function WholesaleSection() {
                   <div key={idx} className="mb-4 bg-[#101016] border border-sakura-900/40 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <p className="text-xs sm:text-sm text-sakura-200/80 flex items-start gap-2"><Info className="w-4 h-4 text-sakura-400 shrink-0 mt-0.5" />{n.text}</p>
                     <button
-                      onClick={() => openInquiry({ id: `${region}-${cat}`, name: `${cat} (${region === 'japanese' ? 'Japanese' : 'Chinese'})`, region, category: cat, pricing_type: 'quote' }, 'quote')}
+                      onClick={() => openInquiry({ id: `${region}-${cat}`, name: `${cat} (${regionLabel(region)})`, region, category: cat, pricing_type: 'quote' }, 'quote')}
                       className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-bold text-xs bg-sakura-600/30 hover:bg-sakura-600 text-sakura-200 hover:text-white border border-sakura-500/40"
                     >
                       <MessageCircle className="w-3.5 h-3.5" /> Request a quote

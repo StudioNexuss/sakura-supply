@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useStore, tierFor, TIER_LABELS } from '../context/StoreContext';
+import { useStore, tierFor, TIER_LABELS, regionLabel as labelFor } from '../context/StoreContext';
 import { ProductImage } from './ProductCard';
 import { X, Minus, Plus, MessageCircle, Mail, Copy, Check } from 'lucide-react';
 
@@ -34,7 +34,7 @@ export default function OrderModal() {
   else if (mode === 'wholesale') { tier = tierFor(qty); unitPrice = item.tiers?.[tier]; }
   const subtotal = unitPrice != null ? unitPrice * qty : null;
 
-  const regionLabel = item.region === 'chinese' ? 'Chinese' : 'Japanese';
+  const regionLabel = labelFor(item.region);
   const kind = mode === 'in_hand' ? 'In-hand stock (Melbourne)' : isQuote ? 'Wholesale quote request' : isCase ? `${regionLabel} wholesale • 20-box case` : `${regionLabel} wholesale`;
   const lines = [
     `Hi Sakura Supply! I'd like to ${isQuote ? 'request a quote' : 'order'}:`,

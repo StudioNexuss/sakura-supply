@@ -13,6 +13,7 @@ const SHEET_ID = '15GllIr2xJ59yYCDlMuR8NSR0L-2XMwvuunJXO0SPiFA';
 const TABS = [
   { region: 'japanese', label: 'Japanese', gid: '826218270', prefix: 'jp' },
   { region: 'chinese', label: 'Chinese', gid: '1464915228', prefix: 'cn' },
+  { region: 'onepiece', label: 'One Piece', gid: '1323744558', prefix: 'op' },
 ];
 const PAUSE_WORDS = /(paused|sold\s*out|unavailable|n\/?a|tbc|tba|out of stock|no stock|-{1,})/i;
 
@@ -46,6 +47,9 @@ const CATEGORY_NAMES = {
   '151': 'Collect 151',
   'STANDARD SETS (SLIM ONLY)': 'Standard Sets Slim',
   '30TH': '30th Anniversary',
+  'ONE PIECE BOOSTER BOXES (OP)': 'Booster Boxes (OP)',
+  'EXTRA BOOSTERS (EB)': 'Extra Boosters (EB)',
+  'PREMIUM BOOSTERS (PRB)': 'Premium Boosters (PRB)',
 };
 const catName = raw => {
   const k = raw.toUpperCase().trim();
@@ -53,7 +57,7 @@ const catName = raw => {
   if (k.startsWith('CASES')) return '20-Box Cases';
   return titleCase(raw);
 };
-const setCode = name => { const m = name.match(/\(([A-Z]{1,3}\d+[a-zA-Z]?)\)\s*$/); return m ? m[1] : null; };
+const setCode = name => { const m = name.match(/\(([A-Z]{1,3}-?\d+[a-zA-Z]?)\)\s*$/) || name.match(/^((?:OP|EB|PRB|ST)-\d+)\b/); return m ? m[1] : null; };
 const cleanName = name => name.replace(/\s+/g, ' ').trim();
 
 async function getText(url) {

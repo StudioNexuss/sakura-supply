@@ -62,7 +62,7 @@ export function CurrencyToggle({ compact = false }) {
 
 export const NAV_LINKS = [
   { id: 'top', label: 'Home', icon: Home, desc: 'Welcome & overview' },
-  { id: 'wholesale', label: 'Wholesale', icon: Boxes, desc: 'Japanese & Chinese tiered pricing' },
+  { id: 'wholesale', label: 'Wholesale', icon: Boxes, desc: 'Pokémon JP & CN, One Piece JP' },
   { id: 'in-hand', label: 'In-Hand Stock', icon: PackageCheck, desc: 'Ready to ship from Melbourne' },
   { id: 'policies', label: 'Policies & How We Operate', icon: FileText, desc: 'MOQs, shipping, deposits & terms' },
   { id: 'reviews', label: 'Reviews', icon: Star, desc: 'Collector feedback' },
@@ -95,7 +95,7 @@ export default function Header() {
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1.5 text-sakura-300 font-semibold">
               <span className="w-1.5 h-1.5 rounded-full bg-sakura-400 animate-pulse" />
-              Melbourne, VIC &bull; JP &amp; CN Pokémon TCG
+              Melbourne, VIC &bull; Pokémon &amp; One Piece TCG
             </span>
             <span className="hidden md:inline text-sakura-900">|</span>
             <a href={`https://wa.me/${businessInfo.whatsappDigits}`} target="_blank" rel="noopener noreferrer" className="hidden md:inline-flex items-center gap-1 text-sakura-400/80 hover:text-white">
