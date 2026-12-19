@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-19T01:28:54.146Z",
+  "synced_at": "2026-12-19T01:29:29.007Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -1857,9 +1857,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 57,
-        "t2": 52,
-        "t3": 47
+        "t1": 53,
+        "t2": 50,
+        "t3": 45
       },
       "flat_price": null,
       "status": "available",
@@ -1888,9 +1888,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 57,
-        "t2": 52,
-        "t3": 47
+        "t1": 53,
+        "t2": 50,
+        "t3": 45
       },
       "flat_price": null,
       "status": "available",
@@ -1919,9 +1919,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 50,
-        "t2": 40,
-        "t3": 35
+        "t1": 39,
+        "t2": 37,
+        "t3": 33
       },
       "flat_price": null,
       "status": "available",
@@ -1950,9 +1950,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 118,
-        "t2": 113,
-        "t3": 88
+        "t1": 100,
+        "t2": 95,
+        "t3": 86
       },
       "flat_price": null,
       "status": "available",
@@ -1981,9 +1981,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 46,
-        "t2": 41,
-        "t3": 36
+        "t1": 40,
+        "t2": 38,
+        "t3": 34
       },
       "flat_price": null,
       "status": "available",
@@ -2012,9 +2012,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 46,
-        "t2": 41,
-        "t3": 36
+        "t1": 40,
+        "t2": 38,
+        "t3": 34
       },
       "flat_price": null,
       "status": "available",
@@ -2043,9 +2043,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 57,
-        "t2": 52,
-        "t3": 47
+        "t1": 53,
+        "t2": 50,
+        "t3": 45
       },
       "flat_price": null,
       "status": "available",
