@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-19T01:14:27.684Z",
+  "synced_at": "2026-12-19T01:28:54.146Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -803,8 +803,8 @@
       "set_code": "M7",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 95,
-        "t2": 85,
+        "t1": 85,
+        "t2": 80,
         "t3": 70
       },
       "flat_price": null,
@@ -834,8 +834,8 @@
       "set_code": "M6",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 100,
-        "t2": 75,
+        "t1": 85,
+        "t2": 80,
         "t3": 70
       },
       "flat_price": null,
@@ -896,9 +896,9 @@
       "set_code": "M4",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 100,
+        "t1": 90,
         "t2": 85,
-        "t3": 80
+        "t3": 75
       },
       "flat_price": null,
       "status": "available",
@@ -927,7 +927,7 @@
       "set_code": "M3",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 95,
+        "t1": 90,
         "t2": 85,
         "t3": 75
       },
@@ -958,9 +958,9 @@
       "set_code": "M2",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 170,
+        "t1": 175,
         "t2": 165,
-        "t3": 155
+        "t3": 150
       },
       "flat_price": null,
       "status": "available",
@@ -989,8 +989,8 @@
       "set_code": "M1L",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 95,
-        "t2": 90,
+        "t1": 100,
+        "t2": 95,
         "t3": 85
       },
       "flat_price": null,
@@ -1020,9 +1020,9 @@
       "set_code": "M1S",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 95,
+        "t1": 90,
         "t2": 85,
-        "t3": 80
+        "t3": 75
       },
       "flat_price": null,
       "status": "available",
@@ -1051,8 +1051,8 @@
       "set_code": "M6a",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 200,
-        "t2": 195,
+        "t1": 210,
+        "t2": 200,
         "t3": 180
       },
       "flat_price": null,
@@ -1082,8 +1082,8 @@
       "set_code": "M2a",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 128,
-        "t2": 118,
+        "t1": 140,
+        "t2": 130,
         "t3": 115
       },
       "flat_price": null,
@@ -1113,7 +1113,7 @@
       "set_code": "SV11b",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 230,
+        "t1": 235,
         "t2": 220,
         "t3": 200
       },
@@ -1144,7 +1144,7 @@
       "set_code": "SV11w",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 220,
+        "t1": 225,
         "t2": 210,
         "t3": 190
       },
@@ -1176,8 +1176,8 @@
       "pricing_type": "tiered",
       "tiers": {
         "t1": 185,
-        "t2": 165,
-        "t3": 160
+        "t2": 175,
+        "t3": 155
       },
       "flat_price": null,
       "status": "available",
@@ -1206,9 +1206,9 @@
       "set_code": "SV4a",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 190,
+        "t1": 185,
         "t2": 175,
-        "t3": 160
+        "t3": 155
       },
       "flat_price": null,
       "status": "available",
@@ -1237,8 +1237,8 @@
       "set_code": "SV2a",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 445,
-        "t2": 435,
+        "t1": 490,
+        "t2": 465,
         "t3": 420
       },
       "flat_price": null,
@@ -1268,9 +1268,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 150,
+        "t1": 140,
         "t2": 130,
-        "t3": 120
+        "t3": 115
       },
       "flat_price": null,
       "status": "available",
@@ -1299,9 +1299,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 140,
+        "t1": 130,
         "t2": 120,
-        "t3": 110
+        "t3": 105
       },
       "flat_price": null,
       "status": "available",
@@ -1330,9 +1330,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 140,
+        "t1": 130,
         "t2": 120,
-        "t3": 110
+        "t3": 105
       },
       "flat_price": null,
       "status": "available",
@@ -1361,9 +1361,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 490,
-        "t2": 470,
-        "t3": 440
+        "t1": 505,
+        "t2": 480,
+        "t3": 435
       },
       "flat_price": null,
       "status": "available",
@@ -1392,7 +1392,7 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 160,
+        "t1": 145,
         "t2": 135,
         "t3": 120
       },
@@ -1423,9 +1423,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 47,
-        "t2": 45,
-        "t3": 41
+        "t1": 46,
+        "t2": 43,
+        "t3": 39
       },
       "flat_price": null,
       "status": "available",
@@ -1454,9 +1454,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 53,
-        "t2": 50,
-        "t3": 40
+        "t1": 45,
+        "t2": 42,
+        "t3": 38
       },
       "flat_price": null,
       "status": "available",
@@ -1485,9 +1485,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 56,
-        "t2": 51,
-        "t3": 47
+        "t1": 53,
+        "t2": 50,
+        "t3": 45
       },
       "flat_price": null,
       "status": "available",
@@ -1516,9 +1516,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 46,
-        "t2": 43,
-        "t3": 40
+        "t1": 45,
+        "t2": 42,
+        "t3": 38
       },
       "flat_price": null,
       "status": "available",
@@ -1547,9 +1547,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 113,
-        "t2": 108,
-        "t3": 103
+        "t1": 118,
+        "t2": 112,
+        "t3": 101
       },
       "flat_price": null,
       "status": "available",
@@ -1578,9 +1578,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 107,
-        "t2": 101,
-        "t3": 92
+        "t1": 104,
+        "t2": 99,
+        "t3": 90
       },
       "flat_price": null,
       "status": "available",
@@ -1609,9 +1609,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 273,
-        "t2": 263,
-        "t3": 253
+        "t1": 291,
+        "t2": 277,
+        "t3": 251
       },
       "flat_price": null,
       "status": "available",
@@ -1640,9 +1640,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 121,
-        "t2": 116,
-        "t3": 111
+        "t1": 126,
+        "t2": 120,
+        "t3": 109
       },
       "flat_price": null,
       "status": "available",
@@ -1671,9 +1671,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 191,
-        "t2": 181,
-        "t3": 171
+        "t1": 196,
+        "t2": 186,
+        "t3": 169
       },
       "flat_price": null,
       "status": "available",
@@ -1702,9 +1702,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 255,
-        "t2": 240,
-        "t3": 225
+        "t1": 259,
+        "t2": 246,
+        "t3": 223
       },
       "flat_price": null,
       "status": "available",
@@ -1733,9 +1733,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 367,
-        "t2": 347,
-        "t3": 337
+        "t1": 388,
+        "t2": 369,
+        "t3": 335
       },
       "flat_price": null,
       "status": "available",
@@ -1764,9 +1764,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 221,
-        "t2": 206,
-        "t3": 201
+        "t1": 230,
+        "t2": 219,
+        "t3": 199
       },
       "flat_price": null,
       "status": "available",
@@ -1795,9 +1795,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 190,
-        "t2": 180,
-        "t3": 170
+        "t1": 195,
+        "t2": 185,
+        "t3": 168
       },
       "flat_price": null,
       "status": "available",
@@ -1826,9 +1826,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 224,
-        "t2": 214,
-        "t3": 199
+        "t1": 228,
+        "t2": 217,
+        "t3": 197
       },
       "flat_price": null,
       "status": "available",
@@ -2075,8 +2075,8 @@
       "pricing_type": "tiered",
       "tiers": {
         "t1": 126,
-        "t2": 116,
-        "t3": 111
+        "t2": 120,
+        "t3": 109
       },
       "flat_price": null,
       "status": "available",
@@ -2105,9 +2105,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 280,
-        "t2": 265,
-        "t3": 250
+        "t1": 287,
+        "t2": 273,
+        "t3": 248
       },
       "flat_price": null,
       "status": "available",
@@ -2136,9 +2136,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 329,
-        "t2": 324,
-        "t3": 309
+        "t1": 355,
+        "t2": 338,
+        "t3": 307
       },
       "flat_price": null,
       "status": "available",
@@ -2545,7 +2545,7 @@
       "set_code": "OP-18",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 90,
+        "t1": 85,
         "t2": 80,
         "t3": 70
       },
@@ -2576,9 +2576,9 @@
       "set_code": "OP-17",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 110,
-        "t2": 100,
-        "t3": 90
+        "t1": 100,
+        "t2": 95,
+        "t3": 85
       },
       "flat_price": null,
       "status": "available",
@@ -2607,9 +2607,9 @@
       "set_code": "OP-16",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 105,
-        "t2": 95,
-        "t3": 85
+        "t1": 95,
+        "t2": 90,
+        "t3": 80
       },
       "flat_price": null,
       "status": "available",
@@ -2638,7 +2638,7 @@
       "set_code": "OP-15",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 105,
+        "t1": 100,
         "t2": 95,
         "t3": 85
       },
@@ -2700,8 +2700,8 @@
       "set_code": "OP-13",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 195,
-        "t2": 185,
+        "t1": 205,
+        "t2": 195,
         "t3": 175
       },
       "flat_price": null,
@@ -2731,8 +2731,8 @@
       "set_code": "OP-12",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 185,
-        "t2": 175,
+        "t1": 195,
+        "t2": 185,
         "t3": 165
       },
       "flat_price": null,
@@ -2762,8 +2762,8 @@
       "set_code": "OP-11",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 295,
-        "t2": 280,
+        "t1": 310,
+        "t2": 295,
         "t3": 265
       },
       "flat_price": null,
@@ -2793,8 +2793,8 @@
       "set_code": "OP-10",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 140,
-        "t2": 130,
+        "t1": 145,
+        "t2": 135,
         "t3": 120
       },
       "flat_price": null,
@@ -2824,8 +2824,8 @@
       "set_code": "OP-09",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 180,
-        "t2": 170,
+        "t1": 190,
+        "t2": 180,
         "t3": 160
       },
       "flat_price": null,
@@ -2855,8 +2855,8 @@
       "set_code": "OP-08",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 140,
-        "t2": 130,
+        "t1": 145,
+        "t2": 135,
         "t3": 120
       },
       "flat_price": null,
@@ -2886,8 +2886,8 @@
       "set_code": "OP-07",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 180,
-        "t2": 170,
+        "t1": 190,
+        "t2": 180,
         "t3": 160
       },
       "flat_price": null,
@@ -2917,9 +2917,9 @@
       "set_code": "OP-06",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 250,
-        "t2": 240,
-        "t3": 225
+        "t1": 260,
+        "t2": 245,
+        "t3": 220
       },
       "flat_price": null,
       "status": "available",
@@ -2948,9 +2948,9 @@
       "set_code": "OP-05",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 600,
-        "t2": 575,
-        "t3": 545
+        "t1": 625,
+        "t2": 595,
+        "t3": 540
       },
       "flat_price": null,
       "status": "available",
@@ -2979,9 +2979,9 @@
       "set_code": "OP-04",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 200,
-        "t2": 190,
-        "t3": 180
+        "t1": 205,
+        "t2": 195,
+        "t3": 175
       },
       "flat_price": null,
       "status": "available",
@@ -3010,9 +3010,9 @@
       "set_code": "OP-03",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 190,
-        "t2": 180,
-        "t3": 170
+        "t1": 195,
+        "t2": 185,
+        "t3": 165
       },
       "flat_price": null,
       "status": "available",
@@ -3041,8 +3041,8 @@
       "set_code": "OP-02",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 210,
-        "t2": 200,
+        "t1": 225,
+        "t2": 210,
         "t3": 190
       },
       "flat_price": null,
@@ -3072,8 +3072,8 @@
       "set_code": "OP-01",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 345,
-        "t2": 330,
+        "t1": 365,
+        "t2": 345,
         "t3": 310
       },
       "flat_price": null,
@@ -3103,7 +3103,7 @@
       "set_code": "EB-05",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 110,
+        "t1": 105,
         "t2": 100,
         "t3": 90
       },
@@ -3136,7 +3136,7 @@
       "tiers": {
         "t1": 165,
         "t2": 155,
-        "t3": 145
+        "t3": 140
       },
       "flat_price": null,
       "status": "available",
@@ -3165,8 +3165,8 @@
       "set_code": "EB-03",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 140,
-        "t2": 130,
+        "t1": 145,
+        "t2": 135,
         "t3": 120
       },
       "flat_price": null,
@@ -3196,8 +3196,8 @@
       "set_code": "EB-02",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 380,
-        "t2": 365,
+        "t1": 400,
+        "t2": 380,
         "t3": 345
       },
       "flat_price": null,
@@ -3227,8 +3227,8 @@
       "set_code": "EB-01",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 210,
-        "t2": 200,
+        "t1": 225,
+        "t2": 210,
         "t3": 190
       },
       "flat_price": null,
@@ -3260,7 +3260,7 @@
       "tiers": {
         "t1": 140,
         "t2": 130,
-        "t3": 120
+        "t3": 115
       },
       "flat_price": null,
       "status": "available",
@@ -3289,9 +3289,9 @@
       "set_code": "PRB-01",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 220,
-        "t2": 210,
-        "t3": 200
+        "t1": 230,
+        "t2": 215,
+        "t3": 195
       },
       "flat_price": null,
       "status": "available",
