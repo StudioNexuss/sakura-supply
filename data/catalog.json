@@ -2,15 +2,15 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-19T02:58:50.126Z",
+  "synced_at": "2026-12-19T22:30:19.722Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
       "moq": [
-        "5x / ITEM",
+        "5 ITEMS",
         "5x TOTAL"
       ],
-      "last_price_update": "19/12/26",
+      "last_price_update": "20/12/26",
       "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
       "category_order": [
         "Mega Evolution Standard",
@@ -278,7 +278,7 @@
         "5x / ITEM",
         "5x TOTAL"
       ],
-      "last_price_update": "19/12/26",
+      "last_price_update": "20/12/26",
       "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
       "category_order": [
         "Gem Pack",
@@ -816,10 +816,10 @@
       "contents": "Booster box: 30 packs × 5 cards",
       "pack_contents": "1 booster pack (5 cards)",
       "in_hand": {
-        "listed": true,
-        "status": "available",
-        "price": 85,
-        "quantity": 2,
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
         "unit": "box",
         "quantity_note": null
       },
