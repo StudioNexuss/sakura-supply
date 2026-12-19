@@ -6,6 +6,7 @@ export const BUSINESS_INFO = {
   "email": "sakurasupplyau@gmail.com",
   "whatsapp": "+61 493 380 711",
   "whatsappDigits": "61493380711",
+  "facebookGroup": "",
   "paymentMethods": "Wise, PayID or PayPal (buyer covers any fees)",
   "shortIntro": "Sakura Supply is a Melbourne-based importer of factory-sealed Japanese and Simplified Chinese Pokémon TCG product. Order wholesale direct from Japan and China at tiered pricing, or pick up ready-to-ship stock we already hold in Melbourne.",
   "shippingNotice": "International freight via FedEx (Japan) and DHL (China) to Melbourne, then Australia Post nationwide or local pick-up."

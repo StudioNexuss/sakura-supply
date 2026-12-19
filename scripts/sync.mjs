@@ -185,8 +185,8 @@ async function main() {
       let status = it.supplier_paused ? 'temporarily_unavailable' : 'available';
       if (pinned) status = pinned;
       const unit = inHandUnit(it);
-      const wasInHand = !!(old && old.in_hand && old.in_hand.listed);
-      const listed = it.in_hand.quantity > 0 || it.in_hand.price != null || wasInHand;
+      // Shown in In-Hand when there is stock, or an in-hand price is still set (then greyed out at 0 qty).
+      const listed = it.in_hand.quantity > 0 || it.in_hand.price != null;
       const inHandStatus = pinned === 'removed' ? 'removed'
         : (it.in_hand.quantity > 0 && it.in_hand.price != null ? 'available' : 'temporarily_unavailable');
       const merged = {

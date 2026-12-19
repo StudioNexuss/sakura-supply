@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-19T00:30:35.760Z",
+  "synced_at": "2026-12-19T01:06:09.806Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -558,7 +558,7 @@
         "listed": true,
         "status": "available",
         "price": 85,
-        "quantity": 3,
+        "quantity": 2,
         "unit": "box",
         "quantity_note": null
       },
@@ -834,12 +834,12 @@
       "contents": "Booster box (High Class Pack): 10 packs × 10 cards",
       "pack_contents": "1 booster pack (10 cards)",
       "in_hand": {
-        "listed": true,
-        "status": "available",
-        "price": 7,
-        "quantity": 3,
-        "unit": "pack",
-        "quantity_note": "individual booster packs"
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
       },
       "needs_enrichment": false,
       "contents_verified": true,
@@ -1671,10 +1671,10 @@
       "contents": "Slim booster box: 15 packs × 5 cards",
       "pack_contents": "1 booster pack (5 cards)",
       "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
+        "listed": true,
+        "status": "available",
+        "price": 45,
+        "quantity": 11,
         "unit": "box",
         "quantity_note": null
       },

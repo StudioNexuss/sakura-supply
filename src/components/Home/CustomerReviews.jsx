@@ -1,10 +1,10 @@
 import React from 'react';
 import { useStore } from '../../context/StoreContext';
 import { CherryBlossomTreeIcon } from '../Header';
-import { Star, CheckCircle2 } from 'lucide-react';
+import { Star, CheckCircle2, Users, ArrowRight } from 'lucide-react';
 
 export default function CustomerReviews() {
-  const { reviews } = useStore();
+  const { reviews, businessInfo } = useStore();
   const displayOrders = 220;
   const allReviews = reviews && reviews.length > 0 ? reviews : [];
 
@@ -97,6 +97,25 @@ export default function CustomerReviews() {
           ))}
         </div>
 
+        {businessInfo.facebookGroup && (
+          <a
+            href={businessInfo.facebookGroup}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 group flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#101018] hover:bg-[#141420] border border-sakura-900/40 hover:border-sakura-500/40 rounded-3xl p-5 transition-all"
+          >
+            <span className="flex items-center gap-3">
+              <span className="w-10 h-10 rounded-xl bg-sakura-950 border border-sakura-800/40 flex items-center justify-center text-sakura-400 shrink-0"><Users className="w-5 h-5" /></span>
+              <span>
+                <span className="block text-white font-bold text-sm">More reviews in our Facebook group</span>
+                <span className="block text-xs text-sakura-300/70">Buyer feedback, new arrivals and stock drops</span>
+              </span>
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sakura-600/30 group-hover:bg-sakura-600 text-sakura-200 group-hover:text-white border border-sakura-500/40 font-bold text-xs self-start sm:self-auto">
+              Join the group <ArrowRight className="w-3.5 h-3.5" />
+            </span>
+          </a>
+        )}
       </div>
     </section>
   );
