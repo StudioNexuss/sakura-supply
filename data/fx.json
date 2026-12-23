@@ -1,8 +1,8 @@
 {
   "base": "AUD",
   "quote": "JPY",
-  "rate": 105.121,
+  "rate": 104.979,
   "provider": "Wise mid-market",
-  "rate_time": "2026-12-22T22:29:05.018Z",
-  "fetched_at": "2026-12-22T22:29:19.174Z"
+  "rate_time": "2026-12-23T03:41:05.017Z",
+  "fetched_at": "2026-12-23T03:41:07.477Z"
 }
