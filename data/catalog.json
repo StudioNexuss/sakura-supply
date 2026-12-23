@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-23T03:41:07.477Z",
+  "synced_at": "2026-12-23T22:29:09.273Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -10,7 +10,7 @@
         "5 ITEMS",
         "5x TOTAL"
       ],
-      "last_price_update": "23/12/26",
+      "last_price_update": "24/12/26",
       "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
       "category_order": [
         "Mega Evolution Standard",
@@ -278,7 +278,7 @@
         "5x / ITEM",
         "5x TOTAL"
       ],
-      "last_price_update": "23/12/26",
+      "last_price_update": "24/12/26",
       "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
       "category_order": [
         "Gem Pack",
@@ -928,9 +928,9 @@
       "set_code": "M3",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 90,
-        "t2": 85,
-        "t3": 75
+        "t1": 85,
+        "t2": 80,
+        "t3": 70
       },
       "flat_price": null,
       "status": "available",
@@ -959,9 +959,9 @@
       "set_code": "M2",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 175,
-        "t2": 165,
-        "t3": 150
+        "t1": 170,
+        "t2": 160,
+        "t3": 145
       },
       "flat_price": null,
       "status": "available",
@@ -2160,9 +2160,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 261,
-        "t2": 248,
-        "t3": 225
+        "t1": 243,
+        "t2": 231,
+        "t3": 210
       },
       "flat_price": null,
       "status": "available",
@@ -2492,7 +2492,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 684,
+      "flat_price": 683,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l960_9.webp?v=1782193304",
