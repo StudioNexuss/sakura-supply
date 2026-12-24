@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-24T03:43:33.801Z",
+  "synced_at": "2026-12-24T22:31:17.804Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -10,7 +10,7 @@
         "5 ITEMS",
         "5x TOTAL"
       ],
-      "last_price_update": "24/12/26",
+      "last_price_update": "25/12/26",
       "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
       "category_order": [
         "Mega Evolution Standard",
@@ -278,7 +278,7 @@
         "5x / ITEM",
         "5x TOTAL"
       ],
-      "last_price_update": "24/12/26",
+      "last_price_update": "25/12/26",
       "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
       "category_order": [
         "Gem Pack",
@@ -804,9 +804,9 @@
       "set_code": "M7",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 80,
-        "t2": 75,
-        "t3": 65
+        "t1": 75,
+        "t2": 70,
+        "t3": 60
       },
       "flat_price": null,
       "status": "available",
@@ -897,9 +897,9 @@
       "set_code": "M4",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 90,
-        "t2": 85,
-        "t3": 75
+        "t1": 85,
+        "t2": 80,
+        "t3": 70
       },
       "flat_price": null,
       "status": "available",
@@ -1052,9 +1052,9 @@
       "set_code": "M6a",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 200,
-        "t2": 190,
-        "t3": 170
+        "t1": 195,
+        "t2": 185,
+        "t3": 165
       },
       "flat_price": null,
       "status": "available",
@@ -1114,9 +1114,9 @@
       "set_code": "SV11b",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 235,
-        "t2": 220,
-        "t3": 200
+        "t1": 230,
+        "t2": 215,
+        "t3": 195
       },
       "flat_price": null,
       "status": "available",
@@ -1362,9 +1362,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 505,
-        "t2": 480,
-        "t3": 435
+        "t1": 500,
+        "t2": 475,
+        "t3": 430
       },
       "flat_price": null,
       "status": "available",
@@ -1633,9 +1633,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 104,
-        "t2": 99,
-        "t3": 90
+        "t1": 103,
+        "t2": 98,
+        "t3": 89
       },
       "flat_price": null,
       "status": "available",
@@ -1664,9 +1664,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 289,
-        "t2": 275,
-        "t3": 250
+        "t1": 288,
+        "t2": 274,
+        "t3": 249
       },
       "flat_price": null,
       "status": "available",
@@ -1757,9 +1757,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 258,
-        "t2": 245,
-        "t3": 222
+        "t1": 257,
+        "t2": 244,
+        "t3": 221
       },
       "flat_price": null,
       "status": "available",
@@ -1788,9 +1788,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 386,
-        "t2": 367,
-        "t3": 333
+        "t1": 385,
+        "t2": 366,
+        "t3": 332
       },
       "flat_price": null,
       "status": "available",
@@ -1850,9 +1850,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 194,
-        "t2": 184,
-        "t3": 167
+        "t1": 193,
+        "t2": 183,
+        "t3": 166
       },
       "flat_price": null,
       "status": "available",
@@ -1881,9 +1881,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 227,
-        "t2": 216,
-        "t3": 196
+        "t1": 226,
+        "t2": 215,
+        "t3": 195
       },
       "flat_price": null,
       "status": "available",
@@ -2160,9 +2160,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 243,
-        "t2": 231,
-        "t3": 210
+        "t1": 242,
+        "t2": 230,
+        "t3": 209
       },
       "flat_price": null,
       "status": "available",
@@ -2191,9 +2191,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 353,
-        "t2": 336,
-        "t3": 305
+        "t1": 352,
+        "t2": 335,
+        "t3": 304
       },
       "flat_price": null,
       "status": "available",
@@ -2222,7 +2222,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 1007,
+      "flat_price": 1005,
       "status": "available",
       "status_reason": null,
       "image": null,
@@ -2249,7 +2249,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 896,
+      "flat_price": 894,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/PokemonGemPackVol.7BoosterDisplay_SimplifiedChineseEdition.png?v=1793136340",
@@ -2276,7 +2276,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 670,
+      "flat_price": 668,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gemstone-volume6-booster-box-cbb6c-simplified-chinese-9845486.jpg?v=1787526839",
@@ -2303,7 +2303,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 1054,
+      "flat_price": 1052,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Pokemon-Gem-Pack-volume-5-Booster-Box-Chinese-TCG.webp?v=1776305284",
@@ -2330,7 +2330,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 762,
+      "flat_price": 761,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Screenshot2026-04-16121645.png?v=1776308057",
@@ -2357,7 +2357,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 914,
+      "flat_price": 912,
       "status": "available",
       "status_reason": null,
       "image": "https://fortunatcg.co.uk/cdn/shop/files/bb-5.png?v=1793878244&width=1200",
@@ -2384,7 +2384,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 914,
+      "flat_price": 912,
       "status": "available",
       "status_reason": null,
       "image": "https://fortunatcg.co.uk/cdn/shop/files/wf-5.png?v=1793878244&width=1200",
@@ -2411,7 +2411,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 631,
+      "flat_price": 630,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Slim.jpg?v=1784867108",
@@ -2438,7 +2438,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 1408,
+      "flat_price": 1405,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_10_f390e72f-a844-4ed7-bff7-f8e91a590fba.webp?v=1782346835",
@@ -2465,7 +2465,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 668,
+      "flat_price": 667,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/imgi_12_New_Project_2.webp?v=1781572907",
@@ -2492,7 +2492,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 683,
+      "flat_price": 682,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l960_9.webp?v=1782193304",
@@ -2519,7 +2519,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 662,
+      "flat_price": 661,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_83.webp?v=1781568379",
@@ -2546,7 +2546,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 631,
+      "flat_price": 630,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_84.png?v=1782193304",
@@ -2573,7 +2573,7 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 897,
+      "flat_price": 896,
       "status": "available",
       "status_reason": null,
       "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-bcf8ffcd84f9.png/victory-turn-booster-box-5-cards-per-pack-china.png",
@@ -2879,9 +2879,9 @@
       "set_code": "OP-09",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 190,
-        "t2": 180,
-        "t3": 160
+        "t1": 185,
+        "t2": 175,
+        "t3": 155
       },
       "flat_price": null,
       "status": "available",
@@ -3003,9 +3003,9 @@
       "set_code": "OP-05",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 625,
-        "t2": 595,
-        "t3": 540
+        "t1": 620,
+        "t2": 590,
+        "t3": 535
       },
       "flat_price": null,
       "status": "available",
@@ -3096,9 +3096,9 @@
       "set_code": "OP-02",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 225,
-        "t2": 210,
-        "t3": 190
+        "t1": 220,
+        "t2": 205,
+        "t3": 185
       },
       "flat_price": null,
       "status": "available",
@@ -3251,9 +3251,9 @@
       "set_code": "EB-02",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 400,
-        "t2": 380,
-        "t3": 345
+        "t1": 395,
+        "t2": 375,
+        "t3": 340
       },
       "flat_price": null,
       "status": "available",
@@ -3282,9 +3282,9 @@
       "set_code": "EB-01",
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 225,
-        "t2": 210,
-        "t3": 190
+        "t1": 220,
+        "t2": 205,
+        "t3": 185
       },
       "flat_price": null,
       "status": "available",
