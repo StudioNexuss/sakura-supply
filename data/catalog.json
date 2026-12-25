@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-24T22:31:17.804Z",
+  "synced_at": "2026-12-25T03:25:01.099Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
