@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-26T03:24:43.110Z",
+  "synced_at": "2026-12-26T22:31:16.716Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -10,7 +10,7 @@
         "5 ITEMS",
         "5x TOTAL"
       ],
-      "last_price_update": "26/12/26",
+      "last_price_update": "27/12/26",
       "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
       "category_order": [
         "Mega Evolution Standard",
@@ -278,7 +278,7 @@
         "5x / ITEM",
         "5x TOTAL"
       ],
-      "last_price_update": "26/12/26",
+      "last_price_update": "27/12/26",
       "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
       "category_order": [
         "Gem Pack",
@@ -1362,9 +1362,9 @@
       "set_code": null,
       "pricing_type": "tiered",
       "tiers": {
-        "t1": 500,
-        "t2": 475,
-        "t3": 430
+        "t1": 475,
+        "t2": 450,
+        "t3": 405
       },
       "flat_price": null,
       "status": "available",
