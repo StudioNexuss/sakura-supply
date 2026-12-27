@@ -1,0 +1,33 @@
+{
+ "note": "Items on Jackson's buy sheet that were NOT listed on the public price list when the master sheet was retired (Dec 27 2026): kept hidden for parity (SV standard sets were 'contact us for price'). Remove an id here to show it.",
+ "ids": [
+  "jp-glory-of-team-rocket-sv10",
+  "jp-battle-partners-sv9",
+  "jp-heatwave-arena-sv9a",
+  "jp-super-electric-breaker-sv8",
+  "jp-stellar-miracle-sv7",
+  "jp-paradise-dragona-sv7a",
+  "jp-transformation-mask-sv6",
+  "jp-night-wanderer-sv6a",
+  "jp-wild-force-sv5k",
+  "jp-cyber-judge-sv5m",
+  "jp-crimson-haze-sv5a",
+  "jp-future-flash-sv4m",
+  "jp-ancient-roar-sv4k",
+  "jp-ruler-of-the-black-flame-sv3",
+  "jp-raging-surf-sv3a",
+  "jp-clay-burst-sv2d",
+  "jp-snow-hazard-sv2p",
+  "jp-violet-ex-sv1v",
+  "jp-scarlet-ex-sv1s",
+  "jp-triple-beat-sv1a",
+  "cn-collect-151-hope-slim",
+  "cn-30th-anniversary-celebration-coin-set-box",
+  "cn-30th-anniversary-dream-figure-blind-box-pikachu",
+  "cn-30th-anniversary-celebration-charizard-collector-s-figure-gift-box-set",
+  "cn-30th-anniversary-celebration-espeon-deluxe-deck-set",
+  "cn-30th-anniversary-celebration-umbreon-deluxe-deck-set",
+  "cn-30th-anniversary-celebration-greninja-card-display-set",
+  "cn-30th-anniversary-celebration-sylveon-card-display-set"
+ ]
+}

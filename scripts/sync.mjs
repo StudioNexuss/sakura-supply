@@ -1,0 +1,135 @@
+#!/usr/bin/env node
+// Sakura Supply daily sync (Dec 27 2026 rewrite).
+// Source of prices/stock: data/source.json, exported each morning from Jackson's PRIVATE buy sheet by the Hark task
+// (tools/export_buy.py; buy prices are never exported). Region copy (MOQ, policies, how-to-order) is frozen in
+// data/region_meta.json; site-only items (AR bulk lots) live in data/static_items.json.
+// Also fetches Wise's mid-market AUD->JPY rate. Rewrites data/catalog.json + data/fx.json. Zero dependencies (Node 18+).
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = path.join(ROOT, 'data');
+const REGIONS = [
+  { region: 'japanese', prefix: 'jp' },
+  { region: 'chinese', prefix: 'cn' },
+  { region: 'onepiece', prefix: 'op' },
+  { region: 'japanese_packs', prefix: 'jpp', unit: 'pack' },
+];
+const readJSON = (f, d = null) => (fs.existsSync(path.join(DATA, f)) ? JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8')) : d);
+const slug = s => s.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, ' ').replace(/[\s_]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
+const isCase = n => /20[- ]box case/i.test(n);
+const key = n => (isCase(n) ? 'case:' : '') + n.toLowerCase().replace(/\(?20[- ]box case\)?/g, ' ').replace(/\bslim\b|\bvol\.?\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
+const setCode = name => { const m = name.match(/\(([A-Z]{1,3}-?\d+[a-zA-Z]?)\)/); return m ? m[1] : null; };
+
+function defaultCategory(region, name) {
+  if (region === 'japanese_packs') return 'Japanese Booster Packs (Unsearched)';
+  if (isCase(name)) return '20-Box Cases';
+  if (region === 'onepiece') return /\(EB-/.test(name) ? 'Extra Boosters (EB)' : /\(PRB-/.test(name) ? 'Premium Boosters (PRB)' : 'Booster Boxes (OP)';
+  if (region === 'chinese') return /slim|jumbo/i.test(name) && /151/.test(name) ? 'Collect 151' : /slim/i.test(name) ? 'Standard Sets Slim' : /gem pack/i.test(name) ? 'Gem Pack' : /30th/i.test(name) ? '30th Anniversary' : 'Misc';
+  return 'Misc';
+}
+function defaultContents(it) {
+  if (it.unit === 'pack') return 'Sealed booster pack (unsearched)';
+  if (it.pricing_type === 'flat_case') return 'Sealed case of 20 booster boxes';
+  if (/gift box|display box|premium deck|special box|futuristic box|deck set|figure|coin set/i.test(it.name)) return 'Sealed collection box (contents as per official product listing)';
+  return 'Sealed booster box';
+}
+async function getText(url) {
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 SakuraSupplySync' }, redirect: 'follow' });
+  if (!res.ok) throw new Error(`${url} -> HTTP ${res.status}`);
+  return res.text();
+}
+
+async function main() {
+  const source = readJSON('source.json');
+  if (!source?.regions) throw new Error('data/source.json missing (run tools/export_buy.py first)');
+  const meta = readJSON('region_meta.json', {});
+  const staticItems = readJSON('static_items.json', { items: [] }).items;
+  const hidden = new Set(readJSON('hidden.json', { ids: [] }).ids);
+  const prev = readJSON('catalog.json', { items: [] });
+  const now = new Date().toISOString();
+  const prevByKey = new Map(); const prevById = new Map();
+  for (const x of prev.items || []) { prevById.set(x.id, x); if (x.pricing_type !== 'flat_bundle') prevByKey.set(`${x.region}|${key(x.name)}`, x); }
+
+  const items = []; const seen = new Set(); const newItems = []; const regions = {};
+  for (const { region, prefix, unit } of REGIONS) {
+    const rows = source.regions[region] || [];
+    if (rows.length < 3) throw new Error(`${region}: only ${rows.length} rows in source.json; refusing to overwrite catalog`);
+    regions[region] = { ...(meta[region] || { label: region, moq: [], category_order: [], category_notes: [], policies: [], how_to_order: [] }), last_price_update: source.last_price_update || meta[region]?.last_price_update || null };
+    for (const r of rows) {
+      const old = prevByKey.get(`${region}|${key(r.name)}`);
+      const name = old?.name || r.name.trim();
+      let id = old?.id || `${prefix}-${slug(name)}`;
+      if (seen.has(id)) id += '-2';
+      seen.add(id);
+      const caseItem = isCase(r.name);
+      const pinned = old?.pinned_status || null;
+      let status = r.no_stock ? 'temporarily_unavailable' : 'available';
+      if (pinned) status = pinned;
+      if (hidden.has(id)) status = 'removed';
+      const q = Number(r.in_hand_qty) || 0;
+      const ihUnit = unit === 'pack' || /pack/i.test(r.in_hand_note || '') ? 'pack' : caseItem ? 'case' : 'box';
+      const listed = q > 0;
+      const it = {
+        id, name, region, unit: unit || (caseItem ? 'case' : 'box'),
+        category: old?.category || defaultCategory(region, r.name),
+        set_code: old?.set_code || setCode(name),
+        pricing_type: caseItem ? 'flat_case' : 'single',
+        tiers: null,
+        flat_price: r.no_stock ? null : r.price,
+        wholesale_price: r.no_stock ? null : r.wholesale,
+        status,
+        ...(pinned ? { pinned_status: pinned } : {}),
+        status_reason: status === 'temporarily_unavailable' ? 'No supplier stock right now' : null,
+        image: old?.image || null,
+        image_source: old?.image_source || null,
+        contents: null,
+        pack_contents: old?.pack_contents || null,
+        in_hand: {
+          listed,
+          status: listed ? (pinned === 'removed' ? 'removed' : r.in_hand_price != null ? 'available' : 'temporarily_unavailable') : null,
+          price: r.in_hand_price ?? null,
+          quantity: q,
+          unit: ihUnit,
+          quantity_note: r.in_hand_note || null,
+        },
+        needs_enrichment: old ? !!old.needs_enrichment && !(old.image && old.contents_verified) : true,
+        contents_verified: old?.contents_verified || false,
+        first_seen: old?.first_seen || now,
+      };
+      it.contents = old?.contents || defaultContents(it);
+      if (!old) newItems.push(id);
+      items.push(it);
+    }
+  }
+  for (const s of staticItems) { if (!seen.has(s.id)) { seen.add(s.id); items.push({ ...(prevById.get(s.id) || {}), ...s, status: s.pinned_status || 'available' }); } }
+  for (const old of prev.items || []) {
+    if (!seen.has(old.id)) items.push({ ...old, status: 'removed', status_reason: 'No longer on the price list', in_hand: { ...(old.in_hand || {}), listed: false, status: null } });
+  }
+
+  let fx = readJSON('fx.json');
+  try {
+    const j = JSON.parse(await getText('https://wise.com/rates/live?source=AUD&target=JPY'));
+    if (!(j.value > 10 && j.value < 1000)) throw new Error('implausible rate ' + j.value);
+    fx = { base: 'AUD', quote: 'JPY', rate: Number(j.value), provider: 'Wise mid-market', rate_time: new Date(j.time).toISOString(), fetched_at: now };
+  } catch (err) {
+    console.error('FX fetch failed, keeping previous rate:', err.message);
+    if (!fx) throw err;
+  }
+  const catalog = { schema: 2, currency: 'AUD', source: "Jackson's buy sheet (prices exported without buy cost)", synced_at: now, regions, items };
+  fs.writeFileSync(path.join(DATA, 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n');
+  fs.writeFileSync(path.join(DATA, 'fx.json'), JSON.stringify(fx, null, 2) + '\n');
+  const live = items.filter(x => x.status !== 'removed');
+  console.log(JSON.stringify({
+    items: live.length,
+    temporarily_unavailable: live.filter(x => x.status === 'temporarily_unavailable').map(x => x.id),
+    in_hand: live.filter(x => x.in_hand?.listed).map(x => `${x.id}: ${x.in_hand.quantity} ${x.in_hand.unit} @ $${x.in_hand.price} (${x.in_hand.status})`),
+    new_items: newItems,
+    removed: items.filter(x => x.status === 'removed').map(x => x.id),
+    needs_enrichment: live.filter(x => x.needs_enrichment).map(x => x.id),
+    hidden: [...hidden].length,
+    fx: `1 AUD = ${fx.rate} JPY`,
+  }, null, 2));
+}
+main().catch(e => { console.error(e); process.exit(1); });
