@@ -172,6 +172,8 @@ async function main() {
   const now = new Date().toISOString();
 
   const regions = {}; const newItems = []; const seen = new Set(); const items = [];
+  const ihPath = path.join(DATA, 'in_hand.json');
+  const inHandOverrides = fs.existsSync(ihPath) ? JSON.parse(fs.readFileSync(ihPath, 'utf8')) : null;
   for (const tab of TABS) {
     const csv = offlineDir ? fs.readFileSync(path.join(offlineDir, `g_${tab.gid}.csv`), 'utf8')
       : await getText(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${tab.gid}`);
@@ -189,7 +191,16 @@ async function main() {
       policies: parsed.policies,
       how_to_order: parsed.how_to_order,
     };
+    // In-hand stock (Dec 27 2026): Jackson's buy-sheet "In Hand" columns, exported to data/in_hand.json by the
+    // Hark daily task (the buy sheet is private). Quantity comes from there; price = master column E, else the client sheet's E.
+    const ih = inHandOverrides?.regions?.[tab.region] || {};
     for (const it of parsed.items) {
+      const o = ih[it.name];
+      if (o) {
+        it.in_hand.quantity = Number(o.quantity) || 0;
+        it.in_hand.quantity_note = o.quantity_note || null;
+        if (it.in_hand.price == null && o.price != null) it.in_hand.price = Number(o.price);
+      }
       if (seen.has(it.id)) it.id += '-2';
       seen.add(it.id);
       const old = prevById.get(it.id);

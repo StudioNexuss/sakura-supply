@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-27T03:30:33.230Z",
+  "synced_at": "2026-12-27T03:40:38.278Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -153,10 +153,10 @@
       "contents": "Booster box: 30 packs × 5 cards",
       "pack_contents": "1 booster pack (5 cards)",
       "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
+        "listed": true,
+        "status": "available",
+        "price": 100,
+        "quantity": 12,
         "unit": "box",
         "quantity_note": null
       },
@@ -181,10 +181,10 @@
       "contents": "Booster box: 30 packs × 5 cards",
       "pack_contents": "1 booster pack (5 cards)",
       "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
+        "listed": true,
+        "status": "available",
+        "price": 100,
+        "quantity": 1,
         "unit": "box",
         "quantity_note": null
       },
@@ -377,10 +377,10 @@
       "contents": "Booster box: 20 packs × 6 cards",
       "pack_contents": "1 booster pack (6 cards, incl. 1 special 30th-anniversary Pikachu card and 1 basic Energy)",
       "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
+        "listed": true,
+        "status": "available",
+        "price": 190,
+        "quantity": 1,
         "unit": "box",
         "quantity_note": null
       },
@@ -405,12 +405,12 @@
       "contents": "Booster box (High Class Pack): 10 packs × 10 cards",
       "pack_contents": "1 booster pack (10 cards)",
       "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
-        "unit": "box",
-        "quantity_note": null
+        "listed": true,
+        "status": "available",
+        "price": 10,
+        "quantity": 8,
+        "unit": "pack",
+        "quantity_note": "individual booster packs"
       },
       "needs_enrichment": false,
       "contents_verified": true,
