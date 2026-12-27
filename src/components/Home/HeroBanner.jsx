@@ -6,7 +6,8 @@ import { ArrowRight, Boxes, PackageCheck, CheckCircle2, FileText } from 'lucide-
 export default function HeroBanner() {
   const { scrollTo, catalog, items } = useStore();
   const jpUpdate = catalog?.regions?.japanese?.last_price_update;
-  const inHandCount = items.filter((i) => i.in_hand?.listed && i.in_hand.status === 'available').length;
+  // Total units in hand (sum of quantities), not the number of listings.
+  const inHandCount = items.filter((i) => i.in_hand?.listed && i.in_hand.status === 'available').reduce((n, i) => n + (Number(i.in_hand.quantity) || 0), 0);
 
   return (
     <div id="top" className="relative overflow-hidden bg-[#09090b] text-sakura-100 py-16 sm:py-20 border-b border-sakura-900/40 scroll-mt-32">
