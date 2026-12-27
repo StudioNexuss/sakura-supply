@@ -54,7 +54,7 @@ async function main() {
 
   const items = []; const seen = new Set(); const newItems = []; const regions = {};
   for (const { region, prefix, unit, lotSize } of REGIONS) {
-    const rows = source.regions[region] || [];
+    const rows = (source.regions[region] || []).filter(r => !/\(searched\)/i.test(r.name)); // never sell searched packs (Jackson, Dec 27 2026)
     if (rows.length < 3) throw new Error(`${region}: only ${rows.length} rows in source.json; refusing to overwrite catalog`);
     regions[region] = { ...(meta[region] || { label: region, moq: [], category_order: [], category_notes: [], policies: [], how_to_order: [] }), last_price_update: source.last_price_update || meta[region]?.last_price_update || null };
     for (const r of rows) {

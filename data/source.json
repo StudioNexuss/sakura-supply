@@ -1,6 +1,6 @@
 {
  "source": "buy sheet (private); buy prices excluded",
- "exported_at": "2026-12-27T14:53:47+11:00",
+ "exported_at": "2026-12-27T14:56:58+11:00",
  "last_price_update": "27/12/26",
  "regions": {
   "japanese": [
@@ -92,7 +92,7 @@
     "no_stock": false,
     "in_hand_qty": 2,
     "in_hand_note": null,
-    "in_hand_price": null
+    "in_hand_price": 125.0
    },
    {
     "name": "Glory of Team Rocket (SV10)",
@@ -742,7 +742,7 @@
     "no_stock": false,
     "in_hand_qty": 10,
     "in_hand_note": null,
-    "in_hand_price": 45.0
+    "in_hand_price": 33.0
    },
    {
     "name": "Crystal Gathering Slim",
@@ -1058,42 +1058,6 @@
     "name": "Terastal Festival (SV8a) Booster Pack",
     "price": 11.3,
     "wholesale": 10.5,
-    "no_stock": false,
-    "in_hand_qty": 0,
-    "in_hand_note": null,
-    "in_hand_price": null
-   },
-   {
-    "name": "Black Bolt (SV11B) Booster Pack (Searched)",
-    "price": 4.6,
-    "wholesale": 4.1,
-    "no_stock": false,
-    "in_hand_qty": 0,
-    "in_hand_note": null,
-    "in_hand_price": null
-   },
-   {
-    "name": "White Flare (SV11W) Booster Pack (Searched)",
-    "price": 4.1,
-    "wholesale": 3.6,
-    "no_stock": false,
-    "in_hand_qty": 0,
-    "in_hand_note": null,
-    "in_hand_price": null
-   },
-   {
-    "name": "Glory of Team Rocket (SV10) Booster Pack (Searched)",
-    "price": 3.4,
-    "wholesale": 2.9,
-    "no_stock": false,
-    "in_hand_qty": 0,
-    "in_hand_note": null,
-    "in_hand_price": null
-   },
-   {
-    "name": "Super Electric Breaker (SV8) Booster Pack (Searched)",
-    "price": 4.4,
-    "wholesale": 3.9,
     "no_stock": false,
     "in_hand_qty": 0,
     "in_hand_note": null,
