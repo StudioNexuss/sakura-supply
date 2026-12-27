@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useStore, tierFor, TIER_LABELS, regionLabel as labelFor } from '../context/StoreContext';
+import { useStore, regionLabel as labelFor } from '../context/StoreContext';
 import { ProductImage } from './ProductCard';
 import { X, Minus, Plus, MessageCircle, Mail, Copy, Check } from 'lucide-react';
 
@@ -29,10 +29,9 @@ export default function OrderModal() {
   const unitWord = mode === 'in_hand' ? (item.in_hand.unit === 'pack' ? 'pack' : item.in_hand.unit) : isBundle ? 'lot' : isCase ? 'case' : 'box';
   const plural = (n) => `${n} ${unitWord}${n === 1 ? '' : unitWord === 'box' ? 'es' : 's'}`;
 
-  let unitPrice = null; let tier = null;
+  let unitPrice = null;
   if (mode === 'in_hand') unitPrice = item.in_hand.price;
-  else if (isCase) unitPrice = item.flat_price;
-  else if (mode === 'wholesale') { tier = tierFor(qty); unitPrice = item.tiers?.[tier]; }
+  else if (mode === 'wholesale') unitPrice = item.flat_price;
   const subtotal = unitPrice != null ? unitPrice * qty : null;
 
   const regionLabel = labelFor(item.region);
@@ -42,7 +41,7 @@ export default function OrderModal() {
     '',
     `• Item: ${item.name}`,
     `• Type: ${kind}`,
-    isQuote ? '• Sets / quantities: (please list)' : `• Quantity: ${plural(qty)}${tier ? ` (${TIER_LABELS[tier]})` : ''}`,
+    isQuote ? '• Sets / quantities: (please list)' : `• Quantity: ${plural(qty)}`,
   ];
   if (unitPrice != null) lines.push(`• Unit price: ${formatBoth(unitPrice)}`, `• Est. subtotal: ${formatBoth(subtotal)} (excl. shipping${mode === 'in_hand' ? '' : ' & import deposit'})`);
   lines.push('', 'I have read the policies. Please confirm availability and total.');
@@ -77,7 +76,7 @@ export default function OrderModal() {
               <h4 className="text-white font-bold text-sm sm:text-base leading-snug">{item.name}</h4>
               {mode === 'in_hand' && <p className="text-xs text-sakura-300/80 mt-1">{item.in_hand.quantity} available • {formatPrice(item.in_hand.price)} per {unitWord}</p>}
               {mode === 'wholesale' && !isCase && <p className="text-xs text-sakura-300/80 mt-1">MOQ: 5x / item (5x total)</p>}
-              {isCase && <p className="text-xs text-sakura-300/80 mt-1">{isBundle ? 'Flat price per lot, no tiers' : 'Flat price per 20-box case, no tiers'}</p>}
+              {isCase && <p className="text-xs text-sakura-300/80 mt-1">{isBundle ? 'Price per lot' : 'Price per 20-box case'}</p>}
             </div>
           </div>
 
@@ -95,16 +94,6 @@ export default function OrderModal() {
                   <button onClick={() => setQty(clamp(qty + 1))} disabled={qty >= maxQty} className="w-8 h-8 rounded-lg bg-[#171722] border border-sakura-900/50 text-sakura-300 disabled:opacity-40 flex items-center justify-center"><Plus className="w-3.5 h-3.5" /></button>
                 </div>
               </div>
-              {mode === 'wholesale' && !isCase && (
-                <div className="grid grid-cols-3 gap-1.5 mt-3">
-                  {['t1', 't2', 't3'].map((t) => (
-                    <div key={t} className={`rounded-xl border px-2 py-1.5 text-center ${tier === t ? 'bg-sakura-950 border-sakura-500/60' : 'bg-[#171722] border-sakura-950/40'}`}>
-                      <div className="text-[9px] font-bold uppercase text-sakura-400/80">{TIER_LABELS[t]}</div>
-                      <div className="text-sm font-black text-white tabular-nums">{formatPrice(item.tiers?.[t])}</div>
-                    </div>
-                  ))}
-                </div>
-              )}
               {subtotal != null && (
                 <div className="mt-3 pt-3 border-t border-sakura-900/40 flex items-center justify-between">
                   <span className="text-xs text-sakura-300/80">Est. subtotal{mode === 'in_hand' ? '' : ' (excl. shipping & deposit)'}</span>

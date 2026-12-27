@@ -120,7 +120,9 @@ function parseTab(rows, tab) {
     const qtyMatch = String(f).match(/^\s*(\d+)\s*(?:\((.*)\))?/);
     const qty = qtyMatch ? Number(qtyMatch[1]) : 0;
     const qtyNote = qtyMatch && qtyMatch[2] ? qtyMatch[2].trim() : (f && !qtyMatch ? f : null);
-    const paused = (isCaseSection || isBulkSection) ? t1 == null : (t1 == null && t2 == null && t3 == null);
+    // Jackson, Dec 27 2026: tiers scrapped. Column B holds the single price (C:D blank).
+    const price = t1 != null ? t1 : (t2 != null ? t2 : t3);
+    const paused = price == null;
     const pausedText = [b, c, d].find(x => x && money(x) == null && PAUSE_WORDS.test(x)) || null;
 
     items.push({
@@ -129,9 +131,9 @@ function parseTab(rows, tab) {
       region: tab.region,
       category,
       set_code: setCode(name),
-      pricing_type: isCaseSection ? 'flat_case' : isBulkSection ? 'flat_bundle' : 'tiered',
-      tiers: (isCaseSection || isBulkSection) ? null : { t1, t2, t3 },
-      flat_price: (isCaseSection || isBulkSection) ? t1 : null,
+      pricing_type: isCaseSection ? 'flat_case' : isBulkSection ? 'flat_bundle' : 'single',
+      tiers: null,
+      flat_price: price,
       supplier_paused: paused,
       supplier_note: pausedText,
       in_hand: { price: inHandPrice, quantity: qty, quantity_note: qtyNote },

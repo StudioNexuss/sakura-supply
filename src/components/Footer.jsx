@@ -7,7 +7,7 @@ const FEATURES = [
   { icon: Plane, title: 'Direct Import', text: 'FedEx from Japan, DHL from China, tracked the whole way.' },
   { icon: PackageCheck, title: 'In-Hand Stock', text: 'Ready-to-ship sealed product held in Melbourne.' },
   { icon: Truck, title: 'Nationwide Delivery', text: 'Australia Post to your door, or local pick-up.' },
-  { icon: ShieldCheck, title: 'Clear Terms', text: 'Tiered pricing, refundable import deposits, no surprises.' },
+  { icon: ShieldCheck, title: 'Clear Terms', text: 'One clear price per item, refundable import deposits, no surprises.' },
 ];
 
 export default function Footer() {

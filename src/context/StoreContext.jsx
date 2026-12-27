@@ -83,8 +83,6 @@ export const matchesSearch = (item, q) => {
   return [item.name, item.category, item.set_code, item.region].filter(Boolean).join(' ').toLowerCase().includes(s);
 };
 
-// Tier for a wholesale quantity (per item): T1 5–9, T2 10–19, T3 20+
-export const tierFor = (qty) => (qty >= 20 ? 't3' : qty >= 10 ? 't2' : 't1');
 // Region tabs shown on the site, in order.
 export const REGIONS = [
   { id: 'japanese', tab: '🇯🇵 Pokémon Japanese', label: 'Japanese', short: 'Pokémon JP' },
@@ -93,4 +91,3 @@ export const REGIONS = [
 ];
 export const regionLabel = (id) => (REGIONS.find((r) => r.id === id) || {}).label || id;
 export const regionShort = (id) => (REGIONS.find((r) => r.id === id) || {}).short || id;
-export const TIER_LABELS = { t1: 'Tier 1 (5–9)', t2: 'Tier 2 (10–19)', t3: 'Tier 3 (20+)' };

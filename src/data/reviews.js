@@ -36,7 +36,7 @@ export const REVIEWS = [
     rating: 5,
     date: "18 Aug 2026",
     product: "30th Celebration (M6a) Booster Box • Japanese",
-    comment: "Clear pricing tiers made ordering wholesale easy. Ordering over WhatsApp was fast and frictionless, and every box arrived in pristine shape.",
+    comment: "Clear, simple pricing made ordering wholesale easy. Ordering over WhatsApp was fast and frictionless, and every box arrived in pristine shape.",
     verifiedPurchase: true
   }
 ];

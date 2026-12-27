@@ -105,13 +105,11 @@ export default function PoliciesSection() {
           <div className="text-center text-sakura-300/70 text-sm py-12">Loading policies…</div>
         ) : (
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-            <Card icon={Layers} title="MOQ & Pricing Tiers">
+            <Card icon={Layers} title="MOQ & Pricing">
               <ul className="space-y-2 text-xs sm:text-sm text-sakura-200/85">
                 <li><strong className="text-white">MOQ:</strong> 5x / item (5x total)</li>
-                <li><strong className="text-white">Tier 1:</strong> 5–9 boxes per item</li>
-                <li><strong className="text-white">Tier 2:</strong> 10–19 boxes per item</li>
-                <li><strong className="text-white">Tier 3:</strong> 20+ boxes per item</li>
-                {region === 'chinese' && <li><strong className="text-white">20-box cases:</strong> flat price, no tiered discounts</li>}
+                <li><strong className="text-white">Pricing:</strong> one price per item, whatever the quantity</li>
+                {region === 'chinese' && <li><strong className="text-white">20-box cases:</strong> flat price per case</li>}
                 <li className="text-sakura-300/70">{sentence(meta.price_note) || 'All prices in AUD and may be subject to change'}{meta.last_price_update ? `. Last price update ${meta.last_price_update}.` : '.'}</li>
               </ul>
             </Card>

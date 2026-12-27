@@ -1,5 +1,5 @@
 import React from 'react';
-import { useStore, TIER_LABELS, regionShort } from '../context/StoreContext';
+import { useStore, regionShort } from '../context/StoreContext';
 import { CherryBlossomTreeIcon } from './Header';
 import { Check, Clock, MessageCircle, Package } from 'lucide-react';
 
@@ -36,7 +36,7 @@ function UnavailableOverlay({ label = 'Temporarily Unavailable' }) {
   );
 }
 
-// Wholesale card: MOQ + three tiers (or flat case price)
+// Wholesale card: MOQ + single price per item (or flat case / lot price)
 export function WholesaleCard({ item }) {
   const { formatPrice, openInquiry } = useStore();
   const unavailable = item.status === 'temporarily_unavailable';
@@ -77,24 +77,11 @@ export function WholesaleCard({ item }) {
         </div>
 
         <div className="mt-4 pt-4 border-t border-sakura-900/30">
-          {isCase ? (
-            <div className="bg-[#171722] rounded-2xl border border-sakura-950/40 px-3 py-2.5 flex items-center justify-between">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-sakura-400/80">{isBundle ? 'Price per lot' : 'Flat case price'}</span>
-              <span className="text-lg font-black text-white tabular-nums">{formatPrice(item.flat_price)}</span>
-            </div>
-          ) : (
-            <>
-              <div className="text-[10px] font-bold text-sakura-400/80 uppercase tracking-wider mb-2">MOQ: 5x / item (5x total)</div>
-              <div className="grid grid-cols-3 gap-1.5">
-                {['t1', 't2', 't3'].map((t) => (
-                  <div key={t} className="bg-[#171722] rounded-xl border border-sakura-950/40 px-2 py-2 text-center">
-                    <div className="text-[9px] font-bold uppercase tracking-wide text-sakura-400/80 leading-tight">{TIER_LABELS[t]}</div>
-                    <div className="text-sm sm:text-base font-black text-white mt-0.5 tabular-nums">{formatPrice(item.tiers?.[t])}</div>
-                  </div>
-                ))}
-              </div>
-            </>
-          )}
+          {!isCase && <div className="text-[10px] font-bold text-sakura-400/80 uppercase tracking-wider mb-2">MOQ: 5x / item (5x total)</div>}
+          <div className="bg-[#171722] rounded-2xl border border-sakura-950/40 px-3 py-2.5 flex items-center justify-between">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-sakura-400/80">{isBundle ? 'Price per lot' : isCase ? 'Price per case' : 'Price per box'}</span>
+            <span className="text-lg font-black text-white tabular-nums">{formatPrice(item.flat_price)}</span>
+          </div>
 
           <button
             disabled={unavailable}
