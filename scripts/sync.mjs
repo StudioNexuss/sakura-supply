@@ -14,7 +14,7 @@ const REGIONS = [
   { region: 'japanese', prefix: 'jp' },
   { region: 'chinese', prefix: 'cn' },
   { region: 'onepiece', prefix: 'op' },
-  { region: 'japanese_packs', prefix: 'jpp', unit: 'pack' },
+  { region: 'japanese_packs', prefix: 'jpp', unit: 'lot', lotSize: 10 }, // sold ONLY in lots of 10 packs (Jackson, Dec 27 2026)
 ];
 const readJSON = (f, d = null) => (fs.existsSync(path.join(DATA, f)) ? JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8')) : d);
 const slug = s => s.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, ' ').replace(/[\s_]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
@@ -30,7 +30,7 @@ function defaultCategory(region, name) {
   return 'Misc';
 }
 function defaultContents(it) {
-  if (it.unit === 'pack') return 'Sealed booster pack (unsearched)';
+  if (it.unit === 'lot') return `Lot of 10 sealed booster packs${/searched/i.test(it.name) ? ' (searched)' : ' (unsearched)'}`;
   if (it.pricing_type === 'flat_case') return 'Sealed case of 20 booster boxes';
   if (/gift box|display box|premium deck|special box|futuristic box|deck set|figure|coin set/i.test(it.name)) return 'Sealed collection box (contents as per official product listing)';
   return 'Sealed booster box';
@@ -53,7 +53,7 @@ async function main() {
   for (const x of prev.items || []) { prevById.set(x.id, x); if (x.pricing_type !== 'flat_bundle') prevByKey.set(`${x.region}|${key(x.name)}`, x); }
 
   const items = []; const seen = new Set(); const newItems = []; const regions = {};
-  for (const { region, prefix, unit } of REGIONS) {
+  for (const { region, prefix, unit, lotSize } of REGIONS) {
     const rows = source.regions[region] || [];
     if (rows.length < 3) throw new Error(`${region}: only ${rows.length} rows in source.json; refusing to overwrite catalog`);
     regions[region] = { ...(meta[region] || { label: region, moq: [], category_order: [], category_notes: [], policies: [], how_to_order: [] }), last_price_update: source.last_price_update || meta[region]?.last_price_update || null };
@@ -69,7 +69,7 @@ async function main() {
       if (pinned) status = pinned;
       if (hidden.has(id)) status = 'removed';
       const q = Number(r.in_hand_qty) || 0;
-      const ihUnit = unit === 'pack' || /pack/i.test(r.in_hand_note || '') ? 'pack' : caseItem ? 'case' : 'box';
+      const ihUnit = unit === 'lot' || /pack/i.test(r.in_hand_note || '') ? 'pack' : caseItem ? 'case' : 'box';
       const listed = q > 0;
       const it = {
         id, name, region, unit: unit || (caseItem ? 'case' : 'box'),
@@ -77,8 +77,9 @@ async function main() {
         set_code: old?.set_code || setCode(name),
         pricing_type: caseItem ? 'flat_case' : 'single',
         tiers: null,
-        flat_price: r.no_stock ? null : r.price,
-        wholesale_price: r.no_stock ? null : r.wholesale,
+        flat_price: r.no_stock || r.price == null ? null : Math.round(r.price * (lotSize || 1) * 100) / 100,
+        wholesale_price: r.no_stock || r.wholesale == null ? null : Math.round(r.wholesale * (lotSize || 1) * 100) / 100,
+        ...(lotSize ? { lot_size: lotSize, per_pack_price: r.no_stock ? null : r.price, per_pack_wholesale: r.no_stock ? null : r.wholesale } : {}),
         status,
         ...(pinned ? { pinned_status: pinned } : {}),
         status_reason: status === 'temporarily_unavailable' ? 'No supplier stock right now' : null,

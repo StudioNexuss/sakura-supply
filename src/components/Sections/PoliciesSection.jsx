@@ -62,7 +62,7 @@ export default function PoliciesSection() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
             <Card icon={Layers} title="MOQ & Pricing">
               <ul className="space-y-2 text-xs sm:text-sm text-sakura-200/85">
-                <li><strong className="text-white">MOQ:</strong> {region === 'japanese_packs' ? 'packs are sold in batches of 10 (min 10 packs per item)' : '5 boxes total'}</li>
+                <li><strong className="text-white">MOQ:</strong> {region === 'japanese_packs' ? 'packs are sold in lots of 10 only; prices shown are per lot of 10' : '5 boxes total'}</li>
                 <li><strong className="text-white">Price:</strong> the standard price per item for every order</li>
                 <li><strong className="text-white">Wholesale (30+ boxes):</strong> approved wholesale clients only, on orders of 30+ boxes (<button onClick={() => document.getElementById('wholesale-access')?.scrollIntoView({ behavior: 'smooth' })} className="underline text-sakura-300 hover:text-white">see Wholesale</button>)</li>
                 {region === 'chinese' && <li><strong className="text-white">20-box cases:</strong> Price and Wholesale per case</li>}

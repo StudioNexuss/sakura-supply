@@ -10,10 +10,10 @@ export default function OrderModal() {
   const isBundle = item?.pricing_type === 'flat_bundle';
   const isCase = item?.pricing_type === 'flat_case' || isBundle;
   const isQuote = mode === 'quote';
-  const isPack = item?.unit === 'pack' && mode === 'wholesale';
-  const step = isPack ? 10 : 1;
-  const minQty = isPack ? 10 : 1;
-  const pf = (v) => formatPrice(v, item?.unit === 'pack' ? { cents: true } : {});
+  const isPack = item?.unit === 'lot' && mode === 'wholesale';
+  const step = 1;
+  const minQty = 1;
+  const pf = (v) => formatPrice(v, item?.unit === 'lot' || (mode === 'in_hand' && item?.in_hand?.unit === 'pack') ? { cents: true } : {});
   const maxQty = mode === 'in_hand' ? Math.max(1, Number(item?.in_hand?.quantity || 1)) : 999;
   const [qty, setQty] = useState(minQty);
   const [copied, setCopied] = useState(false);
@@ -29,9 +29,9 @@ export default function OrderModal() {
 
   if (!item) return null;
 
-  const clamp = (n) => { const v = Math.min(maxQty, Math.max(minQty, Number.isFinite(n) ? n : minQty)); return isPack ? Math.max(10, Math.round(v / 10) * 10) : v; };
-  const unitWord = mode === 'in_hand' ? (item.in_hand.unit === 'pack' ? 'pack' : item.in_hand.unit) : isBundle ? 'lot' : isCase ? 'case' : item.unit === 'pack' ? 'pack' : 'box';
-  const plural = (n) => `${n} ${unitWord}${n === 1 ? '' : unitWord === 'box' ? 'es' : 's'}`;
+  const clamp = (n) => Math.min(maxQty, Math.max(minQty, Number.isFinite(n) ? n : minQty));
+  const unitWord = mode === 'in_hand' ? (item.in_hand.unit === 'pack' ? 'pack' : item.in_hand.unit) : isBundle ? 'lot' : isCase ? 'case' : item.unit === 'lot' ? 'lot' : 'box';
+  const plural = (n) => `${n} ${unitWord}${n === 1 ? '' : unitWord === 'box' ? 'es' : 's'}${isPack ? ` of 10 packs (${n * 10} packs)` : ''}`;
 
   let unitPrice = null;
   if (mode === 'in_hand') unitPrice = item.in_hand.price;
@@ -81,7 +81,7 @@ export default function OrderModal() {
             <div className="min-w-0">
               <h4 className="text-white font-bold text-sm sm:text-base leading-snug">{item.name}</h4>
               {mode === 'in_hand' && <p className="text-xs text-sakura-300/80 mt-1">{item.in_hand.quantity} available • {pf(item.in_hand.price)} per {unitWord}</p>}
-              {mode === 'wholesale' && !isCase && <p className="text-xs text-sakura-300/80 mt-1">{isPack ? 'Sold in batches of 10 packs (min 10 per item)' : 'MOQ: 5 boxes total across your order'}</p>}
+              {mode === 'wholesale' && !isCase && <p className="text-xs text-sakura-300/80 mt-1">{isPack ? 'Sold in lots of 10 packs only (price is per lot)' : 'MOQ: 5 boxes total across your order'}</p>}
               {isCase && <p className="text-xs text-sakura-300/80 mt-1">{isBundle ? 'Price per lot' : 'Price per 20-box case'}</p>}
             </div>
           </div>

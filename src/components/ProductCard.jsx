@@ -41,7 +41,7 @@ export function WholesaleCard({ item }) {
   const { formatPrice, openInquiry } = useStore();
   const unavailable = item.status === 'temporarily_unavailable';
   const isBundle = item.pricing_type === 'flat_bundle';
-  const isPack = item.unit === 'pack';
+  const isPack = item.unit === 'lot';
   const pf = (v) => formatPrice(v, isPack ? { cents: true } : {});
   const isCase = item.pricing_type === 'flat_case' || isBundle;
 
@@ -57,7 +57,7 @@ export function WholesaleCard({ item }) {
           {!unavailable && (
             <span className="px-2.5 py-1 text-[10px] font-black rounded-lg bg-sakura-600 text-white shadow-md uppercase tracking-wider flex items-center gap-1">
               <Check className="w-3 h-3" />
-              {isBundle ? 'Bulk Lot' : isCase ? '20-Box Case' : isPack ? 'Booster Pack' : 'Wholesale'}
+              {isBundle ? 'Bulk Lot' : isCase ? '20-Box Case' : isPack ? 'Lot of 10 Packs' : 'Wholesale'}
             </span>
           )}
         </div>
@@ -79,14 +79,14 @@ export function WholesaleCard({ item }) {
         </div>
 
         <div className="mt-4 pt-4 border-t border-sakura-900/30">
-          {!isCase && <div className="text-[10px] font-bold text-sakura-400/80 uppercase tracking-wider mb-2">{isPack ? 'Sold in batches of 10 packs (min 10 per item)' : 'MOQ: 5 boxes total'}</div>}
+          {!isCase && <div className="text-[10px] font-bold text-sakura-400/80 uppercase tracking-wider mb-2">{isPack ? 'Sold in lots of 10 packs only' : 'MOQ: 5 boxes total'}</div>}
           <div className="grid grid-cols-2 gap-1.5">
             <div className="bg-[#171722] rounded-xl border border-sakura-950/40 px-2 py-2 text-center">
-              <div className="text-[9px] font-bold uppercase tracking-wide text-sakura-400/80 leading-tight">{isBundle ? 'Price / lot' : isCase ? 'Price / case' : isPack ? 'Price / pack' : 'Price / box'}</div>
+              <div className="text-[9px] font-bold uppercase tracking-wide text-sakura-400/80 leading-tight">{isBundle ? 'Price / lot' : isCase ? 'Price / case' : isPack ? 'Price / lot of 10 packs' : 'Price / box'}</div>
               <div className="text-base sm:text-lg font-black text-white mt-0.5 tabular-nums">{pf(item.flat_price)}</div>
             </div>
             <div className="bg-[#171722] rounded-xl border border-sakura-950/40 px-2 py-2 text-center">
-              <div className="text-[9px] font-bold uppercase tracking-wide text-sakura-400/80 leading-tight">{isPack ? 'Wholesale / pack' : 'Wholesale (30+ boxes)'}</div>
+              <div className="text-[9px] font-bold uppercase tracking-wide text-sakura-400/80 leading-tight">{isPack ? 'Wholesale / lot of 10' : 'Wholesale (30+ boxes)'}</div>
               <div className="text-base sm:text-lg font-black text-sakura-300 mt-0.5 tabular-nums">{item.wholesale_price != null ? pf(item.wholesale_price) : '—'}</div>
             </div>
           </div>
