@@ -92,8 +92,9 @@ function parseTab(rows, tab) {
     if (/^Set Name$/i.test(a)) continue;
 
     // section switches
-    if (/^(FEDEX )?SHIPPING FROM/i.test(a) || /SHIPPING FROM (JAPAN|CHINA)/i.test(a)) { mode = 'ship'; shipTarget = intl; intl.title = a; continue; }
-    if (/^AUSPOST SHIPPING/i.test(a)) { mode = 'ship'; shipTarget = dom; dom.title = a; continue; }
+    // Shipping tables were removed from the sheet (Dec 27 2026); only treat short headings as table starts.
+    if (a.length < 60 && mode !== 'policies' && mode !== 'how' && (/^(FEDEX )?SHIPPING FROM/i.test(a) || /SHIPPING FROM (JAPAN|CHINA)/i.test(a))) { mode = 'ship'; shipTarget = intl; intl.title = a; continue; }
+    if (a.length < 60 && mode !== 'policies' && /^AUSPOST SHIPPING/i.test(a)) { mode = 'ship'; shipTarget = dom; dom.title = a; continue; }
     if (/^POLICIES$/i.test(a)) { mode = 'policies'; continue; }
     if (/^HOW TO ORDER$/i.test(a)) { mode = 'how'; continue; }
 
@@ -120,8 +121,9 @@ function parseTab(rows, tab) {
     const qtyMatch = String(f).match(/^\s*(\d+)\s*(?:\((.*)\))?/);
     const qty = qtyMatch ? Number(qtyMatch[1]) : 0;
     const qtyNote = qtyMatch && qtyMatch[2] ? qtyMatch[2].trim() : (f && !qtyMatch ? f : null);
-    // Jackson, Dec 27 2026: tiers scrapped. Column B holds the single price (C:D blank).
-    const price = t1 != null ? t1 : (t2 != null ? t2 : t3);
+    // Jackson, Dec 27 2026 (14:26): B = Price (cost +13%), C = Wholesale (30+ boxes, cost +3%), D blank.
+    const price = t1;
+    const wholesale = t2;
     const paused = price == null;
     const pausedText = [b, c, d].find(x => x && money(x) == null && PAUSE_WORDS.test(x)) || null;
 
@@ -134,6 +136,7 @@ function parseTab(rows, tab) {
       pricing_type: isCaseSection ? 'flat_case' : isBulkSection ? 'flat_bundle' : 'single',
       tiers: null,
       flat_price: price,
+      wholesale_price: wholesale,
       supplier_paused: paused,
       supplier_note: pausedText,
       in_hand: { price: inHandPrice, quantity: qty, quantity_note: qtyNote },
@@ -207,6 +210,7 @@ async function main() {
         pricing_type: it.pricing_type,
         tiers: it.tiers,
         flat_price: it.flat_price,
+        wholesale_price: it.wholesale_price,
         status,
         ...(pinned ? { pinned_status: pinned } : {}),
         status_reason: status === 'temporarily_unavailable' ? (it.supplier_note || 'Supplier availability paused') : null,

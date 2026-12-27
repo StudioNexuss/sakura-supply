@@ -4,10 +4,10 @@ import { CherryBlossomTreeIcon, NAV_LINKS, CurrencyToggle } from './Header';
 import { Plane, Truck, PackageCheck, ShieldCheck, ChevronUp } from 'lucide-react';
 
 const FEATURES = [
-  { icon: Plane, title: 'Direct Import', text: 'FedEx from Japan, DHL from China, tracked the whole way.' },
+  { icon: Plane, title: 'Direct Import', text: 'Sourced direct from Japan and China, tracked the whole way.' },
   { icon: PackageCheck, title: 'In-Hand Stock', text: 'Ready-to-ship sealed product held in Melbourne.' },
-  { icon: Truck, title: 'Nationwide Delivery', text: 'Australia Post to your door, or local pick-up.' },
-  { icon: ShieldCheck, title: 'Clear Terms', text: 'One clear price per item, refundable import deposits, no surprises.' },
+  { icon: Truck, title: 'Australia-wide', text: 'We ship within Australia only for now, or local pick-up.' },
+  { icon: ShieldCheck, title: 'Clear Terms', text: 'Clear prices. Shipping, fees and taxes are quoted separately.' },
 ];
 
 export default function Footer() {

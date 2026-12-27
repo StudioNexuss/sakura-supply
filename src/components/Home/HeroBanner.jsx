@@ -31,7 +31,7 @@ export default function HeroBanner() {
           </h1>
 
           <p className="mt-4 text-sm sm:text-base text-sakura-200/80 leading-relaxed font-normal">
-            Import sealed Pokémon (Japanese & Chinese) and One Piece (Japanese) booster boxes direct from Japan and China at one simple wholesale price per item from just 5 boxes, or grab ready-to-ship stock already in hand in Melbourne. Pick what you want and message us to order.
+            Import sealed Pokémon (Japanese & Chinese) and One Piece (Japanese) booster boxes direct from Japan and China from just 5 boxes, with wholesale pricing for regular 30+ box buyers, or grab ready-to-ship stock already in hand in Melbourne. Pick what you want and message us to order.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4">

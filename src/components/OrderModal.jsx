@@ -14,8 +14,9 @@ export default function OrderModal() {
   const maxQty = mode === 'in_hand' ? Math.max(1, Number(item?.in_hand?.quantity || 1)) : 999;
   const [qty, setQty] = useState(minQty);
   const [copied, setCopied] = useState(false);
+  const [useWholesale, setUseWholesale] = useState(false);
 
-  useEffect(() => { setQty(minQty); setCopied(false); }, [item?.id, mode]); // eslint-disable-line
+  useEffect(() => { setQty(minQty); setCopied(false); setUseWholesale(false); }, [item?.id, mode]); // eslint-disable-line
   useEffect(() => {
     if (!item) return undefined;
     const onKey = (e) => e.key === 'Escape' && closeInquiry();
@@ -31,7 +32,9 @@ export default function OrderModal() {
 
   let unitPrice = null;
   if (mode === 'in_hand') unitPrice = item.in_hand.price;
-  else if (mode === 'wholesale') unitPrice = item.flat_price;
+  const wholesaleEligible = mode === 'wholesale' && item.wholesale_price != null && qty >= 30;
+  const wholesaleApplied = wholesaleEligible && useWholesale;
+  if (mode === 'wholesale') unitPrice = wholesaleApplied ? item.wholesale_price : item.flat_price;
   const subtotal = unitPrice != null ? unitPrice * qty : null;
 
   const regionLabel = labelFor(item.region);
@@ -41,9 +44,9 @@ export default function OrderModal() {
     '',
     `• Item: ${item.name}`,
     `• Type: ${kind}`,
-    isQuote ? '• Sets / quantities: (please list)' : `• Quantity: ${plural(qty)}`,
+    isQuote ? '• Sets / quantities: (please list)' : `• Quantity: ${plural(qty)}${wholesaleApplied ? ' (wholesale client, 30+ boxes)' : ''}`,
   ];
-  if (unitPrice != null) lines.push(`• Unit price: ${formatBoth(unitPrice)}`, `• Est. subtotal: ${formatBoth(subtotal)} (excl. shipping${mode === 'in_hand' ? '' : ' & import deposit'})`);
+  if (unitPrice != null) lines.push(`• Unit price: ${formatBoth(unitPrice)}`, `• Est. subtotal: ${formatBoth(subtotal)} (excl. shipping, fees & taxes${mode === 'in_hand' ? '' : ', and import deposit'})`);
   lines.push('', 'I have read the policies. Please confirm availability and total.');
   const message = lines.join('\n');
   const waHref = `https://wa.me/${businessInfo.whatsappDigits}?text=${encodeURIComponent(message)}`;
@@ -94,9 +97,15 @@ export default function OrderModal() {
                   <button onClick={() => setQty(clamp(qty + 1))} disabled={qty >= maxQty} className="w-8 h-8 rounded-lg bg-[#171722] border border-sakura-900/50 text-sakura-300 disabled:opacity-40 flex items-center justify-center"><Plus className="w-3.5 h-3.5" /></button>
                 </div>
               </div>
+              {mode === 'wholesale' && item.wholesale_price != null && (
+                <label className={`mt-3 flex items-start gap-2 text-[11px] leading-snug ${wholesaleEligible ? 'text-sakura-200/90' : 'text-sakura-400/60'}`}>
+                  <input type="checkbox" disabled={!wholesaleEligible} checked={wholesaleApplied} onChange={(e) => setUseWholesale(e.target.checked)} className="mt-0.5 accent-sakura-500" />
+                  <span>I'm an approved wholesale client ({formatPrice(item.wholesale_price)} each). Wholesale needs purchase history with us and an order of 30+ boxes{wholesaleEligible ? '.' : ' (raise quantity to 30+).'}</span>
+                </label>
+              )}
               {subtotal != null && (
                 <div className="mt-3 pt-3 border-t border-sakura-900/40 flex items-center justify-between">
-                  <span className="text-xs text-sakura-300/80">Est. subtotal{mode === 'in_hand' ? '' : ' (excl. shipping & deposit)'}</span>
+                  <span className="text-xs text-sakura-300/80">Est. subtotal (excl. shipping, fees & taxes)</span>
                   <span className="text-lg font-black text-white tabular-nums">{formatPrice(subtotal)}</span>
                 </div>
               )}
@@ -121,7 +130,7 @@ export default function OrderModal() {
               <Mail className="w-4 h-4 text-sakura-400" /> Email
             </a>
           </div>
-          <p className="text-[10px] text-sakura-400/60 text-center">Nothing is charged here. We'll confirm stock, shipping and your total before you pay.</p>
+          <p className="text-[10px] text-sakura-400/60 text-center">Nothing is charged here. Shipping, fees and taxes are not included; we'll confirm stock, shipping and your total before you pay. We ship within Australia only.</p>
         </div>
       </div>
     </div>

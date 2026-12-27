@@ -46,7 +46,7 @@ export default function WholesaleSection() {
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">Wholesale Price List</h2>
             <p className="text-sakura-300/70 text-xs sm:text-sm mt-1">
-              One price per item. All prices in AUD and may be subject to change{regionMeta?.last_price_update ? ` • Last price update ${regionMeta.last_price_update}` : ''}.
+              Price per item, plus a Wholesale price for approved clients ordering 30+ boxes. All prices in AUD; shipping, fees and taxes not included{regionMeta?.last_price_update ? ` • Last price update ${regionMeta.last_price_update}` : ''}.
             </p>
           </div>
           <div className="inline-flex items-center gap-2 bg-[#12121a] border border-sakura-500/30 px-4 py-2 rounded-2xl text-xs">

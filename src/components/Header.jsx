@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useStore } from '../context/StoreContext';
-import { Menu, X, ChevronDown, FileText, Mail, Home, Search, Boxes, PackageCheck, MessageCircle, Star } from 'lucide-react';
+import { Menu, X, ChevronDown, FileText, Mail, Home, Search, Boxes, PackageCheck, MessageCircle, Star, Briefcase } from 'lucide-react';
 
 // Custom Minimalist Pink Cherry Blossom Tree SVG Logo
 export function CherryBlossomTreeIcon({ className = "w-8 h-8" }) {
@@ -62,7 +62,8 @@ export function CurrencyToggle({ compact = false }) {
 
 export const NAV_LINKS = [
   { id: 'top', label: 'Home', icon: Home, desc: 'Welcome & overview' },
-  { id: 'wholesale', label: 'Wholesale', icon: Boxes, desc: 'Pokémon JP & CN, One Piece JP' },
+  { id: 'wholesale', label: 'Price List', icon: Boxes, desc: 'Pokémon JP & CN, One Piece JP' },
+  { id: 'wholesale-access', label: 'Wholesale', icon: Briefcase, desc: 'For businesses buying 30+ boxes' },
   { id: 'in-hand', label: 'In-Hand Stock', icon: PackageCheck, desc: 'Ready to ship from Melbourne' },
   { id: 'policies', label: 'Policies & How We Operate', icon: FileText, desc: 'MOQs, shipping, deposits & terms' },
   { id: 'reviews', label: 'Reviews', icon: Star, desc: 'Collector feedback' },

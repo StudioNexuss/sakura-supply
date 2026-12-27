@@ -2,7 +2,7 @@
   "schema": 1,
   "currency": "AUD",
   "source": "Master Wholesale Price List (Google Sheet)",
-  "synced_at": "2026-12-27T03:23:24.384Z",
+  "synced_at": "2026-12-27T03:30:33.230Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -11,7 +11,7 @@
         "5x TOTAL"
       ],
       "last_price_update": "27/12/26",
-      "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
+      "price_note": "ALL PRICES IN AUD. SHIPPING, FEES AND TAXES NOT INCLUDED.",
       "category_order": [
         "Mega Evolution Standard",
         "Mega Evolution Special",
@@ -28,240 +28,20 @@
       ],
       "shipping": {
         "international": {
-          "title": "Customer pays the cost of FedEx shipping from Japan to my residence and if not picking up their order, then they will pay for the Australia Post shipping from my residence to their shipping address *coupons apply*.",
-          "columns": [
-            "TOTAL ITEM QUANTITY",
-            "STANDARD COST",
-            "EXPRESS COST",
-            "NOTES"
-          ],
-          "rows": [
-            {
-              "quantity": "15 boxes",
-              "standard": "$75",
-              "express": "$130",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "20 boxes",
-              "standard": "$85",
-              "express": "$145",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "25 boxes",
-              "standard": "$100",
-              "express": "$165",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "30 boxes",
-              "standard": "$110",
-              "express": "$205",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "35 boxes",
-              "standard": "$135",
-              "express": "$225",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "40 boxes",
-              "standard": "$150",
-              "express": "$235",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "50 boxes",
-              "standard": "$180",
-              "express": "$270",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "60 boxes",
-              "standard": "$200",
-              "express": "$290",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "70 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$365",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "80 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$405",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "90 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$450",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "100 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$510",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "200 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$1,000",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "300 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$1,420",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "400 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$1,910",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "500 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$2,400",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "500+ boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "CUSTOMISED QUOTE",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "Any order including the purchase of an item valued AUD $5,000 or over includes free domestic shipping from my residence to your shipping address.",
-              "standard": null,
-              "express": null,
-              "note": null
-            }
-          ]
+          "title": null,
+          "columns": [],
+          "rows": []
         },
         "domestic": {
-          "title": "AUSPOST SHIPPING TO YOU NATION WIDE",
-          "columns": [
-            "TOTAL ITEM QUANTITY",
-            "STANDARD COST",
-            "EXPRESS COST",
-            "PACKAGING"
-          ],
-          "rows": [
-            {
-              "quantity": "15 boxes",
-              "standard": "$26",
-              "express": "$33",
-              "note": "Australia Post XL Box"
-            },
-            {
-              "quantity": "20 boxes",
-              "standard": "$32",
-              "express": "$45",
-              "note": "Australia Post XL Box"
-            },
-            {
-              "quantity": "25 boxes",
-              "standard": "$38",
-              "express": "$55",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "30 boxes",
-              "standard": "$44",
-              "express": "$65",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "35 boxes",
-              "standard": "$50",
-              "express": "$75",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "40 boxes",
-              "standard": "$56",
-              "express": "$85",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "50 boxes",
-              "standard": "$70",
-              "express": "$105",
-              "note": "3x Australia Post XL Box"
-            },
-            {
-              "quantity": "60 boxes",
-              "standard": "$85",
-              "express": "$125",
-              "note": "3x Australia Post XL Box"
-            },
-            {
-              "quantity": "70 boxes",
-              "standard": "$100",
-              "express": "$150",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "80 boxes",
-              "standard": "$115",
-              "express": "$175",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "90 boxes",
-              "standard": "$130",
-              "express": "$200",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "100 boxes",
-              "standard": "$145",
-              "express": "$225",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "200 boxes",
-              "standard": "$290",
-              "express": "$450",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "300 boxes",
-              "standard": "$420",
-              "express": "$650",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "400 boxes",
-              "standard": "$550",
-              "express": "$850",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "500 boxes",
-              "standard": "$680",
-              "express": "$1,050",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "500+ boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "CUSTOMISED QUOTE",
-              "note": "OWN PACKAGING"
-            }
-          ]
+          "title": null,
+          "columns": [],
+          "rows": []
         }
       },
       "policies": [
-        "IMPORT TAXES & CUSTOMS DEPOSIT POLICY: For all orders over AUD $1,000 shipped from Japan, a refundable 20% import deposit (calculated on total order + international shipping) is collected upfront to cover Australian import charges—including 10% GST, customs duties, ABF import processing ($50 for $1,000–$10,000; $152 for $10,000+), DAFF biosecurity fees ($48 air), and FedEx brokerage/disbursement fees. Once customs clearance is paid, proof of total carrier charges will be provided and any unused portion of the deposit will be refunded in full to the Buyer immediately. In the rare event actual import charges exceed the 20% deposit, the remaining balance must be paid within 48 hours of notice before local release or dispatch. Refusal or delay in paying any remaining import balance is not grounds for cancellation or refund, and any resulting storage or return fees are the Buyer's responsibility."
+        "WHOLESALE PRICING: Wholesale prices are only for businesses or clients with previous purchase history who CONSISTENTLY buy 30+ boxes, and only apply to orders of 30+ boxes. IMPORT TAXES & CUSTOMS DEPOSIT POLICY: For all orders over AUD $1,000 shipped from Japan, a refundable 20% import deposit (calculated on total order + international shipping) is collected upfront to cover Australian import charges—including 10% GST, customs duties, ABF import processing ($50 for $1,000–$10,000; $152 for $10,000+), DAFF biosecurity fees ($48 air), and FedEx brokerage/disbursement fees. Once customs clearance is paid, proof of total carrier charges will be provided and any unused portion of the deposit will be refunded in full to the Buyer immediately. In the rare event actual import charges exceed the 20% deposit, the remaining balance must be paid within 48 hours of notice before local release or dispatch. Refusal or delay in paying any remaining import balance is not grounds for cancellation or refund, and any resulting storage or return fees are the Buyer's responsibility.",
+        "Customer pays the cost of FedEx shipping from Japan to my residence and if not picking up their order, then they will pay for the Australia Post shipping from my residence to their shipping address *coupons apply*.",
+        "Any order including the purchase of an item valued AUD $5,000 or over includes free domestic shipping from my residence to your shipping address."
       ],
       "how_to_order": [
         "Read the POLICIES section above",
@@ -279,7 +59,7 @@
         "5x TOTAL"
       ],
       "last_price_update": "27/12/26",
-      "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
+      "price_note": "ALL PRICES IN AUD. SHIPPING, FEES AND TAXES NOT INCLUDED.",
       "category_order": [
         "Gem Pack",
         "Collect 151",
@@ -290,240 +70,20 @@
       "category_notes": [],
       "shipping": {
         "international": {
-          "title": "SHIPPING TIME ESTIMATE: Estimated shipping time from China is approximately 20 days. Customer pays the cost of shipping from China to my residence and if not picking up their order, then they will pay for the Australia Post shipping from my residence to their shipping address *coupons apply*.",
-          "columns": [
-            "TOTAL ITEM QUANTITY",
-            "STANDARD COST",
-            "EXPRESS COST",
-            "NOTES"
-          ],
-          "rows": [
-            {
-              "quantity": "15 boxes",
-              "standard": "$96",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "20 boxes",
-              "standard": "$100",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "25 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "30 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "35 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "40 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "50 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "60 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "70 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "80 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "90 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "100 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "200 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "300 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "400 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "500 boxes",
-              "standard": "TBD",
-              "express": "TBD",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "500+ boxes",
-              "standard": "CUSTOMISED QUOTE",
-              "express": "CUSTOMISED QUOTE",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE) | EST. ~20 DAYS SHIPPING"
-            },
-            {
-              "quantity": "Any order including the purchase of an item valued AUD $5,000 or over includes free domestic shipping from my residence to your shipping address.",
-              "standard": null,
-              "express": null,
-              "note": null
-            }
-          ]
+          "title": null,
+          "columns": [],
+          "rows": []
         },
         "domestic": {
-          "title": "AUSPOST SHIPPING TO YOU NATION WIDE",
-          "columns": [
-            "TOTAL ITEM QUANTITY",
-            "STANDARD COST",
-            "EXPRESS COST",
-            "PACKAGING"
-          ],
-          "rows": [
-            {
-              "quantity": "10 Boxes",
-              "standard": "$26",
-              "express": "$33",
-              "note": "Australia Post XL Box"
-            },
-            {
-              "quantity": "20 boxes",
-              "standard": "$32",
-              "express": "$45",
-              "note": "Australia Post XL Box"
-            },
-            {
-              "quantity": "25 boxes",
-              "standard": "$38",
-              "express": "$55",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "30 boxes",
-              "standard": "$44",
-              "express": "$65",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "35 boxes",
-              "standard": "$50",
-              "express": "$75",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "40 boxes",
-              "standard": "$56",
-              "express": "$85",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "50 boxes",
-              "standard": "$70",
-              "express": "$105",
-              "note": "3x Australia Post XL Box"
-            },
-            {
-              "quantity": "60 boxes",
-              "standard": "$85",
-              "express": "$125",
-              "note": "3x Australia Post XL Box"
-            },
-            {
-              "quantity": "70 boxes",
-              "standard": "$100",
-              "express": "$150",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "80 boxes",
-              "standard": "$115",
-              "express": "$175",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "90 boxes",
-              "standard": "$130",
-              "express": "$200",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "100 boxes",
-              "standard": "$145",
-              "express": "$225",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "200 boxes",
-              "standard": "$290",
-              "express": "$450",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "300 boxes",
-              "standard": "$420",
-              "express": "$650",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "400 boxes",
-              "standard": "$550",
-              "express": "$850",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "500 boxes",
-              "standard": "$680",
-              "express": "$1,050",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "500+ boxes",
-              "standard": "CUSTOMISED QUOTE",
-              "express": "CUSTOMISED QUOTE",
-              "note": "OWN PACKAGING"
-            }
-          ]
+          "title": null,
+          "columns": [],
+          "rows": []
         }
       },
       "policies": [
-        "20-Box Cases are sold at a flat price. IMPORT TAXES & CUSTOMS DEPOSIT POLICY: For all orders over AUD $1,000, a refundable 20% import deposit (calculated on total order + international shipping) is collected upfront to cover Australian import charges—including 10% GST, customs duties, ABF import processing ($50 for $1,000–$10,000; $152 for $10,000+), DAFF biosecurity fees ($48 air), and courier brokerage/disbursement fees. Once customs clearance is paid, proof of total carrier charges will be provided and any unused portion of the deposit will be refunded in full to the Buyer immediately. In the rare event actual import charges exceed the 20% deposit, the remaining balance must be paid within 48 hours of notice before local release or dispatch. Refusal or delay in paying any remaining import balance is not grounds for cancellation or refund, and any resulting storage or return fees are the Buyer's responsibility."
+        "WHOLESALE PRICING: Wholesale prices are only for businesses or clients with previous purchase history who CONSISTENTLY buy 30+ boxes, and only apply to orders of 30+ boxes. 20-Box Cases are sold at a flat price. IMPORT TAXES & CUSTOMS DEPOSIT POLICY: For all orders over AUD $1,000, a refundable 20% import deposit (calculated on total order + international shipping) is collected upfront to cover Australian import charges—including 10% GST, customs duties, ABF import processing ($50 for $1,000–$10,000; $152 for $10,000+), DAFF biosecurity fees ($48 air), and courier brokerage/disbursement fees. Once customs clearance is paid, proof of total carrier charges will be provided and any unused portion of the deposit will be refunded in full to the Buyer immediately. In the rare event actual import charges exceed the 20% deposit, the remaining balance must be paid within 48 hours of notice before local release or dispatch. Refusal or delay in paying any remaining import balance is not grounds for cancellation or refund, and any resulting storage or return fees are the Buyer's responsibility.",
+        "SHIPPING TIME ESTIMATE: Estimated shipping time from China is approximately 20 days. Customer pays the cost of shipping from China to my residence and if not picking up their order, then they will pay for the Australia Post shipping from my residence to their shipping address *coupons apply*.",
+        "Any order including the purchase of an item valued AUD $5,000 or over includes free domestic shipping from my residence to your shipping address."
       ],
       "how_to_order": [
         "Read the POLICIES section above",
@@ -540,8 +100,8 @@
         "5x / ITEM",
         "5x TOTAL"
       ],
-      "last_price_update": "19/12/26",
-      "price_note": "ALL PRICES IN AUD AND MAY BE SUBJECT TO CHANGE",
+      "last_price_update": "27/12/26",
+      "price_note": "ALL PRICES IN AUD. SHIPPING, FEES AND TAXES NOT INCLUDED.",
       "category_order": [
         "Booster Boxes (OP)",
         "Extra Boosters (EB)",
@@ -550,240 +110,20 @@
       "category_notes": [],
       "shipping": {
         "international": {
-          "title": "Customer pays the cost of FedEx shipping from Japan to my residence and if not picking up their order, then they will pay for the Australia Post shipping from my residence to their shipping address *coupons apply*.",
-          "columns": [
-            "TOTAL ITEM QUANTITY",
-            "STANDARD COST",
-            "EXPRESS COST",
-            "NOTES"
-          ],
-          "rows": [
-            {
-              "quantity": "15 boxes",
-              "standard": "$130",
-              "express": null,
-              "note": null
-            },
-            {
-              "quantity": "20 boxes",
-              "standard": "$145",
-              "express": null,
-              "note": null
-            },
-            {
-              "quantity": "25 boxes",
-              "standard": "$165",
-              "express": null,
-              "note": null
-            },
-            {
-              "quantity": "30 boxes",
-              "standard": "$205",
-              "express": null,
-              "note": null
-            },
-            {
-              "quantity": "35 boxes",
-              "standard": "$225",
-              "express": null,
-              "note": null
-            },
-            {
-              "quantity": "40 boxes",
-              "standard": "$235",
-              "express": null,
-              "note": null
-            },
-            {
-              "quantity": "50 boxes",
-              "standard": "$270",
-              "express": null,
-              "note": null
-            },
-            {
-              "quantity": "60 boxes",
-              "standard": "$200",
-              "express": "$290",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "70 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$365",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "80 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$405",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "90 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$450",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "100 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$510",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "200 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$1,000",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "300 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$1,420",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "400 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$1,910",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "500 boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "$2,400",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "500+ boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "CUSTOMISED QUOTE",
-              "note": "ORDERS OVER $1,000 AUD INCLUDE A 20% REFUNDABLE IMPORT DEPOSIT (EXCESS REFUNDED AFTER CLEARANCE)"
-            },
-            {
-              "quantity": "Any order including the purchase of an item valued AUD $5,000 or over includes free domestic shipping from my residence to your shipping address.",
-              "standard": null,
-              "express": null,
-              "note": null
-            }
-          ]
+          "title": null,
+          "columns": [],
+          "rows": []
         },
         "domestic": {
-          "title": "AUSPOST SHIPPING TO YOU NATION WIDE",
-          "columns": [
-            "TOTAL ITEM QUANTITY",
-            "STANDARD COST",
-            "EXPRESS COST",
-            "PACKAGING"
-          ],
-          "rows": [
-            {
-              "quantity": "15 boxes",
-              "standard": "$26",
-              "express": "$33",
-              "note": "Australia Post XL Box"
-            },
-            {
-              "quantity": "20 boxes",
-              "standard": "$32",
-              "express": "$45",
-              "note": "Australia Post XL Box"
-            },
-            {
-              "quantity": "25 boxes",
-              "standard": "$38",
-              "express": "$55",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "30 boxes",
-              "standard": "$44",
-              "express": "$65",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "35 boxes",
-              "standard": "$50",
-              "express": "$75",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "40 boxes",
-              "standard": "$56",
-              "express": "$85",
-              "note": "2x Australia Post XL Box"
-            },
-            {
-              "quantity": "50 boxes",
-              "standard": "$70",
-              "express": "$105",
-              "note": "3x Australia Post XL Box"
-            },
-            {
-              "quantity": "60 boxes",
-              "standard": "$85",
-              "express": "$125",
-              "note": "3x Australia Post XL Box"
-            },
-            {
-              "quantity": "70 boxes",
-              "standard": "$100",
-              "express": "$150",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "80 boxes",
-              "standard": "$115",
-              "express": "$175",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "90 boxes",
-              "standard": "$130",
-              "express": "$200",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "100 boxes",
-              "standard": "$145",
-              "express": "$225",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "200 boxes",
-              "standard": "$290",
-              "express": "$450",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "300 boxes",
-              "standard": "$420",
-              "express": "$650",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "400 boxes",
-              "standard": "$550",
-              "express": "$850",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "500 boxes",
-              "standard": "$680",
-              "express": "$1,050",
-              "note": "OWN PACKAGING"
-            },
-            {
-              "quantity": "500+ boxes",
-              "standard": "EXPRESS ONLY",
-              "express": "CUSTOMISED QUOTE",
-              "note": "OWN PACKAGING"
-            }
-          ]
+          "title": null,
+          "columns": [],
+          "rows": []
         }
       },
       "policies": [
-        "IMPORT TAXES & CUSTOMS DEPOSIT POLICY: For all orders over AUD $1,000 shipped from Japan, a refundable 20% import deposit (calculated on total order + international shipping) is collected upfront to cover Australian import charges—including 10% GST, customs duties, ABF import processing ($50 for $1,000–$10,000; $152 for $10,000+), DAFF biosecurity fees ($48 air), and FedEx brokerage/disbursement fees. Once customs clearance is paid, proof of total carrier charges will be provided and any unused portion of the deposit will be refunded in full to the Buyer immediately. In the rare event actual import charges exceed the 20% deposit, the remaining balance must be paid within 48 hours of notice before local release or dispatch. Refusal or delay in paying any remaining import balance is not grounds for cancellation or refund, and any resulting storage or return fees are the Buyer's responsibility."
+        "WHOLESALE PRICING: Wholesale prices are only for businesses or clients with previous purchase history who CONSISTENTLY buy 30+ boxes, and only apply to orders of 30+ boxes. IMPORT TAXES & CUSTOMS DEPOSIT POLICY: For all orders over AUD $1,000 shipped from Japan, a refundable 20% import deposit (calculated on total order + international shipping) is collected upfront to cover Australian import charges—including 10% GST, customs duties, ABF import processing ($50 for $1,000–$10,000; $152 for $10,000+), DAFF biosecurity fees ($48 air), and FedEx brokerage/disbursement fees. Once customs clearance is paid, proof of total carrier charges will be provided and any unused portion of the deposit will be refunded in full to the Buyer immediately. In the rare event actual import charges exceed the 20% deposit, the remaining balance must be paid within 48 hours of notice before local release or dispatch. Refusal or delay in paying any remaining import balance is not grounds for cancellation or refund, and any resulting storage or return fees are the Buyer's responsibility.",
+        "Customer pays the cost of FedEx shipping from Japan to my residence and if not picking up their order, then they will pay for the Australia Post shipping from my residence to their shipping address *coupons apply*.",
+        "Any order including the purchase of an item valued AUD $5,000 or over includes free domestic shipping from my residence to your shipping address."
       ],
       "how_to_order": [
         "Read the POLICIES section above",
@@ -804,7 +144,8 @@
       "set_code": "M7",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 70,
+      "flat_price": 65,
+      "wholesale_price": 59,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000008482/L/130fa0a4d4e21aa659ff8ce54e2985d7297658af4548f9b05176dffe8b16d856.jpg",
@@ -831,7 +172,8 @@
       "set_code": "M6",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 75,
+      "flat_price": 70,
+      "wholesale_price": 64,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000008109/L/79cb23cc289df425883db9008e8c683af49b12216b77597db8091995af8153b2.jpg",
@@ -858,7 +200,8 @@
       "set_code": "M5",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 85,
+      "flat_price": 79,
+      "wholesale_price": 72,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000007904/L/25804240d1f978d11782e8cfd341d69db8e9adfaac8ccf091c9e65f66e1d436c.jpg",
@@ -885,7 +228,8 @@
       "set_code": "M4",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 85,
+      "flat_price": 77,
+      "wholesale_price": 70,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000007898/L/68a9eb0493fb2904bae8f65db8be43aa7c3005e68604a25ab3cd20bcb2607616.jpg",
@@ -912,7 +256,8 @@
       "set_code": "M3",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 80,
+      "flat_price": 74,
+      "wholesale_price": 68,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000007003/L/d67240ed3d30c74e8ea9ac0eebad8dcbef3d612363a85bdb9ce913c0591fdd15.jpg",
@@ -939,7 +284,8 @@
       "set_code": "M2",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 165,
+      "flat_price": 163,
+      "wholesale_price": 149,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006679/L/07cc7d6af3c7f143a77bf7feb4770865c2b8489a6544100388ba241181fade3c.jpg",
@@ -966,7 +312,8 @@
       "set_code": "M1L",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 95,
+      "flat_price": 92,
+      "wholesale_price": 83,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006211/L/60fc7a14f70b721fc5de98bcefaa716d0c592728dbcd6353bee8c3ce44f8b382.jpg",
@@ -993,7 +340,8 @@
       "set_code": "M1S",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 90,
+      "flat_price": 85,
+      "wholesale_price": 78,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006228/L/2fa08cd5c56f7ea18fc087808e6287e2dd6b8f2d0289b72fe9950ee40540e029.jpg",
@@ -1020,7 +368,8 @@
       "set_code": "M6a",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 190,
+      "flat_price": 186,
+      "wholesale_price": 169,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000008284/L/bffcca620192d496072ae0300680295c4071e31a05cb93d72bca89e6b68e4306.jpg",
@@ -1047,7 +396,8 @@
       "set_code": "M2a",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 130,
+      "flat_price": 125,
+      "wholesale_price": 114,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006808/L/cab2ab7441ecb55537d80644621511575fb6e48d9878ab2adc69d5450a02aaac.jpg",
@@ -1074,7 +424,8 @@
       "set_code": "SV11b",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 215,
+      "flat_price": 217,
+      "wholesale_price": 198,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006082/L/67345dd7a3787e4ea3a9f89b7cd1047bf2d6c19136a346439c47d2adf7f61705.jpg",
@@ -1101,7 +452,8 @@
       "set_code": "SV11w",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 210,
+      "flat_price": 209,
+      "wholesale_price": 191,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006075/L/c0bfdb4c1b5fdf12aed9e7a7c56f6be3ec28fe793276b67009358a560346b492.jpg",
@@ -1128,7 +480,8 @@
       "set_code": "SV8a",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 180,
+      "flat_price": 177,
+      "wholesale_price": 162,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/9900000006167/L/54c74ab87f4a67eea2c4413e5992b968bf296552add8b3fac89a52c188fc9c8f.jpg",
@@ -1155,7 +508,8 @@
       "set_code": "SV4a",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 175,
+      "flat_price": 171,
+      "wholesale_price": 156,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0657/6164/0702/files/pokemon-card-game-scarlet-violet-high-class-pack-shiny-treasure-ex-sv4a-box_624afc6a-a5bd-4618-a78a-8ac22a34e826.jpg?v=1738180574",
@@ -1182,7 +536,8 @@
       "set_code": "SV2a",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 470,
+      "flat_price": 472,
+      "wholesale_price": 430,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0657/6164/0702/files/POKEMONCARDGAMESCARLETANDVIOLETPOKEMONCARD151-SV2a-_BOX.png?v=1738181542",
@@ -1209,7 +564,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 135,
+      "flat_price": 129,
+      "wholesale_price": 118,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/4521329427669/L/cee696f31b26a7a5137586876019c02bf68b7a4595b0f7dc13db7e0ba72108be.jpg",
@@ -1236,7 +592,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 120,
+      "flat_price": 114,
+      "wholesale_price": 104,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/4521329431536/L/a2d806eca9b2c83fe7811f398181300c660dad774a5187aafae5417d53229ebc.jpg",
@@ -1263,7 +620,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 120,
+      "flat_price": 114,
+      "wholesale_price": 104,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/4521329431277/L/6f96fe45ee4dff77528bdf96f940774071a5505994f8a93a4a42f0f784fbf384.jpg",
@@ -1290,7 +648,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 450,
+      "flat_price": 451,
+      "wholesale_price": 411,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/4521329463872/L/344bbbf9a5367d2850037ebc87ddbc56e4558f13578b3a1922f7a0b7d68a8d5e.jpg",
@@ -1317,7 +676,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 125,
+      "flat_price": 119,
+      "wholesale_price": 109,
       "status": "available",
       "status_reason": null,
       "image": "https://www.pokemoncenter-online.com/a/img/item/4521329462189/L/04d4bff11ac8caa79b221243bb2e3cc23f6402e3ec347a517567325b6050fce9.jpg",
@@ -1345,6 +705,7 @@
       "pricing_type": "flat_bundle",
       "tiers": null,
       "flat_price": 150,
+      "wholesale_price": 150,
       "status": "available",
       "status_reason": null,
       "image": "./images/ar-bulk.jpg",
@@ -1372,6 +733,7 @@
       "pricing_type": "flat_bundle",
       "tiers": null,
       "flat_price": 285,
+      "wholesale_price": 285,
       "status": "available",
       "status_reason": null,
       "image": "./images/ar-bulk.jpg",
@@ -1398,7 +760,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 43,
+      "flat_price": 40,
+      "wholesale_price": 37,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/PokemonGemPackVol.7BoosterDisplay_SimplifiedChineseEdition.png?v=1793136340",
@@ -1425,7 +788,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 41,
+      "flat_price": 39,
+      "wholesale_price": 35,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gemstone-volume6-booster-box-cbb6c-simplified-chinese-9845486.jpg?v=1787526839",
@@ -1452,7 +816,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 50,
+      "flat_price": 47,
+      "wholesale_price": 43,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Pokemon-Gem-Pack-volume-5-Booster-Box-Chinese-TCG.webp?v=1776305284",
@@ -1479,7 +844,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 41,
+      "flat_price": 39,
+      "wholesale_price": 35,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Screenshot2026-04-16121645.png?v=1776308057",
@@ -1507,6 +873,7 @@
       "pricing_type": "single",
       "tiers": null,
       "flat_price": 110,
+      "wholesale_price": 100,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gem-vol3-gengar-booster-box-x20-sealed-case-s-chinese-6608825.webp?v=1764903397",
@@ -1534,6 +901,7 @@
       "pricing_type": "single",
       "tiers": null,
       "flat_price": 98,
+      "wholesale_price": 89,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gem-vol2-eevee-booster-box-s-chinese-4750950.png?v=1764904303",
@@ -1560,7 +928,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 274,
+      "flat_price": 278,
+      "wholesale_price": 253,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gem-horizons-booster-box-s-chinese-1128222.jpg?v=1764904565",
@@ -1587,7 +956,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 119,
+      "flat_price": 118,
+      "wholesale_price": 108,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collection-151c-40-gather-slim-booster-box-s-chinese-9193776.webp?v=1765518076",
@@ -1614,7 +984,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 185,
+      "flat_price": 186,
+      "wholesale_price": 170,
       "status": "available",
       "status_reason": null,
       "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-e4e201f99eb8.png/collect-151-gather-booster-box-20-cards-per-pack-china.png",
@@ -1641,7 +1012,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 244,
+      "flat_price": 247,
+      "wholesale_price": 225,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collection-151c-30-surprise-slim-booster-box-s-chinese-6451688.png?v=1765518077",
@@ -1668,7 +1040,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 366,
+      "flat_price": 371,
+      "wholesale_price": 339,
       "status": "available",
       "status_reason": null,
       "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-20f9cd259348.png/collect-151-wonder-booster-box-20-cards-per-pack-china.png",
@@ -1695,7 +1068,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 217,
+      "flat_price": 219,
+      "wholesale_price": 200,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collect-151-20-hope-jumbo-booster-box-s-chinese-9771706.webp?v=1764904314",
@@ -1722,7 +1096,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 183,
+      "flat_price": 184,
+      "wholesale_price": 168,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collect-151-journey-slim-booster-box-s-chinese-4806494.webp?v=1764904564",
@@ -1749,7 +1124,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 215,
+      "flat_price": 217,
+      "wholesale_price": 198,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-collect-151-journey-jumbo-booster-box-s-chinese-7456782.webp?v=1764904564",
@@ -1776,7 +1152,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 50,
+      "flat_price": 47,
+      "wholesale_price": 43,
       "status": "available",
       "status_reason": null,
       "image": "https://fortunatcg.co.uk/cdn/shop/files/wf-5.png?v=1793878244&width=1200",
@@ -1803,7 +1180,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 50,
+      "flat_price": 47,
+      "wholesale_price": 43,
       "status": "available",
       "status_reason": null,
       "image": "https://fortunatcg.co.uk/cdn/shop/files/bb-5.png?v=1793878244&width=1200",
@@ -1830,7 +1208,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 37,
+      "flat_price": 33,
+      "wholesale_price": 31,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Slim.jpg?v=1784867108",
@@ -1857,7 +1236,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 94,
+      "flat_price": 92,
+      "wholesale_price": 84,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_10_f390e72f-a844-4ed7-bff7-f8e91a590fba.webp?v=1782346835",
@@ -1884,7 +1264,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 38,
+      "flat_price": 35,
+      "wholesale_price": 32,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/imgi_12_New_Project_2.webp?v=1781572907",
@@ -1911,7 +1292,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 38,
+      "flat_price": 35,
+      "wholesale_price": 32,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l960_9.webp?v=1782193304",
@@ -1938,7 +1320,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 50,
+      "flat_price": 47,
+      "wholesale_price": 43,
       "status": "available",
       "status_reason": null,
       "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-bcf8ffcd84f9.png/victory-turn-booster-box-5-cards-per-pack-china.png",
@@ -1965,7 +1348,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 119,
+      "flat_price": 118,
+      "wholesale_price": 108,
       "status": "available",
       "status_reason": null,
       "image": null,
@@ -1992,7 +1376,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 230,
+      "flat_price": 233,
+      "wholesale_price": 212,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-30th-anniversary-celebration-espeon-ex-umbreon-ex-collector-display-box.webp?v=1788757688",
@@ -2019,7 +1404,8 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 335,
+      "flat_price": 340,
+      "wholesale_price": 310,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16017236853080-ec1971fb5121d9fbf671c7f0c30d7d52db2efa47.webp?v=1789743481",
@@ -2046,7 +1432,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 1004,
+      "flat_price": 1021,
+      "wholesale_price": 931,
       "status": "available",
       "status_reason": null,
       "image": null,
@@ -2073,7 +1460,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 893,
+      "flat_price": 897,
+      "wholesale_price": 817,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/PokemonGemPackVol.7BoosterDisplay_SimplifiedChineseEdition.png?v=1793136340",
@@ -2100,7 +1488,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 668,
+      "flat_price": 642,
+      "wholesale_price": 585,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/pokemon-tcg-gemstone-volume6-booster-box-cbb6c-simplified-chinese-9845486.jpg?v=1787526839",
@@ -2127,7 +1516,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 1051,
+      "flat_price": 1075,
+      "wholesale_price": 980,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Pokemon-Gem-Pack-volume-5-Booster-Box-Chinese-TCG.webp?v=1776305284",
@@ -2154,7 +1544,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 760,
+      "flat_price": 746,
+      "wholesale_price": 680,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Screenshot2026-04-16121645.png?v=1776308057",
@@ -2181,7 +1572,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 912,
+      "flat_price": 917,
+      "wholesale_price": 836,
       "status": "available",
       "status_reason": null,
       "image": "https://fortunatcg.co.uk/cdn/shop/files/bb-5.png?v=1793878244&width=1200",
@@ -2208,7 +1600,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 912,
+      "flat_price": 917,
+      "wholesale_price": 836,
       "status": "available",
       "status_reason": null,
       "image": "https://fortunatcg.co.uk/cdn/shop/files/wf-5.png?v=1793878244&width=1200",
@@ -2235,7 +1628,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 630,
+      "flat_price": 598,
+      "wholesale_price": 546,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/Slim.jpg?v=1784867108",
@@ -2262,7 +1656,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 1404,
+      "flat_price": 1474,
+      "wholesale_price": 1343,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_10_f390e72f-a844-4ed7-bff7-f8e91a590fba.webp?v=1782346835",
@@ -2289,7 +1684,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 666,
+      "flat_price": 640,
+      "wholesale_price": 583,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/imgi_12_New_Project_2.webp?v=1781572907",
@@ -2316,7 +1712,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 682,
+      "flat_price": 657,
+      "wholesale_price": 599,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l960_9.webp?v=1782193304",
@@ -2343,7 +1740,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 660,
+      "flat_price": 633,
+      "wholesale_price": 577,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_83.webp?v=1781568379",
@@ -2370,7 +1768,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 630,
+      "flat_price": 598,
+      "wholesale_price": 546,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0531/3124/7773/files/s-l1600_84.png?v=1782193304",
@@ -2397,7 +1796,8 @@
       "set_code": null,
       "pricing_type": "flat_case",
       "tiers": null,
-      "flat_price": 895,
+      "flat_price": 898,
+      "wholesale_price": 819,
       "status": "available",
       "status_reason": null,
       "image": "https://pokemerchandise.com/product-images/id-images/chinese-native-box-formats-20261016/cn-box-bcf8ffcd84f9.png/victory-turn-booster-box-5-cards-per-pack-china.png",
@@ -2424,7 +1824,8 @@
       "set_code": "OP-18",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 80,
+      "flat_price": 71,
+      "wholesale_price": 65,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/onepiececg/bccard/jp/products/2026/09/17/QjwF7NsILAlRtyFx/img_item02.webp",
@@ -2451,7 +1852,8 @@
       "set_code": "OP-17",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 100,
+      "flat_price": 97,
+      "wholesale_price": 88,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/products/boosters/op17/images/others/product_booster.webp",
@@ -2478,7 +1880,8 @@
       "set_code": "OP-16",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 90,
+      "flat_price": 85,
+      "wholesale_price": 78,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/renewal/images/products/boosters/op16/img_item02.webp",
@@ -2505,7 +1908,8 @@
       "set_code": "OP-15",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 95,
+      "flat_price": 89,
+      "wholesale_price": 82,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/renewal/images/products/boosters/op15/img_item02.webp",
@@ -2532,7 +1936,8 @@
       "set_code": "OP-14",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 110,
+      "flat_price": 105,
+      "wholesale_price": 96,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/renewal/images/products/boosters/op14/img_item02.webp",
@@ -2559,7 +1964,8 @@
       "set_code": "OP-13",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 190,
+      "flat_price": 188,
+      "wholesale_price": 171,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/products/boosters/op13/images/img_item02.webp",
@@ -2586,7 +1992,8 @@
       "set_code": "OP-12",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 185,
+      "flat_price": 178,
+      "wholesale_price": 163,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-legacy-of-the-master-op-12-booster-box-japanese-5824409.jpg?v=1793713207",
@@ -2613,7 +2020,8 @@
       "set_code": "OP-11",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 290,
+      "flat_price": 289,
+      "wholesale_price": 263,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-a-fist-of-divine-speed-op-11-booster-box-japanese-8891731.jpg?v=1793713267",
@@ -2640,7 +2048,8 @@
       "set_code": "OP-10",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 135,
+      "flat_price": 129,
+      "wholesale_price": 118,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-royal-blood-booster-box-op-10-5800082.jpg?v=1793713387",
@@ -2667,7 +2076,8 @@
       "set_code": "OP-09",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 175,
+      "flat_price": 172,
+      "wholesale_price": 157,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-emperors-in-the-new-world-op-09-booster-box-8314519.jpg?v=1793712370",
@@ -2694,7 +2104,8 @@
       "set_code": "OP-08",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 135,
+      "flat_price": 129,
+      "wholesale_price": 118,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-two-legends-op-08-booster-box-3754289.jpg?v=1793712371",
@@ -2721,7 +2132,8 @@
       "set_code": "OP-07",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 175,
+      "flat_price": 171,
+      "wholesale_price": 156,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-500-years-in-the-future-op-07-booster-box-5862249.jpg?v=1793712372",
@@ -2748,7 +2160,8 @@
       "set_code": "OP-06",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 245,
+      "flat_price": 243,
+      "wholesale_price": 221,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-flanked-by-legends-op-06-booster-box-9025015.jpg?v=1793712371",
@@ -2775,7 +2188,8 @@
       "set_code": "OP-05",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 590,
+      "flat_price": 600,
+      "wholesale_price": 547,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-awakening-of-the-new-era-op-05-booster-box-2983874.jpg?v=1793712371",
@@ -2802,7 +2216,8 @@
       "set_code": "OP-04",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 195,
+      "flat_price": 191,
+      "wholesale_price": 174,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-kingdoms-of-intrigue-op-04-booster-box-2390938.jpg?v=1793712428",
@@ -2829,7 +2244,8 @@
       "set_code": "OP-03",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 185,
+      "flat_price": 180,
+      "wholesale_price": 165,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-mighty-enemies-op-03-booster-box-1476736.jpg?v=1793712428",
@@ -2856,7 +2272,8 @@
       "set_code": "OP-02",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 205,
+      "flat_price": 206,
+      "wholesale_price": 188,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-paramount-war-op-02-booster-box-6132706.jpg?v=1793712428",
@@ -2883,7 +2300,8 @@
       "set_code": "OP-01",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 355,
+      "flat_price": 354,
+      "wholesale_price": 323,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-romance-dawn-op-01-booster-box-2720734.jpg?v=1793712428",
@@ -2910,7 +2328,8 @@
       "set_code": "EB-05",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 100,
+      "flat_price": 97,
+      "wholesale_price": 88,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/onepiececg/bccard/jp/products/2026/09/28/7bozOQs6jMEwS6rz/img_item02.webp",
@@ -2937,7 +2356,8 @@
       "set_code": "EB-04",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 155,
+      "flat_price": 153,
+      "wholesale_price": 139,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/renewal/images/products/boosters/eb04/img_item02.webp",
@@ -2964,7 +2384,8 @@
       "set_code": "EB-03",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 135,
+      "flat_price": 129,
+      "wholesale_price": 118,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/renewal/images/products/boosters/eb03/img_item02.webp",
@@ -2991,7 +2412,8 @@
       "set_code": "EB-02",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 375,
+      "flat_price": 381,
+      "wholesale_price": 347,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-extra-booster-anime-25th-collection-booster-box-eb-02-7346783.jpg?v=1793713327",
@@ -3018,7 +2440,8 @@
       "set_code": "EB-01",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 205,
+      "flat_price": 206,
+      "wholesale_price": 188,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-extra-booster-memorial-collection-eb-01-booster-box-3379105.jpg?v=1793712371",
@@ -3045,7 +2468,8 @@
       "set_code": "PRB-02",
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 130,
+      "flat_price": 124,
+      "wholesale_price": 113,
       "status": "available",
       "status_reason": null,
       "image": "https://www.onepiece-cardgame.com/renewal/images/products/boosters/prb02/img_item02.webp",
@@ -3073,6 +2497,7 @@
       "pricing_type": "single",
       "tiers": null,
       "flat_price": 215,
+      "wholesale_price": 196,
       "status": "available",
       "status_reason": null,
       "image": "https://cdn.shopify.com/s/files/1/0792/1106/9734/files/one-piece-card-game-japanese-the-best-premium-booster-box-prb-01-6699390.jpg?v=1793712371",

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useStore } from '../../context/StoreContext';
 import { RegionTabs } from './WholesaleSection';
-import { FileText, Plane, Truck, ShieldAlert, ListOrdered, Layers, CreditCard } from 'lucide-react';
+import { FileText, Truck, ShieldAlert, ListOrdered, Layers, CreditCard } from 'lucide-react';
 
 // Sheet text is often ALL CAPS: turn it into sentence case, keeping proper nouns.
 export function sentence(t) {
@@ -22,51 +22,6 @@ function Card({ icon: Icon, title, children, className = '' }) {
         <h3 className="font-bold text-white text-sm sm:text-base">{title}</h3>
       </div>
       {children}
-    </div>
-  );
-}
-
-function ShippingTable({ table }) {
-  const { formatPrice } = useStore();
-  if (!table?.rows?.length) return null;
-  const toCell = (v) => {
-    if (!v) return '—';
-    const n = Number(String(v).replace(/[$,]/g, ''));
-    return /^\$[\d,]+(\.\d+)?$/.test(v) && !Number.isNaN(n) ? formatPrice(n) : v;
-  };
-  const rows = table.rows.filter((r) => r.standard || r.express);
-  const lastCol = table.columns?.[3] || 'Notes';
-  const uniqueNotes = [...new Set(table.rows.map((r) => r.note).filter(Boolean))];
-  const noteIsShared = uniqueNotes.length === 1;
-  const showExpress = rows.some((r) => r.express);
-  return (
-    <div>
-      <div className="overflow-x-auto rounded-2xl border border-sakura-900/40">
-        <table className="w-full text-xs">
-          <thead className="bg-[#171722] text-sakura-400 uppercase tracking-wider text-[10px]">
-            <tr>
-              <th className="text-left px-3 py-2 font-bold">Total qty</th>
-              <th className="text-right px-3 py-2 font-bold">Standard</th>
-              {showExpress && <th className="text-right px-3 py-2 font-bold">Express</th>}
-              {!noteIsShared && <th className="text-left px-3 py-2 font-bold">{lastCol}</th>}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((r, i) => (
-              <tr key={i} className="border-t border-sakura-950/60 text-sakura-200/90">
-                <td className="px-3 py-1.5 font-semibold text-white">{r.quantity}</td>
-                <td className="px-3 py-1.5 text-right tabular-nums">{toCell(r.standard)}</td>
-                {showExpress && <td className="px-3 py-1.5 text-right tabular-nums">{toCell(r.express)}</td>}
-                {!noteIsShared && <td className="px-3 py-1.5 text-sakura-300/80">{sentence(r.note)}</td>}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      {noteIsShared && <p className="mt-2 text-[11px] text-sakura-300/70">{sentence(uniqueNotes[0])}</p>}
-      {table.rows.some((r) => !r.standard && !r.express) && (
-        <p className="mt-1 text-[11px] text-sakura-300/70">Larger quantities: customised quote, please message us.</p>
-      )}
     </div>
   );
 }
@@ -108,9 +63,10 @@ export default function PoliciesSection() {
             <Card icon={Layers} title="MOQ & Pricing">
               <ul className="space-y-2 text-xs sm:text-sm text-sakura-200/85">
                 <li><strong className="text-white">MOQ:</strong> 5x / item (5x total)</li>
-                <li><strong className="text-white">Pricing:</strong> one price per item, whatever the quantity</li>
-                {region === 'chinese' && <li><strong className="text-white">20-box cases:</strong> flat price per case</li>}
-                <li className="text-sakura-300/70">{sentence(meta.price_note) || 'All prices in AUD and may be subject to change'}{meta.last_price_update ? `. Last price update ${meta.last_price_update}.` : '.'}</li>
+                <li><strong className="text-white">Price:</strong> the standard price per item for every order</li>
+                <li><strong className="text-white">Wholesale (30+ boxes):</strong> approved wholesale clients only, on orders of 30+ boxes (<button onClick={() => document.getElementById('wholesale-access')?.scrollIntoView({ behavior: 'smooth' })} className="underline text-sakura-300 hover:text-white">see Wholesale</button>)</li>
+                {region === 'chinese' && <li><strong className="text-white">20-box cases:</strong> Price and Wholesale per case</li>}
+                <li className="text-sakura-300/70">{sentence(meta.price_note) || 'All prices in AUD. Shipping, fees and taxes not included'}{meta.last_price_update ? `. Last price update ${meta.last_price_update}.` : '.'}</li>
               </ul>
             </Card>
 
@@ -125,7 +81,7 @@ export default function PoliciesSection() {
               </ol>
             </Card>
 
-            <Card icon={ShieldAlert} title="Import Taxes, Customs Deposit & Shipping Terms" className="lg:col-span-2">
+            <Card icon={ShieldAlert} title="Policies, Import Taxes & Customs Deposit" className="lg:col-span-2">
               <ul className="space-y-2 text-xs sm:text-sm text-sakura-200/85 list-disc pl-5 marker:text-sakura-500">
                 {meta.policies.flatMap((p) => splitPolicy(p)).map((s, i) => (
                   <li key={i}>{s}</li>
@@ -133,13 +89,11 @@ export default function PoliciesSection() {
               </ul>
             </Card>
 
-            <Card icon={Plane} title={sentence(meta.shipping.international.title) || 'International shipping'}>
-              <ShippingTable table={meta.shipping.international} />
-            </Card>
-
-            <Card icon={Truck} title="Australia Post shipping to you, nationwide">
-              <ShippingTable table={meta.shipping.domestic} />
-              <p className="mt-2 text-[11px] text-sakura-300/70">Local pick-up from Melbourne is also available.</p>
+            <Card icon={Truck} title="Shipping" className="lg:col-span-2">
+              <ul className="space-y-2 text-xs sm:text-sm text-sakura-200/85 list-disc pl-5 marker:text-sakura-500">
+                <li><strong className="text-white">Shipping is not included</strong> in any price or total shown, and neither are any fees or taxes.</li>
+                <li>We currently ship within Australia only. We're looking to expand internationally, but for now all orders are delivered within Australia (or picked up locally in Melbourne).</li>
+              </ul>
             </Card>
 
             <Card icon={CreditCard} title="Payment" className="lg:col-span-2">

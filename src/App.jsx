@@ -7,6 +7,7 @@ import CustomerReviews from './components/Home/CustomerReviews';
 import WholesaleSection from './components/Sections/WholesaleSection';
 import InHandSection from './components/Sections/InHandSection';
 import PoliciesSection from './components/Sections/PoliciesSection';
+import WholesaleAccessSection from './components/Sections/WholesaleAccessSection';
 import ContactSection from './components/Sections/ContactSection';
 import OrderModal from './components/OrderModal';
 
@@ -17,6 +18,7 @@ function MainApp() {
       <main className="flex-1">
         <HeroBanner />
         <WholesaleSection />
+        <WholesaleAccessSection />
         <InHandSection />
         <PoliciesSection />
         <CustomerReviews />
