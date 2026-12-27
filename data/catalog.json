@@ -2,7 +2,7 @@
   "schema": 2,
   "currency": "AUD",
   "source": "Jackson's buy sheet (prices exported without buy cost)",
-  "synced_at": "2026-12-27T03:57:03.937Z",
+  "synced_at": "2026-12-27T03:58:51.458Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -2493,7 +2493,7 @@
       "in_hand": {
         "listed": true,
         "status": "available",
-        "price": 33,
+        "price": 45,
         "quantity": 10,
         "unit": "box",
         "quantity_note": null
@@ -3534,6 +3534,38 @@
       "needs_enrichment": false,
       "contents_verified": true,
       "first_seen": "2026-12-27T03:47:34.304Z"
+    },
+    {
+      "id": "jpp-30th-celebration-m6a-booster-pack",
+      "name": "30th Celebration (M6a) Booster Pack",
+      "region": "japanese_packs",
+      "unit": "lot",
+      "category": "Japanese Booster Packs (Unsearched)",
+      "set_code": "M6a",
+      "pricing_type": "single",
+      "tiers": null,
+      "flat_price": 65,
+      "wholesale_price": 60,
+      "lot_size": 10,
+      "per_pack_price": 6.5,
+      "per_pack_wholesale": 6,
+      "status": "available",
+      "status_reason": null,
+      "image": "./images/packs/m6a.jpg",
+      "image_source": "retailer pack photo (repo-hosted)",
+      "contents": "Lot of 10 sealed booster packs (6 cards each), unsearched. Sold in lots of 10 only.",
+      "pack_contents": "1 booster pack (6 cards)",
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "pack",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-27T03:58:51.458Z"
     },
     {
       "id": "jp-japanese-art-rare-ar-bulk-50-cards",
