@@ -65,7 +65,7 @@ export default function PoliciesSection() {
                 <li><strong className="text-white">MOQ:</strong> {region === 'japanese_packs' ? 'packs are sold in lots of 10 only; prices shown are per lot of 10' : '5 boxes total'}</li>
                 <li><strong className="text-white">Price:</strong> the standard price per item for every order</li>
                 <li><strong className="text-white">Wholesale (30+ boxes):</strong> approved wholesale clients only, on orders of 30+ boxes (<button onClick={() => document.getElementById('wholesale-access')?.scrollIntoView({ behavior: 'smooth' })} className="underline text-sakura-300 hover:text-white">see Wholesale</button>)</li>
-                {region === 'chinese' && <li><strong className="text-white">20-box cases:</strong> Price and Wholesale per case</li>}
+                {region === 'chinese' && <li><strong className="text-white">Booster box cases:</strong> Price and Wholesale per case (20 boxes per case; 30th Celebration is 12)</li>}
                 <li className="text-sakura-300/70">{sentence(meta.price_note) || 'All prices in AUD. Shipping, fees and taxes not included'}{meta.last_price_update ? `. Last price update ${meta.last_price_update}.` : '.'}</li>
               </ul>
             </Card>

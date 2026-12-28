@@ -41,7 +41,7 @@ export default function OrderModal() {
   const subtotal = unitPrice != null ? unitPrice * qty : null;
 
   const regionLabel = labelFor(item.region);
-  const kind = mode === 'in_hand' ? 'In-hand stock (Melbourne)' : isQuote ? 'Wholesale quote request' : isBundle ? `${regionLabel} wholesale • bulk lot` : isCase ? `${regionLabel} wholesale • 20-box case` : `${regionLabel} wholesale`;
+  const kind = mode === 'in_hand' ? 'In-hand stock (Melbourne)' : isQuote ? 'Wholesale quote request' : isBundle ? `${regionLabel} wholesale • bulk lot` : isCase ? `${regionLabel} wholesale • ${item.case_size || 20}-box case` : `${regionLabel} wholesale`;
   const lines = [
     `Hi Sakura Supply! I'd like to ${isQuote ? 'request a quote' : 'order'}:`,
     '',
@@ -82,7 +82,7 @@ export default function OrderModal() {
               <h4 className="text-white font-bold text-sm sm:text-base leading-snug">{item.name}</h4>
               {mode === 'in_hand' && <p className="text-xs text-sakura-300/80 mt-1">{item.in_hand.quantity} available • {pf(item.in_hand.price)} per {unitWord}</p>}
               {mode === 'wholesale' && !isCase && <p className="text-xs text-sakura-300/80 mt-1">{isPack ? 'Sold in lots of 10 packs only (price is per lot)' : 'MOQ: 5 boxes total across your order'}</p>}
-              {isCase && <p className="text-xs text-sakura-300/80 mt-1">{isBundle ? 'Price per lot' : 'Price per 20-box case'}</p>}
+              {isCase && <p className="text-xs text-sakura-300/80 mt-1">{isBundle ? 'Price per lot' : `Price per ${item.case_size || 20}-box case`}</p>}
             </div>
           </div>
 

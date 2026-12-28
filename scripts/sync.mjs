@@ -18,20 +18,22 @@ const REGIONS = [
 ];
 const readJSON = (f, d = null) => (fs.existsSync(path.join(DATA, f)) ? JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8')) : d);
 const slug = s => s.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, ' ').replace(/[\s_]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
-const isCase = n => /20[- ]box case/i.test(n);
-const key = n => (isCase(n) ? 'case:' : '') + n.toLowerCase().replace(/\(?20[- ]box case\)?/g, ' ').replace(/\bslim\b|\bvol\.?\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
+const isCase = n => /\d+[- ]box case/i.test(n);
+const caseSize = n => { const m = n.match(/(\d+)[- ]box case/i); return m ? Number(m[1]) : null; }; // per-case box count from the sheet name (CN 30th = 12, Dec 29 2026)
+const caseName = n => `${n.replace(/\(?\d+[- ]box case\)?/i, ' ').replace(/\s+/g, ' ').trim()} (${caseSize(n)}-Box Case)`;
+const key = n => (isCase(n) ? 'case:' : '') + n.toLowerCase().replace(/\(?\d+[- ]box case\)?/g, ' ').replace(/\bslim\b|\bvol\.?\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
 const setCode = name => { const m = name.match(/\(([A-Z]{1,3}-?\d+[a-zA-Z]?)\)/); return m ? m[1] : null; };
 
 function defaultCategory(region, name) {
   if (region === 'japanese_packs') return 'Japanese Booster Packs (Unsearched)';
-  if (isCase(name)) return '20-Box Cases';
+  if (isCase(name)) return 'Booster Box Cases';
   if (region === 'onepiece') return /\(EB-/.test(name) ? 'Extra Boosters (EB)' : /\(PRB-/.test(name) ? 'Premium Boosters (PRB)' : 'Booster Boxes (OP)';
   if (region === 'chinese') return /slim|jumbo/i.test(name) && /151/.test(name) ? 'Collect 151' : /slim/i.test(name) ? 'Standard Sets Slim' : /gem pack/i.test(name) ? 'Gem Pack' : /30th/i.test(name) ? '30th Anniversary' : 'Misc';
   return 'Misc';
 }
 function defaultContents(it) {
   if (it.unit === 'lot') return `Lot of 10 sealed booster packs${/searched/i.test(it.name) ? ' (searched)' : ' (unsearched)'}`;
-  if (it.pricing_type === 'flat_case') return 'Sealed case of 20 booster boxes';
+  if (it.pricing_type === 'flat_case') return `Sealed case of ${it.case_size || 20} booster boxes`;
   if (/gift box|display box|premium deck|special box|futuristic box|deck set|figure|coin set/i.test(it.name)) return 'Sealed collection box (contents as per official product listing)';
   return 'Sealed booster box';
 }
@@ -59,7 +61,7 @@ async function main() {
     regions[region] = { ...(meta[region] || { label: region, moq: [], category_order: [], category_notes: [], policies: [], how_to_order: [] }), last_price_update: source.last_price_update || meta[region]?.last_price_update || null };
     for (const r of rows) {
       const old = prevByKey.get(`${region}|${key(r.name)}`);
-      const name = old?.name || r.name.trim();
+      const name = isCase(r.name) && !(old && caseSize(old.name) === caseSize(r.name)) ? caseName(r.name) : (old?.name || r.name.trim());
       let id = old?.id || `${prefix}-${slug(name)}`;
       if (seen.has(id)) id += '-2';
       seen.add(id);
@@ -73,9 +75,10 @@ async function main() {
       const listed = q > 0;
       const it = {
         id, name, region, unit: unit || (caseItem ? 'case' : 'box'),
-        category: old?.category || defaultCategory(region, r.name),
+        category: caseItem ? 'Booster Box Cases' : (old?.category || defaultCategory(region, r.name)),
         set_code: old?.set_code || setCode(name),
         pricing_type: caseItem ? 'flat_case' : 'single',
+        ...(caseItem ? { case_size: caseSize(r.name) } : {}),
         tiers: null,
         flat_price: r.no_stock || r.price == null ? null : Math.round(r.price * (lotSize || 1) * 100) / 100,
         wholesale_price: r.no_stock || r.wholesale == null ? null : Math.round(r.wholesale * (lotSize || 1) * 100) / 100,
@@ -99,7 +102,7 @@ async function main() {
         contents_verified: old?.contents_verified || false,
         first_seen: old?.first_seen || now,
       };
-      it.contents = old?.contents || defaultContents(it);
+      it.contents = old?.contents && !(caseItem && /\b\d+ booster boxes/.test(old.contents) && !old.contents.includes(`${it.case_size} booster boxes`)) ? old.contents : defaultContents(it);
       if (!old) newItems.push(id);
       items.push(it);
     }

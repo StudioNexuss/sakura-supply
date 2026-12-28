@@ -57,7 +57,7 @@ export function WholesaleCard({ item }) {
           {!unavailable && (
             <span className="px-2.5 py-1 text-[10px] font-black rounded-lg bg-sakura-600 text-white shadow-md uppercase tracking-wider flex items-center gap-1">
               <Check className="w-3 h-3" />
-              {isBundle ? 'Bulk Lot' : isCase ? '20-Box Case' : isPack ? 'Lot of 10 Packs' : 'Wholesale'}
+              {isBundle ? 'Bulk Lot' : isCase ? `${item.case_size || 20}-Box Case` : isPack ? 'Lot of 10 Packs' : 'Wholesale'}
             </span>
           )}
         </div>
