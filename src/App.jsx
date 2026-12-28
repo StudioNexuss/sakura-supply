@@ -8,6 +8,7 @@ import WholesaleSection from './components/Sections/WholesaleSection';
 import InHandSection from './components/Sections/InHandSection';
 import PoliciesSection from './components/Sections/PoliciesSection';
 import WholesaleAccessSection from './components/Sections/WholesaleAccessSection';
+import TeamSection from './components/Sections/TeamSection';
 import ContactSection from './components/Sections/ContactSection';
 import OrderModal from './components/OrderModal';
 
@@ -22,6 +23,7 @@ function MainApp() {
         <InHandSection />
         <PoliciesSection />
         <CustomerReviews />
+        <TeamSection />
         <ContactSection />
       </main>
       <OrderModal />
