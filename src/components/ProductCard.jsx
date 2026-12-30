@@ -61,7 +61,7 @@ export function WholesaleCard({ item }) {
             </span>
           )}
         </div>
-        {unavailable && <UnavailableOverlay />}
+        {unavailable && <UnavailableOverlay label={item.out_of_stock ? 'Out of Stock' : undefined} />}
       </div>
 
       <div className="p-5 flex-1 flex flex-col justify-between">
@@ -101,7 +101,7 @@ export function WholesaleCard({ item }) {
             }`}
           >
             <MessageCircle className="w-3.5 h-3.5" />
-            {unavailable ? 'Unavailable' : 'Order / Inquire'}
+            {unavailable ? (item.out_of_stock ? 'Out of Stock' : 'Unavailable') : 'Order / Inquire'}
           </button>
         </div>
       </div>

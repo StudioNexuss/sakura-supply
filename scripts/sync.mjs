@@ -14,8 +14,14 @@ const REGIONS = [
   { region: 'japanese', prefix: 'jp' },
   { region: 'chinese', prefix: 'cn' },
   { region: 'onepiece', prefix: 'op' },
-  { region: 'japanese_packs', prefix: 'jpp', unit: 'lot', lotSize: 10 }, // sold ONLY in lots of 10 packs (Jackson, Dec 27 2026)
+  // Site 'Misc' tab (Dec 30 2026): buy-sheet MISC section. Per-pack rows (source region japanese_packs) are sold ONLY in
+  // lots of 10 packs; the rest (AR bulk, PSA 10 bulk) are flat-price lots (source region misc).
+  { region: 'misc', src: 'japanese_packs', prefix: 'jpp', unit: 'lot', lotSize: 10, legacy: ['japanese_packs'] },
+  { region: 'misc', src: 'misc', prefix: 'misc', bundle: true, legacy: ['japanese'] },
 ];
+const MISC_COPY = {
+  psa: 'Japanese PSA 10 graded cards, AR (Art Rare) rarity or higher, chosen at random. Flat price per lot.',
+};
 const readJSON = (f, d = null) => (fs.existsSync(path.join(DATA, f)) ? JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8')) : d);
 const slug = s => s.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, ' ').replace(/[\s_]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
 const isCase = n => /\d+[- ]box case/i.test(n);
@@ -25,13 +31,15 @@ const key = n => (isCase(n) ? 'case:' : '') + n.toLowerCase().replace(/\(?\d+[- 
 const setCode = name => { const m = name.match(/\(([A-Z]{1,3}-?\d+[a-zA-Z]?)\)/); return m ? m[1] : null; };
 
 function defaultCategory(region, name) {
-  if (region === 'japanese_packs') return 'Japanese Booster Packs (Unsearched)';
+  if (region === 'misc') return /booster pack$/i.test(name) ? 'Japanese Booster Packs (Lots of 10)' : /psa/i.test(name) ? 'PSA 10 Bulk' : /art rare|\bar\b/i.test(name) ? 'Art Rare Bulk' : 'Other';
   if (isCase(name)) return 'Booster Box Cases';
   if (region === 'onepiece') return /\(EB-/.test(name) ? 'Extra Boosters (EB)' : /\(PRB-/.test(name) ? 'Premium Boosters (PRB)' : 'Booster Boxes (OP)';
   if (region === 'chinese') return /slim|jumbo/i.test(name) && /151/.test(name) ? 'Collect 151' : /slim/i.test(name) ? 'Standard Sets Slim' : /gem pack/i.test(name) ? 'Gem Pack' : /30th/i.test(name) ? '30th Anniversary' : 'Misc';
   return 'Misc';
 }
 function defaultContents(it) {
+  if (/psa 10/i.test(it.name)) { const n = (it.name.match(/lot of (\d+)/i) || [])[1]; return `${n ? `Lot of ${n} ` : ''}${MISC_COPY.psa}`; }
+  if (it.pricing_type === 'flat_bundle') { const n = (it.name.match(/(\d+) cards/i) || [])[1]; return `${n || ''} random Japanese Art Rare (AR) cards, assorted Pokémon and sets`.trim(); }
   if (it.unit === 'lot') return `Lot of 10 sealed booster packs${/searched/i.test(it.name) ? ' (searched)' : ' (unsearched)'}`;
   if (it.pricing_type === 'flat_case') return `Sealed case of ${it.case_size || 20} booster boxes`;
   if (/gift box|display box|premium deck|special box|futuristic box|deck set|figure|coin set/i.test(it.name)) return 'Sealed collection box (contents as per official product listing)';
@@ -52,32 +60,33 @@ async function main() {
   const prev = readJSON('catalog.json', { items: [] });
   const now = new Date().toISOString();
   const prevByKey = new Map(); const prevById = new Map();
-  for (const x of prev.items || []) { prevById.set(x.id, x); if (x.pricing_type !== 'flat_bundle') prevByKey.set(`${x.region}|${key(x.name)}`, x); }
+  for (const x of prev.items || []) { prevById.set(x.id, x); prevByKey.set(`${x.region}|${key(x.name)}`, x); }
 
   const items = []; const seen = new Set(); const newItems = []; const regions = {};
-  for (const { region, prefix, unit, lotSize } of REGIONS) {
-    const rows = (source.regions[region] || []).filter(r => !/\(searched\)/i.test(r.name)); // never sell searched packs (Jackson, Dec 27 2026)
-    if (rows.length < 3) throw new Error(`${region}: only ${rows.length} rows in source.json; refusing to overwrite catalog`);
+  for (const { region, src, prefix, unit, lotSize, bundle, legacy = [] } of REGIONS) {
+    const rows = (source.regions[src || region] || []).filter(r => !/\(searched\)/i.test(r.name)); // never sell searched packs (Jackson, Dec 27 2026)
+    if (rows.length < (src ? 2 : 3)) throw new Error(`${src || region}: only ${rows.length} rows in source.json; refusing to overwrite catalog`);
     regions[region] = { ...(meta[region] || { label: region, moq: [], category_order: [], category_notes: [], policies: [], how_to_order: [] }), last_price_update: source.last_price_update || meta[region]?.last_price_update || null };
     for (const r of rows) {
-      const old = prevByKey.get(`${region}|${key(r.name)}`);
+      const old = [region, ...legacy].map(g => prevByKey.get(`${g}|${key(r.name)}`)).find(Boolean);
       const name = isCase(r.name) && !(old && caseSize(old.name) === caseSize(r.name)) ? caseName(r.name) : (old?.name || r.name.trim());
       let id = old?.id || `${prefix}-${slug(name)}`;
       if (seen.has(id)) id += '-2';
       seen.add(id);
       const caseItem = isCase(r.name);
       const pinned = old?.pinned_status || null;
-      let status = r.no_stock ? 'temporarily_unavailable' : 'available';
+      const oos = !!r.out_of_stock; // sheet Status 'Out of Stock' (site-only): keep listed, greyed, not orderable
+      let status = r.no_stock || oos ? 'temporarily_unavailable' : 'available';
       if (pinned) status = pinned;
       if (hidden.has(id)) status = 'removed';
       const q = Number(r.in_hand_qty) || 0;
       const ihUnit = unit === 'lot' || /pack/i.test(r.in_hand_note || '') ? 'pack' : caseItem ? 'case' : 'box';
       const listed = q > 0;
       const it = {
-        id, name, region, unit: unit || (caseItem ? 'case' : 'box'),
-        category: caseItem ? 'Booster Box Cases' : (old?.category || defaultCategory(region, r.name)),
-        set_code: old?.set_code || setCode(name),
-        pricing_type: caseItem ? 'flat_case' : 'single',
+        id, name, region, unit: unit || (bundle ? 'bundle' : caseItem ? 'case' : 'box'),
+        category: caseItem ? 'Booster Box Cases' : region === 'misc' ? defaultCategory(region, r.name) : (old?.category || defaultCategory(region, r.name)),
+        set_code: bundle ? null : (old?.set_code || setCode(name)),
+        pricing_type: bundle ? 'flat_bundle' : caseItem ? 'flat_case' : 'single',
         ...(caseItem ? { case_size: caseSize(r.name) } : {}),
         tiers: null,
         flat_price: r.no_stock || r.price == null ? null : Math.round(r.price * (lotSize || 1) * 100) / 100,
@@ -85,9 +94,10 @@ async function main() {
         ...(lotSize ? { lot_size: lotSize, per_pack_price: r.no_stock ? null : r.price, per_pack_wholesale: r.no_stock ? null : r.wholesale } : {}),
         status,
         ...(pinned ? { pinned_status: pinned } : {}),
-        status_reason: status === 'temporarily_unavailable' ? 'No supplier stock right now' : null,
-        image: old?.image || null,
-        image_source: old?.image_source || null,
+        ...(oos ? { out_of_stock: true } : {}),
+        status_reason: status === 'temporarily_unavailable' ? (oos ? 'Out of stock' : 'No supplier stock right now') : null,
+        image: old?.image || (/psa 10/i.test(r.name) ? './images/psa10-bulk.jpg' : null),
+        image_source: old?.image_source || (/psa 10/i.test(r.name) ? 'PSA 10 slab photo (example, repo-hosted)' : null),
         contents: null,
         pack_contents: old?.pack_contents || null,
         in_hand: {
@@ -98,16 +108,16 @@ async function main() {
           unit: ihUnit,
           quantity_note: r.in_hand_note || null,
         },
-        needs_enrichment: old ? !!old.needs_enrichment && !(old.image && old.contents_verified) : true,
-        contents_verified: old?.contents_verified || false,
+        needs_enrichment: bundle ? false : old ? !!old.needs_enrichment && !(old.image && old.contents_verified) : true,
+        contents_verified: bundle ? true : (old?.contents_verified || false),
         first_seen: old?.first_seen || now,
       };
-      it.contents = old?.contents && !(caseItem && /\b\d+ booster boxes/.test(old.contents) && !old.contents.includes(`${it.case_size} booster boxes`)) ? old.contents : defaultContents(it);
+      it.contents = old?.contents && !(bundle && /psa/i.test(r.name)) && !(caseItem && /\b\d+ booster boxes/.test(old.contents) && !old.contents.includes(`${it.case_size} booster boxes`)) ? old.contents : defaultContents(it);
       if (!old) newItems.push(id);
       items.push(it);
     }
   }
-  for (const s of staticItems) { if (!seen.has(s.id)) { seen.add(s.id); items.push({ ...(prevById.get(s.id) || {}), ...s, status: s.pinned_status || 'available' }); } }
+  for (const s of staticItems) { if (!seen.has(s.id) && !items.some(x => x.name === s.name)) { seen.add(s.id); items.push({ ...(prevById.get(s.id) || {}), ...s, status: s.pinned_status || 'available' }); } }
   for (const old of prev.items || []) {
     if (!seen.has(old.id)) items.push({ ...old, status: 'removed', status_reason: 'No longer on the price list', in_hand: { ...(old.in_hand || {}), listed: false, status: null } });
   }

@@ -88,7 +88,7 @@ export const REGIONS = [
   { id: 'japanese', tab: '🇯🇵 Pokémon Japanese', label: 'Japanese', short: 'Pokémon JP' },
   { id: 'chinese', tab: '🇨🇳 Pokémon Chinese', label: 'Chinese', short: 'Pokémon CN' },
   { id: 'onepiece', tab: '🏴‍☠️ One Piece (JP)', label: 'One Piece Japanese', short: 'One Piece JP' },
-  { id: 'japanese_packs', tab: '🎴 Japanese Booster Packs', label: 'Japanese Booster Packs', short: 'JP Packs' },
+  { id: 'misc', tab: '🎴 Misc', label: 'Misc', short: 'Misc' },
 ];
 export const regionLabel = (id) => (REGIONS.find((r) => r.id === id) || {}).label || id;
 export const regionShort = (id) => (REGIONS.find((r) => r.id === id) || {}).short || id;

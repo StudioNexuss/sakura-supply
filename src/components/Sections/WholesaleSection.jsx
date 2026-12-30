@@ -50,7 +50,7 @@ export default function WholesaleSection() {
             </p>
           </div>
           <div className="inline-flex items-center gap-2 bg-[#12121a] border border-sakura-500/30 px-4 py-2 rounded-2xl text-xs">
-            <span className="font-black text-white">{region === 'japanese_packs' ? 'Sold in lots of 10 packs only' : 'MOQ: 5 boxes total'}</span>
+            <span className="font-black text-white">{region === 'misc' ? 'Packs in lots of 10 • bulk lots flat price' : 'MOQ: 5 boxes total'}</span>
           </div>
         </div>
 

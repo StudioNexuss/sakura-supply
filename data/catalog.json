@@ -2,7 +2,7 @@
   "schema": 2,
   "currency": "AUD",
   "source": "Jackson's buy sheet (prices exported without buy cost)",
-  "synced_at": "2026-12-30T03:45:37.815Z",
+  "synced_at": "2026-12-30T08:26:22.226Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -16,8 +16,7 @@
         "Mega Evolution Standard",
         "Mega Evolution Special",
         "Scarlet & Violet Special",
-        "Misc",
-        "Bulk Art Rares"
+        "Misc"
       ],
       "category_notes": [
         {
@@ -97,15 +96,18 @@
         "I ask that I am able to use you as a reference for future buyers, and I hope to do business with you again."
       ]
     },
-    "japanese_packs": {
-      "label": "Japanese Packs",
+    "misc": {
+      "label": "Misc",
       "moq": [
-        "10 PACKS / ITEM"
+        "BOOSTER PACKS: LOTS OF 10",
+        "BULK LOTS: FLAT PRICE PER LOT"
       ],
       "last_price_update": "30/12/26",
       "price_note": "ALL PRICES IN AUD. SHIPPING, FEES AND TAXES NOT INCLUDED.",
       "category_order": [
-        "Japanese Booster Packs (Unsearched)"
+        "Japanese Booster Packs (Lots of 10)",
+        "Art Rare Bulk",
+        "PSA 10 Bulk"
       ],
       "category_notes": [],
       "policies": [
@@ -1615,6 +1617,7 @@
       "flat_price": null,
       "wholesale_price": null,
       "status": "removed",
+      "out_of_stock": true,
       "status_reason": null,
       "image": null,
       "image_source": null,
@@ -3360,9 +3363,9 @@
     {
       "id": "jpp-munikis-zero-m3-booster-pack",
       "name": "Munikis Zero (M3) Booster Pack",
-      "region": "japanese_packs",
+      "region": "misc",
       "unit": "lot",
-      "category": "Japanese Booster Packs (Unsearched)",
+      "category": "Japanese Booster Packs (Lots of 10)",
       "set_code": "M3",
       "pricing_type": "single",
       "tiers": null,
@@ -3392,9 +3395,9 @@
     {
       "id": "jpp-mega-dreams-m2a-booster-pack",
       "name": "Mega Dreams (M2a) Booster Pack",
-      "region": "japanese_packs",
+      "region": "misc",
       "unit": "lot",
-      "category": "Japanese Booster Packs (Unsearched)",
+      "category": "Japanese Booster Packs (Lots of 10)",
       "set_code": "M2a",
       "pricing_type": "single",
       "tiers": null,
@@ -3424,9 +3427,9 @@
     {
       "id": "jpp-inferno-x-m2-booster-pack",
       "name": "Inferno X (M2) Booster Pack",
-      "region": "japanese_packs",
+      "region": "misc",
       "unit": "lot",
-      "category": "Japanese Booster Packs (Unsearched)",
+      "category": "Japanese Booster Packs (Lots of 10)",
       "set_code": "M2",
       "pricing_type": "single",
       "tiers": null,
@@ -3456,9 +3459,9 @@
     {
       "id": "jpp-mega-brave-m1l-booster-pack",
       "name": "Mega Brave (M1L) Booster Pack",
-      "region": "japanese_packs",
+      "region": "misc",
       "unit": "lot",
-      "category": "Japanese Booster Packs (Unsearched)",
+      "category": "Japanese Booster Packs (Lots of 10)",
       "set_code": "M1L",
       "pricing_type": "single",
       "tiers": null,
@@ -3488,9 +3491,9 @@
     {
       "id": "jpp-mega-symphonia-m1s-booster-pack",
       "name": "Mega Symphonia (M1S) Booster Pack",
-      "region": "japanese_packs",
+      "region": "misc",
       "unit": "lot",
-      "category": "Japanese Booster Packs (Unsearched)",
+      "category": "Japanese Booster Packs (Lots of 10)",
       "set_code": "M1S",
       "pricing_type": "single",
       "tiers": null,
@@ -3520,9 +3523,9 @@
     {
       "id": "jpp-terastal-festival-sv8a-booster-pack",
       "name": "Terastal Festival (SV8a) Booster Pack",
-      "region": "japanese_packs",
+      "region": "misc",
       "unit": "lot",
-      "category": "Japanese Booster Packs (Unsearched)",
+      "category": "Japanese Booster Packs (Lots of 10)",
       "set_code": "SV8a",
       "pricing_type": "single",
       "tiers": null,
@@ -3552,9 +3555,9 @@
     {
       "id": "jpp-30th-celebration-m6a-booster-pack",
       "name": "30th Celebration (M6a) Booster Pack",
-      "region": "japanese_packs",
+      "region": "misc",
       "unit": "lot",
-      "category": "Japanese Booster Packs (Unsearched)",
+      "category": "Japanese Booster Packs (Lots of 10)",
       "set_code": "M6a",
       "pricing_type": "single",
       "tiers": null,
@@ -3584,8 +3587,9 @@
     {
       "id": "jp-japanese-art-rare-ar-bulk-50-cards",
       "name": "Japanese Art Rare (AR) Bulk – 50 Cards",
-      "region": "japanese",
-      "category": "Bulk Art Rares",
+      "region": "misc",
+      "unit": "bundle",
+      "category": "Art Rare Bulk",
       "set_code": null,
       "pricing_type": "flat_bundle",
       "tiers": null,
@@ -3602,7 +3606,7 @@
         "status": null,
         "price": null,
         "quantity": 0,
-        "unit": "lot",
+        "unit": "box",
         "quantity_note": null
       },
       "needs_enrichment": false,
@@ -3612,8 +3616,9 @@
     {
       "id": "jp-japanese-art-rare-ar-bulk-100-cards",
       "name": "Japanese Art Rare (AR) Bulk – 100 Cards",
-      "region": "japanese",
-      "category": "Bulk Art Rares",
+      "region": "misc",
+      "unit": "bundle",
+      "category": "Art Rare Bulk",
       "set_code": null,
       "pricing_type": "flat_bundle",
       "tiers": null,
@@ -3630,12 +3635,70 @@
         "status": null,
         "price": null,
         "quantity": 0,
-        "unit": "lot",
+        "unit": "box",
         "quantity_note": null
       },
       "needs_enrichment": false,
       "contents_verified": true,
       "first_seen": "2026-12-19T02:58:50.126Z"
+    },
+    {
+      "id": "misc-psa-10-bulk-japanese-ar-or-higher-random-lot-of-5",
+      "name": "PSA 10 Bulk – Japanese AR or Higher (random) – Lot of 5",
+      "region": "misc",
+      "unit": "bundle",
+      "category": "PSA 10 Bulk",
+      "set_code": null,
+      "pricing_type": "flat_bundle",
+      "tiers": null,
+      "flat_price": 250,
+      "wholesale_price": 250,
+      "status": "available",
+      "status_reason": null,
+      "image": "./images/psa10-bulk.jpg",
+      "image_source": "PSA 10 slab photo (example, repo-hosted)",
+      "contents": "Lot of 5 Japanese PSA 10 graded cards, AR (Art Rare) rarity or higher, chosen at random. Flat price per lot.",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-30T08:26:22.226Z"
+    },
+    {
+      "id": "misc-psa-10-bulk-japanese-ar-or-higher-random-lot-of-10",
+      "name": "PSA 10 Bulk – Japanese AR or Higher (random) – Lot of 10",
+      "region": "misc",
+      "unit": "bundle",
+      "category": "PSA 10 Bulk",
+      "set_code": null,
+      "pricing_type": "flat_bundle",
+      "tiers": null,
+      "flat_price": 475,
+      "wholesale_price": 475,
+      "status": "available",
+      "status_reason": null,
+      "image": "./images/psa10-bulk.jpg",
+      "image_source": "PSA 10 slab photo (example, repo-hosted)",
+      "contents": "Lot of 10 Japanese PSA 10 graded cards, AR (Art Rare) rarity or higher, chosen at random. Flat price per lot.",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-30T08:26:22.226Z"
     },
     {
       "id": "jpp-black-bolt-sv11b-booster-pack-searched",

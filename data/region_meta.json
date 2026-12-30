@@ -11,8 +11,7 @@
    "Mega Evolution Standard",
    "Mega Evolution Special",
    "Scarlet & Violet Special",
-   "Misc",
-   "Bulk Art Rares"
+   "Misc"
   ],
   "category_notes": [
    {
@@ -92,15 +91,18 @@
    "I ask that I am able to use you as a reference for future buyers, and I hope to do business with you again."
   ]
  },
- "japanese_packs": {
-  "label": "Japanese Packs",
+ "misc": {
+  "label": "Misc",
   "moq": [
-   "10 PACKS / ITEM"
+   "BOOSTER PACKS: LOTS OF 10",
+   "BULK LOTS: FLAT PRICE PER LOT"
   ],
   "last_price_update": "27/12/26",
   "price_note": "ALL PRICES IN AUD. SHIPPING, FEES AND TAXES NOT INCLUDED.",
   "category_order": [
-   "Japanese Booster Packs (Unsearched)"
+   "Japanese Booster Packs (Lots of 10)",
+   "Art Rare Bulk",
+   "PSA 10 Bulk"
   ],
   "category_notes": [],
   "policies": [
