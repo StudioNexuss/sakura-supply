@@ -2,7 +2,7 @@
   "schema": 2,
   "currency": "AUD",
   "source": "Jackson's buy sheet (prices exported without buy cost)",
-  "synced_at": "2026-12-30T08:26:22.226Z",
+  "synced_at": "2026-12-30T08:37:47.109Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -1616,13 +1616,13 @@
       "tiers": null,
       "flat_price": null,
       "wholesale_price": null,
-      "status": "removed",
+      "status": "temporarily_unavailable",
       "out_of_stock": true,
-      "status_reason": null,
-      "image": null,
-      "image_source": null,
-      "contents": "Sealed booster box",
-      "pack_contents": null,
+      "status_reason": "Out of stock",
+      "image": "https://www.pokebox.com.au/cdn/shop/files/pokemon-tcg-collect-151-20-hope-slim-booster-box-s-chinese-2334905.webp?v=1764904312",
+      "image_source": "https://www.pokebox.com.au/products/pokemon-tcg-collect-151-2-0-hope-slim-booster-box-s-chinese",
+      "contents": "Slim booster box: 15 packs × 5 cards",
+      "pack_contents": "1 booster pack (5 cards)",
       "in_hand": {
         "listed": false,
         "status": null,
@@ -1631,8 +1631,8 @@
         "unit": "box",
         "quantity_note": null
       },
-      "needs_enrichment": true,
-      "contents_verified": false,
+      "needs_enrichment": false,
+      "contents_verified": true,
       "first_seen": "2026-12-27T03:47:34.304Z"
     },
     {
