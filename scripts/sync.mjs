@@ -97,7 +97,7 @@ async function main() {
         ...(oos ? { out_of_stock: true } : {}),
         status_reason: status === 'temporarily_unavailable' ? (oos ? 'Out of stock' : 'No supplier stock right now') : null,
         image: old?.image || (/psa 10/i.test(r.name) ? './images/psa10-bulk.jpg' : null),
-        image_source: old?.image_source || (/psa 10/i.test(r.name) ? 'PSA 10 slab photo (example, repo-hosted)' : null),
+        image_source: old?.image_source || (/psa 10/i.test(r.name) ? 'PSA 10 Art Rare slab photo (example, repo-hosted)' : null),
         contents: null,
         pack_contents: old?.pack_contents || null,
         in_hand: {
