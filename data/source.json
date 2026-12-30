@@ -1,6 +1,6 @@
 {
  "source": "buy sheet (private); buy prices excluded",
- "exported_at": "2026-12-30T19:24:51+11:00",
+ "exported_at": "2026-12-30T21:49:29+11:00",
  "last_price_update": "30/12/26",
  "regions": {
   "japanese": [
@@ -824,7 +824,7 @@
     "out_of_stock": false,
     "in_hand_qty": 10,
     "in_hand_note": null,
-    "in_hand_price": 45.0
+    "in_hand_price": 50.0
    },
    {
     "name": "Crystal Gathering Slim",
@@ -1186,9 +1186,9 @@
     "wholesale": 6.0,
     "no_stock": false,
     "out_of_stock": false,
-    "in_hand_qty": 0,
+    "in_hand_qty": 1,
     "in_hand_note": null,
-    "in_hand_price": null
+    "in_hand_price": 65.0
    }
   ],
   "misc": [
@@ -1198,9 +1198,9 @@
     "wholesale": 150.0,
     "no_stock": false,
     "out_of_stock": false,
-    "in_hand_qty": 0,
+    "in_hand_qty": 1,
     "in_hand_note": null,
-    "in_hand_price": null
+    "in_hand_price": 150.0
    },
    {
     "name": "Japanese Art Rare (AR) Bulk – 100 Cards",

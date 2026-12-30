@@ -80,7 +80,8 @@ async function main() {
       if (pinned) status = pinned;
       if (hidden.has(id)) status = 'removed';
       const q = Number(r.in_hand_qty) || 0;
-      const ihUnit = unit === 'lot' || /pack/i.test(r.in_hand_note || '') ? 'pack' : caseItem ? 'case' : 'box';
+      // In Hand for pack rows always counts LOTS of 10 (Jackson, Dec 30 2026); bulk lots count lots.
+      const ihUnit = lotSize || bundle ? 'lot' : /pack/i.test(r.in_hand_note || '') ? 'pack' : caseItem ? 'case' : 'box';
       const listed = q > 0;
       const it = {
         id, name, region, unit: unit || (bundle ? 'bundle' : caseItem ? 'case' : 'box'),
@@ -107,6 +108,7 @@ async function main() {
           quantity: q,
           unit: ihUnit,
           quantity_note: r.in_hand_note || null,
+          ...(lotSize ? { lot_size: lotSize } : {}),
         },
         needs_enrichment: bundle ? false : old ? !!old.needs_enrichment && !(old.image && old.contents_verified) : true,
         contents_verified: bundle ? true : (old?.contents_verified || false),

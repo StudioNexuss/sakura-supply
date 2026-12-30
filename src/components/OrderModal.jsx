@@ -30,7 +30,7 @@ export default function OrderModal() {
   if (!item) return null;
 
   const clamp = (n) => Math.min(maxQty, Math.max(minQty, Number.isFinite(n) ? n : minQty));
-  const unitWord = mode === 'in_hand' ? (item.in_hand.unit === 'pack' ? 'pack' : item.in_hand.unit) : isBundle ? 'lot' : isCase ? 'case' : item.unit === 'lot' ? 'lot' : 'box';
+  const unitWord = mode === 'in_hand' ? item.in_hand.unit : isBundle ? 'lot' : isCase ? 'case' : item.unit === 'lot' ? 'lot' : 'box';
   const plural = (n) => `${n} ${unitWord}${n === 1 ? '' : unitWord === 'box' ? 'es' : 's'}${isPack ? ` of 10 packs (${n * 10} packs)` : ''}`;
 
   let unitPrice = null;
@@ -80,7 +80,7 @@ export default function OrderModal() {
             )}
             <div className="min-w-0">
               <h4 className="text-white font-bold text-sm sm:text-base leading-snug">{item.name}</h4>
-              {mode === 'in_hand' && <p className="text-xs text-sakura-300/80 mt-1">{item.in_hand.quantity} available • {pf(item.in_hand.price)} per {unitWord}</p>}
+              {mode === 'in_hand' && <p className="text-xs text-sakura-300/80 mt-1">{item.in_hand.unit === 'lot' && item.in_hand.lot_size ? `${item.in_hand.quantity} lot${item.in_hand.quantity === 1 ? '' : 's'} of ${item.in_hand.lot_size}` : item.in_hand.quantity} available • {pf(item.in_hand.price)} per {unitWord}</p>}
               {mode === 'wholesale' && !isCase && <p className="text-xs text-sakura-300/80 mt-1">{isPack ? 'Sold in lots of 10 packs only (price is per lot)' : 'MOQ: 5 boxes total across your order'}</p>}
               {isCase && <p className="text-xs text-sakura-300/80 mt-1">{isBundle ? 'Price per lot' : `Price per ${item.case_size || 20}-box case`}</p>}
             </div>

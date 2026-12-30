@@ -114,7 +114,8 @@ export function InHandCard({ item }) {
   const { formatPrice, openInquiry } = useStore();
   const ih = item.in_hand;
   const unavailable = ih.status !== 'available';
-  const unitLabel = ih.unit === 'pack' ? 'Individual booster pack' : ih.unit === 'case' ? 'Sealed case' : 'Sealed booster box';
+  const lotText = (n) => `${n} lot${n === 1 ? '' : 's'}${ih.lot_size ? ` of ${ih.lot_size}` : ''}`;
+  const unitLabel = ih.unit === 'lot' ? (ih.lot_size ? `Booster packs (lots of ${ih.lot_size})` : 'Bulk lot') : ih.unit === 'pack' ? 'Individual booster pack' : ih.unit === 'case' ? 'Sealed case' : 'Sealed booster box';
   const included = ih.unit === 'pack' ? (item.pack_contents || '1 booster pack') : item.contents;
 
   return (
@@ -125,7 +126,7 @@ export function InHandCard({ item }) {
           {!unavailable && (
             <span className="px-2.5 py-1 text-[10px] font-black rounded-lg bg-sakura-600 text-white shadow-md uppercase tracking-wider flex items-center gap-1">
               <Check className="w-3 h-3" />
-              In Hand ({ih.quantity})
+              In Hand ({ih.unit === 'lot' ? lotText(ih.quantity) : ih.quantity})
             </span>
           )}
         </div>
@@ -145,9 +146,9 @@ export function InHandCard({ item }) {
         </div>
         <div className="mt-5 pt-4 border-t border-sakura-900/30 flex items-end justify-between gap-3">
           <div>
-            <div className="text-[10px] font-bold text-sakura-400/80 uppercase tracking-wider">Price per {ih.unit}</div>
+            <div className="text-[10px] font-bold text-sakura-400/80 uppercase tracking-wider">Price per {ih.unit === 'lot' && ih.lot_size ? `lot of ${ih.lot_size}` : ih.unit}</div>
             <div className="text-xl font-black text-white tabular-nums">{formatPrice(ih.price, ih.unit === 'pack' ? { cents: true } : {})}</div>
-            <div className="text-[11px] text-sakura-300/80 mt-0.5 font-medium">Qty available: <strong className="text-white">{ih.quantity}</strong></div>
+            <div className="text-[11px] text-sakura-300/80 mt-0.5 font-medium">Qty available: <strong className="text-white">{ih.unit === 'lot' ? lotText(ih.quantity) : ih.quantity}</strong></div>
           </div>
           <button
             disabled={unavailable}
