@@ -4,6 +4,17 @@ import { REVIEWS } from '../data/reviews';
 
 const StoreContext = createContext(null);
 
+// Display currencies. Prices are set in AUD; others are converted at Wise's daily mid-market rate (data/fx.json).
+export const CURRENCIES = [
+  { code: 'AUD', symbol: 'A$', locale: 'en-AU', name: 'Australian dollar' },
+  { code: 'USD', symbol: 'US$', locale: 'en-US', name: 'US dollar' },
+  { code: 'CAD', symbol: 'C$', locale: 'en-CA', name: 'Canadian dollar' },
+  { code: 'GBP', symbol: '£', locale: 'en-GB', name: 'British pound' },
+  { code: 'EUR', symbol: '€', locale: 'en-IE', name: 'Euro' },
+  { code: 'JPY', symbol: '¥', locale: 'ja-JP', name: 'Japanese yen' },
+];
+const CODES = CURRENCIES.map((c) => c.code);
+
 // All data lives in ./data/*.json, fetched with RELATIVE paths so the site works on
 // GitHub Pages, Cloudflare Pages, Netlify, Vercel or a custom domain without changes.
 async function loadJSON(file) {
@@ -24,7 +35,7 @@ export function StoreProvider({ children }) {
   const [fx, setFx] = useState(null);
   const [loadError, setLoadError] = useState(null);
   const [currency, setCurrencyState] = useState(() => {
-    try { return localStorage.getItem('sakura_currency') === 'JPY' ? 'JPY' : 'AUD'; } catch { return 'AUD'; }
+    try { const c = localStorage.getItem('sakura_currency'); return CODES.includes(c) ? c : 'AUD'; } catch { return 'AUD'; }
   });
   const [searchQuery, setSearchQuery] = useState('');
   const [inquiry, setInquiry] = useState(null); // { item, mode: 'wholesale' | 'in_hand' | 'general' }
@@ -40,26 +51,40 @@ export function StoreProvider({ children }) {
     try { localStorage.setItem('sakura_currency', c); } catch { /* ignore */ }
   };
 
-  const rate = fx && fx.rate ? Number(fx.rate) : null;
-  const effectiveCurrency = currency === 'JPY' && rate ? 'JPY' : 'AUD';
+  // fx.rates = { JPY, USD, CAD, GBP, EUR } per 1 AUD; older fx.json had only rate (JPY).
+  const rates = useMemo(() => {
+    const r = { ...(fx?.rates || {}) };
+    if (!r.JPY && fx?.rate) r.JPY = Number(fx.rate);
+    return r;
+  }, [fx]);
+  const rate = rates.JPY || null;
+  const effectiveCurrency = currency !== 'AUD' && rates[currency] ? currency : 'AUD';
+  const cur = CURRENCIES.find((c) => c.code === effectiveCurrency);
+
+  const fmtIn = (code, aud, opts = {}) => {
+    const c = CURRENCIES.find((x) => x.code === code);
+    const n = Number(aud) * (code === 'AUD' ? 1 : rates[code]);
+    if (code === 'JPY') return '¥' + Math.round(n).toLocaleString('en-AU');
+    const cents = code === 'AUD' ? (opts.cents || !Number.isInteger(n)) : !!opts.cents;
+    const v = cents ? n : Math.round(n);
+    const sym = code === 'AUD' && opts.noPrefix ? '$' : c.symbol;
+    return sym + v.toLocaleString(c.locale, { minimumFractionDigits: cents ? 2 : 0, maximumFractionDigits: cents ? 2 : 0 });
+  };
 
   const formatPrice = (aud, opts = {}) => {
     if (aud === null || aud === undefined || aud === '') return '—';
-    const n = Number(aud);
-    if (effectiveCurrency === 'JPY') {
-      return '¥' + Math.round(n * rate).toLocaleString('en-AU');
-    }
-    const hasCents = opts.cents || !Number.isInteger(n);
-    return (opts.noPrefix ? '$' : 'A$') + n.toLocaleString('en-AU', { minimumFractionDigits: hasCents ? 2 : 0, maximumFractionDigits: 2 });
+    return fmtIn(effectiveCurrency, aud, opts);
   };
-  // Both currencies, used in inquiry messages so the buyer and seller see the same numbers.
+  // Used in inquiry messages: always the AUD price, plus the buyer's chosen currency (JPY when viewing in AUD).
   const formatBoth = (aud) => {
-    const n = Number(aud);
-    const a = 'A$' + n.toLocaleString('en-AU', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 });
-    return rate ? `${a} (≈ ¥${Math.round(n * rate).toLocaleString('en-AU')})` : a;
+    const a = fmtIn('AUD', aud);
+    const other = effectiveCurrency !== 'AUD' ? effectiveCurrency : rate ? 'JPY' : null;
+    return other ? `${a} (≈ ${fmtIn(other, aud, { cents: other !== 'JPY' })})` : a;
   };
 
-  const fxLabel = rate ? `1 AUD = ${rate.toFixed(2)} JPY • Updated ${fmtDate(fx.rate_time || fx.fetched_at)}` : 'Live JPY rate unavailable';
+  const fxLabel = effectiveCurrency !== 'AUD'
+    ? `1 AUD = ${effectiveCurrency === 'JPY' ? rates.JPY.toFixed(2) : rates[effectiveCurrency].toFixed(4)} ${effectiveCurrency} • Updated ${fmtDate(fx.rate_time || fx.fetched_at)}`
+    : rate ? `Prices in AUD • Exchange rates updated ${fmtDate(fx.rate_time || fx.fetched_at)}` : 'Live exchange rates unavailable';
 
   const items = useMemo(() => (catalog?.items || []).filter((i) => i.status !== 'removed'), [catalog]);
 
@@ -67,7 +92,7 @@ export function StoreProvider({ children }) {
     businessInfo: BUSINESS_INFO,
     reviews: REVIEWS,
     catalog, items, fx, loadError,
-    currency: effectiveCurrency, setCurrency, rate, fxLabel, formatPrice, formatBoth, fmtDate,
+    currency: effectiveCurrency, currencyInfo: cur, currencies: CURRENCIES, rates, setCurrency, rate, fxLabel, formatPrice, formatBoth, fmtDate,
     searchQuery, setSearchQuery,
     inquiry, openInquiry: (item, mode) => setInquiry({ item, mode }), closeInquiry: () => setInquiry(null),
     scrollTo: (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),

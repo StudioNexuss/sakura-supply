@@ -36,27 +36,22 @@ export function CherryBlossomTreeIcon({ className = "w-8 h-8" }) {
 }
 
 export function CurrencyToggle({ compact = false }) {
-  const { currency, setCurrency, rate } = useStore();
+  const { currency, setCurrency, currencies, rates } = useStore();
   return (
-    <div className="flex items-center gap-1 bg-[#171722] p-1 rounded-xl border border-sakura-900/50" role="group" aria-label="Display currency">
-      {['AUD', 'JPY'].map((c) => {
-        const active = currency === c;
-        const disabled = c === 'JPY' && !rate;
-        return (
-          <button
-            key={c}
-            onClick={() => !disabled && setCurrency(c)}
-            disabled={disabled}
-            aria-pressed={active}
-            className={`px-2.5 ${compact ? 'py-1' : 'py-1.5'} text-[11px] sm:text-xs font-black rounded-lg tracking-wider transition-all ${
-              active ? 'bg-sakura-600 text-white shadow-xs' : 'text-sakura-300/80 hover:text-white'
-            } ${disabled ? 'opacity-40 cursor-not-allowed' : ''}`}
-          >
-            {c === 'AUD' ? 'A$ AUD' : '¥ JPY'}
-          </button>
-        );
-      })}
-    </div>
+    <label className="relative flex items-center bg-[#171722] p-1 rounded-xl border border-sakura-900/50" aria-label="Display currency">
+      <select
+        value={currency}
+        onChange={(e) => setCurrency(e.target.value)}
+        className={`appearance-none bg-sakura-600 text-white pl-2.5 pr-7 ${compact ? 'py-1' : 'py-1.5'} text-[11px] sm:text-xs font-black rounded-lg tracking-wider cursor-pointer focus:outline-none focus:ring-2 focus:ring-sakura-400`}
+      >
+        {currencies.map((c) => (
+          <option key={c.code} value={c.code} disabled={c.code !== 'AUD' && !rates[c.code]} className="bg-[#171722] text-white">
+            {c.symbol} {c.code}
+          </option>
+        ))}
+      </select>
+      <svg className="pointer-events-none absolute right-3 w-3 h-3 text-white" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" strokeWidth="2" fill="none" /></svg>
+    </label>
   );
 }
 

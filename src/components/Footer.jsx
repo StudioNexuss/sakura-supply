@@ -51,7 +51,7 @@ export default function Footer() {
           <div className="md:col-span-4 space-y-3">
             <h4 className="text-xs font-bold uppercase tracking-wider text-sakura-400">Currency</h4>
             <CurrencyToggle compact />
-            <p className="text-[11px] text-sakura-300/70">{fxLabel}. Wise mid-market rate, refreshed daily. JPY prices are a guide; all prices are set in AUD.</p>
+            <p className="text-[11px] text-sakura-300/70">{fxLabel}. Wise mid-market rate, refreshed daily. USD, CAD, GBP, EUR and JPY prices are a guide; all prices are set and charged in AUD.</p>
             {catalog?.synced_at && <p className="text-[11px] text-sakura-400/60">Price list synced {new Date(catalog.synced_at).toLocaleString('en-AU', { timeZone: 'Australia/Melbourne', dateStyle: 'medium', timeStyle: 'short' })} (Melbourne)</p>}
           </div>
         </div>

@@ -124,15 +124,21 @@ async function main() {
     if (!seen.has(old.id)) items.push({ ...old, status: 'removed', status_reason: 'No longer on the price list', in_hand: { ...(old.in_hand || {}), listed: false, status: null } });
   }
 
-  let fx = readJSON('fx.json');
-  try {
-    const j = JSON.parse(await getText('https://wise.com/rates/live?source=AUD&target=JPY'));
-    if (!(j.value > 10 && j.value < 1000)) throw new Error('implausible rate ' + j.value);
-    fx = { base: 'AUD', quote: 'JPY', rate: Number(j.value), provider: 'Wise mid-market', rate_time: new Date(j.time).toISOString(), fetched_at: now };
-  } catch (err) {
-    console.error('FX fetch failed, keeping previous rate:', err.message);
-    if (!fx) throw err;
+  // Wise mid-market AUD -> JPY/USD/CAD/GBP/EUR (Jackson, Dec 31 2026: site shows AUD, USD, CAD, GBP, EUR, JPY).
+  // Keeps top-level rate (JPY) for back-compat; a failed fetch keeps that currency's previous rate.
+  const prevFx = readJSON('fx.json') || {};
+  const PLAUSIBLE = { JPY: [10, 1000], USD: [0.2, 2], CAD: [0.3, 3], GBP: [0.2, 2], EUR: [0.2, 2] };
+  const rates = { ...(prevFx.rates || {}), ...(prevFx.rate && !(prevFx.rates || {}).JPY ? { JPY: prevFx.rate } : {}) };
+  let rateTime = prevFx.rate_time || null; let gotAny = false;
+  for (const [cur, [lo, hi]] of Object.entries(PLAUSIBLE)) {
+    try {
+      const j = JSON.parse(await getText(`https://wise.com/rates/live?source=AUD&target=${cur}`));
+      if (!(j.value > lo && j.value < hi)) throw new Error('implausible rate ' + j.value);
+      rates[cur] = Number(j.value); rateTime = new Date(j.time).toISOString(); gotAny = true;
+    } catch (err) { console.error(`FX ${cur} fetch failed, keeping previous rate:`, err.message); }
   }
+  if (!rates.JPY) throw new Error('no JPY rate available');
+  const fx = { base: 'AUD', quote: 'JPY', rate: rates.JPY, rates, provider: 'Wise mid-market', rate_time: rateTime, fetched_at: gotAny ? now : (prevFx.fetched_at || now) };
   const catalog = { schema: 2, currency: 'AUD', source: "Jackson's buy sheet (prices exported without buy cost)", synced_at: now, regions, items };
   fs.writeFileSync(path.join(DATA, 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n');
   fs.writeFileSync(path.join(DATA, 'fx.json'), JSON.stringify(fx, null, 2) + '\n');
@@ -145,7 +151,7 @@ async function main() {
     removed: items.filter(x => x.status === 'removed').map(x => x.id),
     needs_enrichment: live.filter(x => x.needs_enrichment).map(x => x.id),
     hidden: [...hidden].length,
-    fx: `1 AUD = ${fx.rate} JPY`,
+    fx: Object.entries(fx.rates).map(([k, v]) => `${k} ${v}`).join(', '),
   }, null, 2));
 }
 main().catch(e => { console.error(e); process.exit(1); });

@@ -97,7 +97,7 @@ export default function PoliciesSection() {
             </Card>
 
             <Card icon={CreditCard} title="Payment" className="lg:col-span-2">
-              <p className="text-xs sm:text-sm text-sakura-200/85">Pay via {businessInfo.paymentMethods}. Orders over AUD $1,000 include a 20% refundable import deposit. Prices shown in JPY are a guide only, converted at Wise's daily mid-market rate; all prices are set in AUD.</p>
+              <p className="text-xs sm:text-sm text-sakura-200/85">Pay via {businessInfo.paymentMethods}. Orders over AUD $1,000 include a 20% refundable import deposit. Prices shown in USD, CAD, GBP, EUR or JPY are a guide only, converted at Wise's daily mid-market rate; all prices are set in AUD.</p>
             </Card>
           </div>
         )}
