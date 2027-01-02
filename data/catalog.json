@@ -2,7 +2,7 @@
   "schema": 2,
   "currency": "AUD",
   "source": "Jackson's buy sheet (prices exported without buy cost)",
-  "synced_at": "2027-01-01T04:04:35.200Z",
+  "synced_at": "2027-01-02T01:43:22.123Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -146,7 +146,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 66,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -175,7 +175,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 70,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -204,7 +204,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 79,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -233,7 +233,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 77,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -262,7 +262,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 74,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -291,7 +291,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 163,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -320,7 +320,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 92,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -349,7 +349,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 85,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -378,7 +378,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 186,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -405,10 +405,10 @@
       "contents": "Booster box (High Class Pack): 10 packs × 10 cards",
       "pack_contents": "1 booster pack (10 cards)",
       "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
+        "listed": true,
+        "status": "available",
+        "price": 125,
+        "quantity": 2,
         "unit": "box",
         "quantity_note": null
       },
@@ -436,7 +436,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 215,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -465,7 +465,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 108,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -494,7 +494,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 185,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -523,7 +523,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 279,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -552,7 +552,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 120,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -581,7 +581,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 156,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -610,7 +610,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 140,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -639,7 +639,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 120,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -668,7 +668,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 124,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -697,7 +697,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 108,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -726,7 +726,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 124,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -755,7 +755,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 108,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -784,7 +784,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 109,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -813,7 +813,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 188,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -842,7 +842,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 150,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -871,7 +871,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 105,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -900,7 +900,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 119,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -929,7 +929,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 110,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -958,7 +958,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 152,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -987,7 +987,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 186,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1016,7 +1016,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 217,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1045,7 +1045,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 209,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1074,7 +1074,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 177,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1103,7 +1103,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 171,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1132,152 +1132,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
-        "quantity": 0,
-        "unit": "box",
-        "quantity_note": null
-      },
-      "needs_enrichment": false,
-      "contents_verified": true,
-      "first_seen": "2026-12-19T00:30:35.760Z"
-    },
-    {
-      "id": "jp-pokemon-center-hiroshima-special-box",
-      "name": "Pokemon Center Hiroshima Special Box",
-      "region": "japanese",
-      "unit": "box",
-      "category": "Misc",
-      "set_code": null,
-      "pricing_type": "single",
-      "tiers": null,
-      "flat_price": 129,
-      "wholesale_price": 118,
-      "status": "available",
-      "status_reason": null,
-      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329427669/L/cee696f31b26a7a5137586876019c02bf68b7a4595b0f7dc13db7e0ba72108be.jpg",
-      "image_source": "https://www.pokemoncenter-online.com/4521329427669.html",
-      "contents": "Special box: 1 promo card「ヒロシマのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center ヒロシマ R design",
-      "pack_contents": null,
-      "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
-        "unit": "box",
-        "quantity_note": null
-      },
-      "needs_enrichment": false,
-      "contents_verified": true,
-      "first_seen": "2026-12-19T00:30:35.760Z"
-    },
-    {
-      "id": "jp-pokemon-center-fukuoka-special-box",
-      "name": "Pokemon Center Fukuoka Special Box",
-      "region": "japanese",
-      "unit": "box",
-      "category": "Misc",
-      "set_code": null,
-      "pricing_type": "single",
-      "tiers": null,
-      "flat_price": 114,
-      "wholesale_price": 104,
-      "status": "available",
-      "status_reason": null,
-      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329431536/L/a2d806eca9b2c83fe7811f398181300c660dad774a5187aafae5417d53229ebc.jpg",
-      "image_source": "https://www.pokemoncenter-online.com/4521329431536.html",
-      "contents": "Special box: 1 promo card「フクオカのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center フクオカ R design",
-      "pack_contents": null,
-      "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
-        "unit": "box",
-        "quantity_note": null
-      },
-      "needs_enrichment": false,
-      "contents_verified": true,
-      "first_seen": "2026-12-19T00:30:35.760Z"
-    },
-    {
-      "id": "jp-pokemon-center-tohoku-special-box",
-      "name": "Pokemon Center Tohoku Special Box",
-      "region": "japanese",
-      "unit": "box",
-      "category": "Misc",
-      "set_code": null,
-      "pricing_type": "single",
-      "tiers": null,
-      "flat_price": 114,
-      "wholesale_price": 104,
-      "status": "available",
-      "status_reason": null,
-      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329431277/L/6f96fe45ee4dff77528bdf96f940774071a5505994f8a93a4a42f0f784fbf384.jpg",
-      "image_source": "https://www.pokemoncenter-online.com/4521329431277.html",
-      "contents": "Special box: 1 promo card「トウホクのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center トウホク R design",
-      "pack_contents": null,
-      "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
-        "unit": "box",
-        "quantity_note": null
-      },
-      "needs_enrichment": false,
-      "contents_verified": true,
-      "first_seen": "2026-12-19T00:30:35.760Z"
-    },
-    {
-      "id": "jp-30th-celebration-futuristic-box",
-      "name": "30th Celebration Futuristic Box",
-      "region": "japanese",
-      "unit": "box",
-      "category": "Misc",
-      "set_code": null,
-      "pricing_type": "single",
-      "tiers": null,
-      "flat_price": 451,
-      "wholesale_price": 411,
-      "status": "available",
-      "status_reason": null,
-      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329463872/L/344bbbf9a5367d2850037ebc87ddbc56e4558f13578b3a1922f7a0b7d68a8d5e.jpg",
-      "image_source": "https://www.pokemoncenter-online.com/4521329463872.html",
-      "contents": "Accessory box: 2 Pikachu ex promo cards (premium holo, 2 types), 2 Pokémon coins, 12 metal damage-counter dice, metal Poison & Burn markers, special deck shields (64), flip deck case, special display frame, rubber playmat, flip damage-counter case, flip playmat case",
-      "pack_contents": null,
-      "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
-        "quantity": 0,
-        "unit": "box",
-        "quantity_note": null
-      },
-      "needs_enrichment": false,
-      "contents_verified": true,
-      "first_seen": "2026-12-19T00:30:35.760Z"
-    },
-    {
-      "id": "jp-30th-celebration-premium-deck-umbreon-espeon",
-      "name": "30th Celebration Premium Deck Umbreon + Espeon",
-      "region": "japanese",
-      "unit": "box",
-      "category": "Misc",
-      "set_code": null,
-      "pricing_type": "single",
-      "tiers": null,
-      "flat_price": 119,
-      "wholesale_price": 109,
-      "status": "available",
-      "status_reason": null,
-      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329462189/L/04d4bff11ac8caa79b221243bb2e3cc23f6402e3ec347a517567325b6050fce9.jpg",
-      "image_source": "https://www.pokemoncenter-online.com/4521329462189.html",
-      "contents": "Premium deck set: Espeon ex deck (60 cards) + Umbreon ex deck (60 cards), 2 damage-counter/marker sheets, 2 Pokémon coins, 1 playmat, 1 sliding double deck case (tin), beginner guide, player's guide",
-      "pack_contents": null,
-      "in_hand": {
-        "listed": false,
-        "status": null,
-        "price": null,
+        "price": 472,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1306,7 +1161,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 39,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1335,7 +1190,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 39,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1364,7 +1219,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 51,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1393,7 +1248,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 39,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1422,7 +1277,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 110,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1451,7 +1306,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 98,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1480,7 +1335,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 280,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1509,7 +1364,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 119,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1538,7 +1393,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 187,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1567,7 +1422,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 248,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1596,7 +1451,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 374,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1655,7 +1510,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 220,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1684,7 +1539,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 186,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1713,7 +1568,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 219,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1742,7 +1597,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 95,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1771,7 +1626,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 23,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1800,7 +1655,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 27,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1829,7 +1684,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 252,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1858,7 +1713,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 252,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1887,7 +1742,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 35,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1916,7 +1771,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 35,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1945,7 +1800,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 28,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -1974,7 +1829,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 28,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2003,7 +1858,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 343,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2033,7 +1888,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 864,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2063,7 +1918,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 864,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2093,7 +1948,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 585,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2123,7 +1978,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 1484,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2153,7 +2008,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 645,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2183,7 +2038,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 622,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2213,7 +2068,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 638,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2243,7 +2098,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 603,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2273,7 +2128,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 905,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2303,7 +2158,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 739,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2333,7 +2188,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 646,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2363,7 +2218,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 976,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2393,7 +2248,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 751,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2423,7 +2278,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 1028,
         "quantity": 0,
         "unit": "case",
         "quantity_note": null
@@ -2452,7 +2307,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 48,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2481,7 +2336,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 48,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2510,8 +2365,8 @@
       "in_hand": {
         "listed": true,
         "status": "available",
-        "price": 45,
-        "quantity": 10,
+        "price": 34,
+        "quantity": 8,
         "unit": "box",
         "quantity_note": null
       },
@@ -2539,7 +2394,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 93,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2568,7 +2423,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 35,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2597,7 +2452,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 35,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2626,7 +2481,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 48,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2655,7 +2510,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 71,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2684,7 +2539,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 97,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2713,7 +2568,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 97,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2742,7 +2597,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 85,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2771,7 +2626,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 89,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2800,7 +2655,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 153,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2829,7 +2684,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 105,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2858,7 +2713,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 129,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2887,7 +2742,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 188,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2916,7 +2771,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 124,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2945,7 +2800,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 178,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -2974,7 +2829,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 289,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3003,7 +2858,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 381,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3032,7 +2887,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 129,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3061,7 +2916,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 172,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3090,7 +2945,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 215,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3119,7 +2974,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 129,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3148,7 +3003,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 171,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3177,7 +3032,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 206,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3206,7 +3061,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 243,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3235,7 +3090,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 600,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3264,7 +3119,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 191,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3293,7 +3148,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 180,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3322,7 +3177,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 206,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3351,7 +3206,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 354,
         "quantity": 0,
         "unit": "box",
         "quantity_note": null
@@ -3383,7 +3238,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 33,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null,
@@ -3416,7 +3271,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 84,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null,
@@ -3449,7 +3304,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 48,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null,
@@ -3482,7 +3337,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 39,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null,
@@ -3515,7 +3370,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 37,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null,
@@ -3548,7 +3403,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 113,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null,
@@ -3581,7 +3436,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 65,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null,
@@ -3640,7 +3495,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 285,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null
@@ -3669,7 +3524,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 250,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null
@@ -3698,7 +3553,7 @@
       "in_hand": {
         "listed": false,
         "status": null,
-        "price": null,
+        "price": 475,
         "quantity": 0,
         "unit": "lot",
         "quantity_note": null
@@ -3706,6 +3561,151 @@
       "needs_enrichment": false,
       "contents_verified": true,
       "first_seen": "2026-12-30T08:26:22.226Z"
+    },
+    {
+      "id": "jp-pokemon-center-hiroshima-special-box",
+      "name": "Pokemon Center Hiroshima Special Box",
+      "region": "japanese",
+      "unit": "box",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "single",
+      "tiers": null,
+      "flat_price": 129,
+      "wholesale_price": 118,
+      "status": "removed",
+      "status_reason": "No longer on the price list",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329427669/L/cee696f31b26a7a5137586876019c02bf68b7a4595b0f7dc13db7e0ba72108be.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329427669.html",
+      "contents": "Special box: 1 promo card「ヒロシマのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center ヒロシマ R design",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-pokemon-center-fukuoka-special-box",
+      "name": "Pokemon Center Fukuoka Special Box",
+      "region": "japanese",
+      "unit": "box",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "single",
+      "tiers": null,
+      "flat_price": 114,
+      "wholesale_price": 104,
+      "status": "removed",
+      "status_reason": "No longer on the price list",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329431536/L/a2d806eca9b2c83fe7811f398181300c660dad774a5187aafae5417d53229ebc.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329431536.html",
+      "contents": "Special box: 1 promo card「フクオカのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center フクオカ R design",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-pokemon-center-tohoku-special-box",
+      "name": "Pokemon Center Tohoku Special Box",
+      "region": "japanese",
+      "unit": "box",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "single",
+      "tiers": null,
+      "flat_price": 114,
+      "wholesale_price": 104,
+      "status": "removed",
+      "status_reason": "No longer on the price list",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329431277/L/6f96fe45ee4dff77528bdf96f940774071a5505994f8a93a4a42f0f784fbf384.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329431277.html",
+      "contents": "Special box: 1 promo card「トウホクのピカチュウ」(holo), 1 card box, 1 deck shield set (64 sleeves), 1 deck case — Pokémon Center トウホク R design",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-30th-celebration-futuristic-box",
+      "name": "30th Celebration Futuristic Box",
+      "region": "japanese",
+      "unit": "box",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "single",
+      "tiers": null,
+      "flat_price": 451,
+      "wholesale_price": 411,
+      "status": "removed",
+      "status_reason": "No longer on the price list",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329463872/L/344bbbf9a5367d2850037ebc87ddbc56e4558f13578b3a1922f7a0b7d68a8d5e.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329463872.html",
+      "contents": "Accessory box: 2 Pikachu ex promo cards (premium holo, 2 types), 2 Pokémon coins, 12 metal damage-counter dice, metal Poison & Burn markers, special deck shields (64), flip deck case, special display frame, rubber playmat, flip damage-counter case, flip playmat case",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
+    },
+    {
+      "id": "jp-30th-celebration-premium-deck-umbreon-espeon",
+      "name": "30th Celebration Premium Deck Umbreon + Espeon",
+      "region": "japanese",
+      "unit": "box",
+      "category": "Misc",
+      "set_code": null,
+      "pricing_type": "single",
+      "tiers": null,
+      "flat_price": 119,
+      "wholesale_price": 109,
+      "status": "removed",
+      "status_reason": "No longer on the price list",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329462189/L/04d4bff11ac8caa79b221243bb2e3cc23f6402e3ec347a517567325b6050fce9.jpg",
+      "image_source": "https://www.pokemoncenter-online.com/4521329462189.html",
+      "contents": "Premium deck set: Espeon ex deck (60 cards) + Umbreon ex deck (60 cards), 2 damage-counter/marker sheets, 2 Pokémon coins, 1 playmat, 1 sliding double deck case (tin), beginner guide, player's guide",
+      "pack_contents": null,
+      "in_hand": {
+        "listed": false,
+        "status": null,
+        "price": null,
+        "quantity": 0,
+        "unit": "box",
+        "quantity_note": null
+      },
+      "needs_enrichment": false,
+      "contents_verified": true,
+      "first_seen": "2026-12-19T00:30:35.760Z"
     },
     {
       "id": "jpp-black-bolt-sv11b-booster-pack-searched",
