@@ -2,7 +2,7 @@
   "schema": 2,
   "currency": "AUD",
   "source": "Jackson's buy sheet (prices exported without buy cost)",
-  "synced_at": "2027-01-02T01:43:22.123Z",
+  "synced_at": "2027-01-02T01:45:08.348Z",
   "regions": {
     "japanese": {
       "label": "Japanese",
@@ -2354,7 +2354,7 @@
       "set_code": null,
       "pricing_type": "single",
       "tiers": null,
-      "flat_price": 34,
+      "flat_price": 42,
       "wholesale_price": 31,
       "status": "available",
       "status_reason": null,
@@ -2365,7 +2365,7 @@
       "in_hand": {
         "listed": true,
         "status": "available",
-        "price": 34,
+        "price": 42,
         "quantity": 8,
         "unit": "box",
         "quantity_note": null

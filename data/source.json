@@ -1,6 +1,6 @@
 {
  "source": "buy sheet (private); buy prices excluded",
- "exported_at": "2027-01-02T12:43:17+11:00",
+ "exported_at": "2027-01-02T12:45:08+11:00",
  "last_price_update": "01/01/27",
  "regions": {
   "japanese": [
@@ -768,13 +768,13 @@
    },
    {
     "name": "Team Rocket Slim",
-    "price": 34.0,
+    "price": 42.0,
     "wholesale": 31.0,
     "no_stock": false,
     "out_of_stock": false,
     "in_hand_qty": 8,
     "in_hand_note": null,
-    "in_hand_price": 34.0
+    "in_hand_price": 42.0
    },
    {
     "name": "Crystal Gathering Slim",
